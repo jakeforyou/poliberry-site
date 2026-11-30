@@ -1,6 +1,6 @@
 [
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_dem_control",
     "label": "Senate control",
     "office": "control",
@@ -41,11 +41,6 @@
     "trump_2024": null,
     "trend7": [
       {
-        "date": "2026-11-22",
-        "ours": 56.0,
-        "markets": 99.9
-      },
-      {
         "date": "2026-11-23",
         "ours": 56.0,
         "markets": 99.9
@@ -74,6 +69,11 @@
         "date": "2026-11-29",
         "ours": 56.0,
         "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 56.0,
+        "markets": 99.9
       }
     ],
     "source_url": "https://polymarket.com/event/which-party-will-win-the-senate-in-2026",
@@ -86,7 +86,7 @@
     "move": null
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "house_dem_majority",
     "label": "House majority",
     "office": "control",
@@ -127,11 +127,6 @@
     "trump_2024": null,
     "trend7": [
       {
-        "date": "2026-11-22",
-        "ours": 88.0,
-        "markets": 99.9
-      },
-      {
         "date": "2026-11-23",
         "ours": 88.0,
         "markets": 99.9
@@ -160,6 +155,11 @@
         "date": "2026-11-29",
         "ours": 88.0,
         "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 88.0,
+        "markets": 99.9
       }
     ],
     "source_url": "https://polymarket.com/event/which-party-will-win-the-house-in-2026",
@@ -172,7 +172,7 @@
     "move": null
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_tx",
     "label": "Senate · TX",
     "office": "senate",
@@ -213,11 +213,6 @@
     "trump_2024": 13.68,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 52.0,
-        "markets": 99.7
-      },
-      {
         "date": "2026-11-24",
         "ours": 52.0,
         "markets": 99.7
@@ -246,6 +241,11 @@
         "date": "2026-11-29",
         "ours": 52.0,
         "markets": 99.7
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 52.0,
+        "markets": 99.7
       }
     ],
     "source_url": "https://polymarket.com/event/texas-senate-election-winner",
@@ -264,7 +264,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 8151590,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -321,16 +321,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 52.0,
-        "model_at_lock": 51.03,
+        "model_at_lock": 72.4,
         "chance": 65.16,
         "total": 13.16,
-        "method_gap": -0.97,
-        "since_lock": 14.13,
-        "world": 14.13,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 20.4,
+        "since_lock": -7.24,
+        "world": -7.24,
+        "n_new_polls": 20,
+        "n_polls_at_lock": 38,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -340,25 +340,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 51.03,
-            "margin": 0.09,
-            "delta": -0.97
-          },
-          {
-            "kind": "ratings",
-            "label": "Ratings moved to today's",
-            "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 55 today",
-            "chance": 64.95,
-            "margin": 1.34,
-            "delta": 13.92
+            "chance": 72.4,
+            "margin": 2.08,
+            "delta": 20.4
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: CBS News / YouGov 2026-10-16 D+2.0, University of Houston 2026-10-14 D+2.0, InsiderAdvantage 2026-10-14 D-1.0, ActiVote 2026-10-14 D+4.0, Quantus Insights 2026-10-11 D+0.0, Marist University 2026-10-11 D+2.0, ReconMR/ Siena University 2026-10-08 D+4.0, YouGov 2026-10-05 D+6.0, University of Texas /Texas Politics Project 2026-10-05 D+3.0, New York Times / Siena University 2026-09-30 D+6.0, Rasmussen Reports 2026-09-29 D+1.0, UMass Lowell / YouGov 2026-09-28 D+0.0, Beacon Research/ Shaw & Co. Research 2026-09-28 D+2.0, Big Data Poll 2026-09-26 D+2.0, Marist University 2026-09-20 D+6.0, Texas Southern University 2026-09-19 D+1.0; sigma at 0 days out",
             "chance": 65.16,
             "margin": 1.34,
-            "delta": 0.21
+            "delta": -7.24
           },
           {
             "kind": "generic",
@@ -367,6 +359,186 @@
             "chance": 65.16,
             "margin": 1.34,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "GS Strategy Group/ New River Strategies through 2026-10-13",
+            "detail": "D+5.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october"
+          },
+          {
+            "kind": "poll",
+            "label": "Pollfinity Research through 2026-10-18",
+            "detail": "D+5.0 among RV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://pollfinity.com/polls/tx-governor-senate-2026-oct"
+          },
+          {
+            "kind": "poll",
+            "label": "Beacon Research/ Shaw & Co. Research through 2026-10-19",
+            "detail": "D+0.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://www.foxnews.com/politics/fox-news-poll-texas-senate-race-galloping-toward-photo-finish"
+          },
+          {
+            "kind": "poll",
+            "label": "Emerson College through 2026-10-19",
+            "detail": "D+1.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://emersoncollegepolling.com/texas-2026-poll-toss-up/"
+          },
+          {
+            "kind": "poll",
+            "label": "Verasight /VoteHub through 2026-10-20",
+            "detail": "D+3.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://cdn.votehub.com/pdfs/VoteHub_Verasight_Oct_2026_Texas_Report_D8A925D0.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "ActiVote through 2026-10-21",
+            "detail": "D+2.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://www.activote.net/polls/2026/tx-u-s-senate/2026-10-21/"
+          },
+          {
+            "kind": "poll",
+            "label": "Rasmussen Reports through 2026-10-21",
+            "detail": "D+0.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_texas_senate"
+          },
+          {
+            "kind": "poll",
+            "label": "Univision / YouGov through 2026-10-21",
+            "detail": "D+5.0 among RV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://www.univision.com/noticias/politica/poll-univision-texas-latinos"
+          },
+          {
+            "kind": "poll",
+            "label": "Texas Southern University through 2026-10-25",
+            "detail": "D+2.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://www.wfaa.com/article/news/politics/elections/new-poll-talarico-abbott-lead-as-early-voting-in-texas-nears-close/287-7f4cca13-6e1d-433c-9041-727931b591cd"
+          },
+          {
+            "kind": "poll",
+            "label": "A2 Insights through 2026-10-27",
+            "detail": "D+3.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://drive.google.com/file/d/1UACnmnM84Dd1hU0l6iqHNgXkyh5oCelO/view"
+          },
+          {
+            "kind": "poll",
+            "label": "SSRS through 2026-10-27",
+            "detail": "D+6.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://www.documentcloud.org/documents/28856724-cnn-poll-conducted-by-ssrs-texas-october/"
+          },
+          {
+            "kind": "poll",
+            "label": "ActiVote through 2026-10-28",
+            "detail": "D+4.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://www.activote.net/polls/2026/tx-u-s-senate/"
+          },
+          {
+            "kind": "poll",
+            "label": "Quantus Insights through 2026-10-28",
+            "detail": "D-1.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://quantusinsights.org/polling/f/texas-survey-paxton-up-one-abbott-ahead-by-five"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D+4.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_tx_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Kreate Strategies through 2026-10-30",
+            "detail": "D+3.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://kstrat.net/press/texas-2026-senate-governor-talarico-leads-paxton-october"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+6.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://cdn1.atlasintel.org/2026_midterms__texas_110126_73e0a3a507f76a2e.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Emerson College through 2026-11-01",
+            "detail": "D+2.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and"
+          },
+          {
+            "kind": "poll",
+            "label": "HarrisX through 2026-11-01",
+            "detail": "D+6.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://www.harrisx.com/posts/final-harrisx-2026-midterm-poll"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-11-01",
+            "detail": "D+7.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-tx-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "Research Co. through 2026-11-02",
+            "detail": "D+3.0 among LV voters",
+            "chance": 65.16,
+            "margin": 1.34,
+            "delta": 0.0,
+            "source_url": "https://researchco.ca/2026/11/02/midterms-2026-two/"
           },
           {
             "kind": "judgment",
@@ -383,11 +555,11 @@
       "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)"
     },
     "early_vote": {
-      "as_of": "2026-11-18",
-      "days_before": -15,
+      "as_of": "2026-10-30",
+      "days_before": 4,
       "total": 7676515,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 94.2,
       "gap_2026": null,
       "gap_2022": null,
       "swing": null,
@@ -399,10 +571,10 @@
       "label": "retrieved",
       "in_number": false,
       "day": {
-        "last_date": "2026-11-18",
-        "prev_date": "2026-11-13",
-        "total": 7462646,
-        "added": -2401,
+        "last_date": "2026-10-30",
+        "prev_date": "2026-10-29",
+        "total": 7676515,
+        "added": 867038,
         "gap": null,
         "gap_prev": null,
         "swing": null,
@@ -410,31 +582,51 @@
         "swing_day": null
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "TX",
+      "state_name": "Texas",
+      "votes_cast": 7738621,
+      "absentee": 289954,
+      "early_in_person": 7448667,
+      "pct_d": 43,
+      "pct_r": 45,
+      "pct_other": 12,
+      "votes_d": 3253251,
+      "votes_r": 3380867,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/texas-results",
+      "retrieved_at": "2026-11-30T10:06:49-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 65.16,
       "lock_judgment": 52.0,
-      "model_at_lock": 51.03,
-      "d_lock": 14.13,
+      "model_at_lock": 72.4,
+      "d_lock": -7.24,
       "d_lock_vs_judgment": 13.16,
-      "method_gap": -0.97,
-      "prev_day": "2026-11-28",
-      "chance_prev": 65.16,
+      "method_gap": 20.4,
+      "prev_day": "2026-11-29",
+      "chance_prev": 54.63,
       "prev_reconstructed": true,
-      "d_day": 0.0,
+      "d_day": 10.53,
       "chance_prev_published": 65.16,
-      "day_5d": "2026-11-24",
-      "chance_5d": 65.16,
+      "day_5d": "2026-11-25",
+      "chance_5d": 87.01,
       "reconstructed_5d": true,
-      "chance_5d_published": 87.2,
-      "d_5d": 0.0,
+      "chance_5d_published": 87.01,
+      "d_5d": -21.85,
       "margin": 1.34,
-      "margin_prev": 1.34,
+      "margin_prev": 0.4,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_ak",
     "label": "Senate · AK",
     "office": "senate",
@@ -467,18 +659,13 @@
     "flag_today": null,
     "flag_triggers": [],
     "verdict_today": "No",
-    "brief_headline": "Count unchanged, model number near even",
+    "brief_headline": "Count unchanged, model number still near even",
     "upset": null,
     "incumbent_party": "R",
     "cand_d": "Mary Peltola",
     "cand_r": "Daniel J. Sullivan Jr., Dan Sullivan, Gerald Heikes",
     "trump_2024": 13.13,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 55.0,
-        "markets": 99.9
-      },
       {
         "date": "2026-11-24",
         "ours": 55.0,
@@ -506,6 +693,11 @@
       },
       {
         "date": "2026-11-29",
+        "ours": 55.0,
+        "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
         "ours": 55.0,
         "markets": 99.9
       }
@@ -583,16 +775,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 62.0,
-        "model_at_lock": 69.5,
+        "model_at_lock": 77.75,
         "chance": 52.55,
         "total": -9.45,
-        "method_gap": 7.5,
-        "since_lock": -16.95,
-        "world": -16.95,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 15.75,
+        "since_lock": -25.2,
+        "world": -25.2,
+        "n_new_polls": 3,
+        "n_polls_at_lock": 14,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -602,25 +794,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 69.5,
-            "margin": 1.78,
-            "delta": 7.5
-          },
-          {
-            "kind": "ratings",
-            "label": "Ratings moved to today's",
-            "detail": "the raters' consensus chance for the Democrat, 60 on Oct 16 and 50 today",
-            "chance": 56.04,
-            "margin": 0.53,
-            "delta": -13.46
+            "chance": 77.75,
+            "margin": 2.67,
+            "delta": 15.75
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: Alaska Survey Research 2026-10-03 D+2.0, New York Times / Siena University 2026-10-01 D+7.0; sigma at 0 days out",
             "chance": 56.12,
             "margin": 0.53,
-            "delta": 0.08
+            "delta": -21.63
           },
           {
             "kind": "generic",
@@ -629,6 +813,33 @@
             "chance": 56.12,
             "margin": 0.53,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "Alaska Survey Research through 2026-10-29",
+            "detail": "D+2.0 among LV voters",
+            "chance": 56.12,
+            "margin": 0.53,
+            "delta": 0.0,
+            "source_url": "https://x.com/The_Real_ASR/status/2116291676176331181"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-10-30",
+            "detail": "D+2.0 among LV voters",
+            "chance": 56.12,
+            "margin": 0.53,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ak-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+5.0 among LV voters",
+            "chance": 56.12,
+            "margin": 0.53,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-alaska-atlaspollstergraph-poll-2026-11-02"
           },
           {
             "kind": "judgment",
@@ -649,27 +860,27 @@
     "move": {
       "chance": 52.55,
       "lock_judgment": 62.0,
-      "model_at_lock": 69.5,
-      "d_lock": -16.95,
+      "model_at_lock": 77.75,
+      "d_lock": -25.2,
       "d_lock_vs_judgment": -9.45,
-      "method_gap": 7.5,
-      "prev_day": "2026-11-28",
+      "method_gap": 15.75,
+      "prev_day": "2026-11-29",
       "chance_prev": 52.55,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 52.55,
-      "day_5d": "2026-11-24",
-      "chance_5d": 52.55,
+      "day_5d": "2026-11-25",
+      "chance_5d": 70.97,
       "reconstructed_5d": true,
-      "chance_5d_published": 72.77,
-      "d_5d": 0.0,
+      "chance_5d_published": 70.97,
+      "d_5d": -18.42,
       "margin": 0.22,
       "margin_prev": 0.22,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_oh",
     "label": "Senate · OH special",
     "office": "senate",
@@ -710,11 +921,6 @@
     "trump_2024": 11.21,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 58.0,
-        "markets": 99.8
-      },
-      {
         "date": "2026-11-24",
         "ours": 58.0,
         "markets": 99.8
@@ -743,6 +949,11 @@
         "date": "2026-11-29",
         "ours": 58.0,
         "markets": 99.8
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 58.0,
+        "markets": 99.8
       }
     ],
     "source_url": "https://polymarket.com/event/ohio-senate-election-winner",
@@ -761,7 +972,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 4201368,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -818,16 +1029,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 58.0,
-        "model_at_lock": 53.99,
+        "model_at_lock": 89.33,
         "chance": 79.63,
         "total": 21.63,
-        "method_gap": -4.01,
-        "since_lock": 25.64,
-        "world": 25.64,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 31.33,
+        "since_lock": -9.7,
+        "world": -9.7,
+        "n_new_polls": 14,
+        "n_polls_at_lock": 16,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -837,25 +1048,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 53.99,
-            "margin": 0.35,
-            "delta": -4.01
-          },
-          {
-            "kind": "ratings",
-            "label": "Ratings moved to today's",
-            "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 65 today",
-            "chance": 79.29,
-            "margin": 2.85,
-            "delta": 25.3
+            "chance": 89.33,
+            "margin": 4.34,
+            "delta": 31.33
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: Bowling Green State University / YouGov 2026-10-09 D+6.0, SSRS 2026-10-05 D+6.0, New York Times / Siena University 2026-10-01 D+3.0, YouGov 2026-09-30 D+4.0, Suffolk University 2026-09-27 D+3.0, Marist University 2026-09-27 D+8.0; sigma at 0 days out",
             "chance": 79.63,
             "margin": 2.85,
-            "delta": 0.34
+            "delta": -9.7
           },
           {
             "kind": "generic",
@@ -864,6 +1067,132 @@
             "chance": 79.63,
             "margin": 2.85,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "GS Strategy Group/ New River Strategies through 2026-10-13",
+            "detail": "D+6.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october"
+          },
+          {
+            "kind": "poll",
+            "label": "ActiVote through 2026-10-18",
+            "detail": "D+0.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://www.activote.net/polls/2026/oh-u-s-senate/"
+          },
+          {
+            "kind": "poll",
+            "label": "Marist University through 2026-10-18",
+            "detail": "D+4.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_OH-NOS-and-Tables_202610191215zz9hjdV2l.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Beacon Research/ Shaw & Co. Research through 2026-10-19",
+            "detail": "D+5.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/fox_october-15-19-2026_ohio_topline_october-21-release.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Verasight/VoteHub through 2026-10-20",
+            "detail": "D+4.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://cdn.votehub.com/pdfs/VoteHub_Verasight_Oct_2026_Ohio_Report_D1CB7735.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Suffolk University through 2026-10-26",
+            "detail": "D+3.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/10_28_2026_ohio_statewide_marginals.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D+2.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_oh_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "ActiVote through 2026-10-31",
+            "detail": "D+0.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://www.activote.net/polls/2026/oh-u-s-senate/"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+7.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-ohio-atlaspollstergraph-poll-2026-11-02"
+          },
+          {
+            "kind": "poll",
+            "label": "Emerson College through 2026-11-01",
+            "detail": "D-2.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and"
+          },
+          {
+            "kind": "poll",
+            "label": "HarrisX through 2026-11-01",
+            "detail": "D+2.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://www.harrisx.com/posts/final-harrisx-2026-midterm-poll"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-11-01",
+            "detail": "D+5.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-oh-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "Research Co. through 2026-11-01",
+            "detail": "D+1.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://researchco.ca/2026/11/01/midterms-2026-one/"
+          },
+          {
+            "kind": "poll",
+            "label": "Survey 160 through 2026-11-01",
+            "detail": "D+4.0 among LV voters",
+            "chance": 79.63,
+            "margin": 2.85,
+            "delta": 0.0,
+            "source_url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states"
           },
           {
             "kind": "judgment",
@@ -880,11 +1209,11 @@
       "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)"
     },
     "early_vote": {
-      "as_of": "2026-11-26",
-      "days_before": -23,
+      "as_of": "2026-11-30",
+      "days_before": -27,
       "total": 1777904,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 42.3,
       "gap_2026": 2.0,
       "gap_2022": null,
       "swing": null,
@@ -896,8 +1225,8 @@
       "label": "retrieved",
       "in_number": false,
       "day": {
-        "last_date": "2026-11-26",
-        "prev_date": "2026-11-25",
+        "last_date": "2026-11-30",
+        "prev_date": "2026-11-26",
         "total": 1777904,
         "added": 0,
         "gap": 1.96,
@@ -907,31 +1236,51 @@
         "swing_day": null
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "OH",
+      "state_name": "Ohio",
+      "votes_cast": 1780871,
+      "absentee": 679883,
+      "early_in_person": 1100988,
+      "pct_d": 48,
+      "pct_r": 43,
+      "pct_other": 9,
+      "votes_d": 832793,
+      "votes_r": 765229,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/ohio-results",
+      "retrieved_at": "2026-11-30T10:06:47-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 79.63,
       "lock_judgment": 58.0,
-      "model_at_lock": 53.99,
-      "d_lock": 25.64,
+      "model_at_lock": 89.33,
+      "d_lock": -9.7,
       "d_lock_vs_judgment": 21.63,
-      "method_gap": -4.01,
-      "prev_day": "2026-11-28",
+      "method_gap": 31.33,
+      "prev_day": "2026-11-29",
       "chance_prev": 79.63,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 79.63,
-      "day_5d": "2026-11-24",
-      "chance_5d": 79.63,
+      "day_5d": "2026-11-25",
+      "chance_5d": 77.5,
       "reconstructed_5d": true,
-      "chance_5d_published": 78.04,
-      "d_5d": 0.0,
+      "chance_5d_published": 77.5,
+      "d_5d": 2.13,
       "margin": 2.85,
       "margin_prev": 2.85,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_ks",
     "label": "Senate · KS",
     "office": "senate",
@@ -972,11 +1321,6 @@
     "trump_2024": 16.12,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 40.0,
-        "markets": 99.9
-      },
-      {
         "date": "2026-11-24",
         "ours": 40.0,
         "markets": 99.9
@@ -1005,6 +1349,11 @@
         "date": "2026-11-29",
         "ours": 40.0,
         "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 40.0,
+        "markets": 99.9
       }
     ],
     "source_url": "https://polymarket.com/event/kansas-senate-election-winner",
@@ -1023,7 +1372,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 1008998,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -1080,16 +1429,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 33.0,
-        "model_at_lock": 41.27,
+        "model_at_lock": 58.66,
         "chance": 44.91,
         "total": 11.91,
-        "method_gap": 8.27,
-        "since_lock": 3.64,
-        "world": 3.64,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 25.66,
+        "since_lock": -13.75,
+        "world": -13.75,
+        "n_new_polls": 7,
+        "n_polls_at_lock": 3,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -1099,17 +1448,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 41.27,
-            "margin": -0.77,
-            "delta": 8.27
+            "chance": 58.66,
+            "margin": 0.76,
+            "delta": 25.66
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: YouGov 2026-10-04 D+3.0, New York Times / Siena University 2026-09-30 D+0.0; sigma at 0 days out",
             "chance": 41.26,
             "margin": -0.76,
-            "delta": -0.01
+            "delta": -17.4
           },
           {
             "kind": "generic",
@@ -1118,6 +1467,69 @@
             "chance": 41.26,
             "margin": -0.76,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "SSRS through 2026-10-26",
+            "detail": "D+4.0 among LV voters",
+            "chance": 41.26,
+            "margin": -0.76,
+            "delta": 0.0,
+            "source_url": "https://www.documentcloud.org/documents/28856723-cnn-poll-conducted-by-ssrs-kansas-october/"
+          },
+          {
+            "kind": "poll",
+            "label": "The Washington Post / SSPG through 2026-10-26",
+            "detail": "D+9.0 among LV voters",
+            "chance": 41.26,
+            "margin": -0.76,
+            "delta": 0.0,
+            "source_url": "https://www.washingtonpost.com/politics/2026/10/30/we-polled-kansas-democrats-wanted-talk-republicans-not-so-much/"
+          },
+          {
+            "kind": "poll",
+            "label": "Emerson College through 2026-10-28",
+            "detail": "D+3.0 among LV voters",
+            "chance": 41.26,
+            "margin": -0.76,
+            "delta": 0.0,
+            "source_url": "https://emersoncollegepolling.com/october-2026-kansas-poll-hamilton-maintains-edge-over-marshall/"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D+1.0 among LV voters",
+            "chance": 41.26,
+            "margin": -0.76,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ks_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+7.0 among LV voters",
+            "chance": 41.26,
+            "margin": -0.76,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-kansas-atlaspollstergraph-poll-2026-11-02"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-11-01",
+            "detail": "D+5.0 among LV voters",
+            "chance": 41.26,
+            "margin": -0.76,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ks-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "Survey 160 through 2026-11-01",
+            "detail": "D+6.0 among LV voters",
+            "chance": 41.26,
+            "margin": -0.76,
+            "delta": 0.0,
+            "source_url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states"
           },
           {
             "kind": "judgment",
@@ -1138,7 +1550,7 @@
       "days_before": -3,
       "total": 515292,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 51.1,
       "gap_2026": -3.5,
       "gap_2022": null,
       "swing": null,
@@ -1165,27 +1577,27 @@
     "move": {
       "chance": 44.91,
       "lock_judgment": 33.0,
-      "model_at_lock": 41.27,
-      "d_lock": 3.64,
+      "model_at_lock": 58.66,
+      "d_lock": -13.75,
       "d_lock_vs_judgment": 11.91,
-      "method_gap": 8.27,
-      "prev_day": "2026-11-28",
+      "method_gap": 25.66,
+      "prev_day": "2026-11-29",
       "chance_prev": 44.91,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 44.91,
-      "day_5d": "2026-11-24",
-      "chance_5d": 44.91,
+      "day_5d": "2026-11-25",
+      "chance_5d": 86.92,
       "reconstructed_5d": true,
-      "chance_5d_published": 87.93,
-      "d_5d": 0.0,
+      "chance_5d_published": 86.92,
+      "d_5d": -42.01,
       "margin": -0.44,
       "margin_prev": -0.44,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_ia",
     "label": "Senate · IA",
     "office": "senate",
@@ -1226,11 +1638,6 @@
     "trump_2024": 13.21,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 34.0,
-        "markets": 99.9
-      },
-      {
         "date": "2026-11-24",
         "ours": 34.0,
         "markets": 99.9
@@ -1259,6 +1666,11 @@
         "date": "2026-11-29",
         "ours": 34.0,
         "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 34.0,
+        "markets": 99.9
       }
     ],
     "source_url": "https://polymarket.com/event/iowa-senate-election-winner",
@@ -1277,10 +1689,18 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 1230417,
       "band": null,
-      "point": null,
-      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
+      "point": {
+        "point": 1410000.0,
+        "factor": 1.15,
+        "ratio": 1.36,
+        "capped": true,
+        "label": "inferred from retrieved counts"
+      },
+      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15",
+      "d": 690000.0,
+      "r": 700000.0
     },
     "night": {
       "midnight_margin": null,
@@ -1334,16 +1754,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 40.0,
-        "model_at_lock": 44.98,
+        "model_at_lock": 51.95,
         "chance": 41.82,
         "total": 1.82,
-        "method_gap": 4.98,
-        "since_lock": -3.16,
-        "world": -3.16,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 11.95,
+        "since_lock": -10.13,
+        "world": -10.13,
+        "n_new_polls": 4,
+        "n_polls_at_lock": 17,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -1353,17 +1773,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 44.98,
-            "margin": -0.44,
-            "delta": 4.98
+            "chance": 51.95,
+            "margin": 0.17,
+            "delta": 11.95
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: YouGov 2026-10-12 D+1.0, NPA Polling 2026-10-12 D-3.0, Marist University 2026-10-11 D+3.0, Emerson College 2026-10-06 D-2.0, SSRS 2026-10-05 D-2.0, Suffolk University 2026-10-04 D+4.0, New York Times / Siena University 2026-10-01 D-1.0, Beacon Research/ Shaw & Co. Research 2026-09-28 D+2.0, Marist University 2026-09-20 D+8.0; sigma at 0 days out",
             "chance": 44.91,
             "margin": -0.44,
-            "delta": -0.07
+            "delta": -7.04
           },
           {
             "kind": "generic",
@@ -1372,6 +1792,42 @@
             "chance": 44.91,
             "margin": -0.44,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "GS Strategy Group/ New River Strategies through 2026-10-13",
+            "detail": "D+2.0 among LV voters",
+            "chance": 44.91,
+            "margin": -0.44,
+            "delta": 0.0,
+            "source_url": "https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D+1.0 among LV voters",
+            "chance": 44.91,
+            "margin": -0.44,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ia_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+5.0 among LV voters",
+            "chance": 44.91,
+            "margin": -0.44,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-iowa-atlaspollstergraph-poll-2026-11-02"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-11-01",
+            "detail": "D+1.0 among LV voters",
+            "chance": 44.91,
+            "margin": -0.44,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ia-poll-toplines.html"
           },
           {
             "kind": "judgment",
@@ -1391,13 +1847,13 @@
       "as_of": "2026-11-05",
       "days_before": -2,
       "total": 504743,
-      "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "ratio_2022": 1.36,
+      "share_of_2022_turnout": 41.0,
       "gap_2026": 10.5,
-      "gap_2022": null,
-      "swing": null,
+      "gap_2022": 17.6,
+      "swing": -7.1,
       "has_party": true,
-      "has_baseline": false,
+      "has_baseline": true,
       "measure": "Iowa",
       "caveat": "Who votes early is not who wins. In 2022 Democrats led the early vote in Pennsylvania and North Carolina and the results split; in 2024 Republicans led Florida's early vote and won it, while Democrats led Pennsylvania's and lost it.",
       "source_url": "https://election.lab.ufl.edu/early-vote/2026-early-voting/",
@@ -1411,7 +1867,7 @@
         "gap": 10.51,
         "gap_prev": 10.73,
         "swing": null,
-        "swing_prev": null,
+        "swing_prev": -6.82,
         "swing_day": null
       }
     },
@@ -1419,27 +1875,27 @@
     "move": {
       "chance": 41.82,
       "lock_judgment": 40.0,
-      "model_at_lock": 44.98,
-      "d_lock": -3.16,
+      "model_at_lock": 51.95,
+      "d_lock": -10.13,
       "d_lock_vs_judgment": 1.82,
-      "method_gap": 4.98,
-      "prev_day": "2026-11-28",
+      "method_gap": 11.95,
+      "prev_day": "2026-11-29",
       "chance_prev": 41.82,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 41.82,
-      "day_5d": "2026-11-24",
-      "chance_5d": 41.82,
+      "day_5d": "2026-11-25",
+      "chance_5d": 63.59,
       "reconstructed_5d": true,
-      "chance_5d_published": 66.25,
-      "d_5d": 0.0,
+      "chance_5d_published": 63.59,
+      "d_5d": -21.77,
       "margin": -0.71,
       "margin_prev": -0.71,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_me",
     "label": "Senate · ME",
     "office": "senate",
@@ -1480,11 +1936,6 @@
     "trump_2024": -6.94,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 70.0,
-        "markets": 99.9
-      },
-      {
         "date": "2026-11-24",
         "ours": 70.0,
         "markets": 99.9
@@ -1513,6 +1964,11 @@
         "date": "2026-11-29",
         "ours": 70.0,
         "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 70.0,
+        "markets": 99.9
       }
     ],
     "source_url": "https://polymarket.com/event/maine-senate-election-winner",
@@ -1531,7 +1987,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 680909,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -1588,16 +2044,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 55.0,
-        "model_at_lock": 52.51,
+        "model_at_lock": 73.62,
         "chance": 83.85,
         "total": 28.85,
-        "method_gap": -2.49,
-        "since_lock": 31.34,
-        "world": 31.34,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 18.62,
+        "since_lock": 10.23,
+        "world": 10.23,
+        "n_new_polls": 9,
+        "n_polls_at_lock": 14,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -1607,25 +2063,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 52.51,
-            "margin": 0.22,
-            "delta": -2.49
-          },
-          {
-            "kind": "ratings",
-            "label": "Ratings moved to today's",
-            "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 70 today",
-            "chance": 78.21,
-            "margin": 2.72,
-            "delta": 25.7
+            "chance": 73.62,
+            "margin": 2.21,
+            "delta": 18.62
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: Suffolk University 2026-10-11 D+2.0, The Washington Post / SSPG 2026-10-05 D+4.0, Marist University 2026-10-04 D+4.0, CBS News / YouGov 2026-10-01 D+0.0, Maine People's Resource Center 2026-09-29 D+2.0, New York Times / Siena University 2026-09-22 D-3.0, Fabrizio Ward/ Impact Research 2026-09-22 D+3.0, University of New Hampshire 2026-09-21 D+4.0; sigma at 0 days out",
             "chance": 78.54,
             "margin": 2.72,
-            "delta": 0.33
+            "delta": 4.92
           },
           {
             "kind": "generic",
@@ -1634,6 +2082,87 @@
             "chance": 78.54,
             "margin": 2.72,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "Beacon Research/ Shaw & Co. Research through 2026-10-20",
+            "detail": "D+0.0 among LV voters",
+            "chance": 78.54,
+            "margin": 2.72,
+            "delta": 0.0,
+            "source_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/fox_october-16-20-2026_maine_topline_october-22-release.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Marist University through 2026-10-25",
+            "detail": "D+2.0 among LV voters",
+            "chance": 78.54,
+            "margin": 2.72,
+            "delta": 0.0,
+            "source_url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_Maine-NOS-and-Tables_202610261228-3_43sjl2.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "SSRS through 2026-10-26",
+            "detail": "D+4.0 among LV voters",
+            "chance": 78.54,
+            "margin": 2.72,
+            "delta": 0.0,
+            "source_url": "https://www.documentcloud.org/documents/28856725-cnn-poll-conducted-by-ssrs-maine-october/"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D+5.0 among LV voters",
+            "chance": 78.54,
+            "margin": 2.72,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_me_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "University of New Hampshire through 2026-10-31",
+            "detail": "D+9.0 among LV voters",
+            "chance": 78.54,
+            "margin": 2.72,
+            "delta": 0.0,
+            "source_url": "https://scholars.unh.edu/survey_center_polls/1013/"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+9.0 among LV voters",
+            "chance": 78.54,
+            "margin": 2.72,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-maine-atlaspollstergraph-poll-2026-11-02"
+          },
+          {
+            "kind": "poll",
+            "label": "Emerson College through 2026-11-01",
+            "detail": "D-2.0 among LV voters",
+            "chance": 78.54,
+            "margin": 2.72,
+            "delta": 0.0,
+            "source_url": "https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-11-01",
+            "detail": "D+6.0 among LV voters",
+            "chance": 78.54,
+            "margin": 2.72,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-me-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "Survey 160 through 2026-11-01",
+            "detail": "D+3.0 among LV voters",
+            "chance": 78.54,
+            "margin": 2.72,
+            "delta": 0.0,
+            "source_url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states"
           },
           {
             "kind": "judgment",
@@ -1650,11 +2179,11 @@
       "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)"
     },
     "early_vote": {
-      "as_of": "2026-11-20",
-      "days_before": -17,
+      "as_of": "2026-11-03",
+      "days_before": 0,
       "total": 311314,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 45.7,
       "gap_2026": 23.7,
       "gap_2022": null,
       "swing": null,
@@ -1666,12 +2195,12 @@
       "label": "retrieved",
       "in_number": false,
       "day": {
-        "last_date": "2026-11-20",
-        "prev_date": "2026-11-19",
+        "last_date": "2026-11-03",
+        "prev_date": "2026-11-02",
         "total": 311314,
-        "added": 0,
+        "added": 3595,
         "gap": 23.69,
-        "gap_prev": 23.69,
+        "gap_prev": 23.71,
         "swing": null,
         "swing_prev": null,
         "swing_day": null
@@ -1681,27 +2210,27 @@
     "move": {
       "chance": 83.85,
       "lock_judgment": 55.0,
-      "model_at_lock": 52.51,
-      "d_lock": 31.34,
+      "model_at_lock": 73.62,
+      "d_lock": 10.23,
       "d_lock_vs_judgment": 28.85,
-      "method_gap": -2.49,
-      "prev_day": "2026-11-28",
+      "method_gap": 18.62,
+      "prev_day": "2026-11-29",
       "chance_prev": 83.85,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 83.85,
-      "day_5d": "2026-11-24",
-      "chance_5d": 83.85,
+      "day_5d": "2026-11-25",
+      "chance_5d": 91.26,
       "reconstructed_5d": true,
-      "chance_5d_published": 92.23,
-      "d_5d": 0.0,
+      "chance_5d_published": 91.26,
+      "d_5d": -7.41,
       "margin": 3.4,
       "margin_prev": 3.4,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_mi",
     "label": "Senate · MI",
     "office": "senate",
@@ -1742,11 +2271,6 @@
     "trump_2024": 1.42,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 70.0,
-        "markets": 99.9
-      },
-      {
         "date": "2026-11-24",
         "ours": 70.0,
         "markets": 99.9
@@ -1775,6 +2299,11 @@
         "date": "2026-11-29",
         "ours": 70.0,
         "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 70.0,
+        "markets": 99.9
       }
     ],
     "source_url": "https://polymarket.com/event/michigan-senate-election-winner",
@@ -1793,10 +2322,18 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 4500400,
       "band": null,
-      "point": null,
-      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
+      "point": {
+        "point": 5180000.0,
+        "factor": 1.15,
+        "ratio": 2.17,
+        "capped": true,
+        "label": "inferred from retrieved counts"
+      },
+      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15",
+      "d": 2630000.0,
+      "r": 2450000.0
     },
     "night": {
       "midnight_margin": null,
@@ -1850,16 +2387,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 70.0,
-        "model_at_lock": 83.64,
+        "model_at_lock": 82.82,
         "chance": 83.85,
         "total": 13.85,
-        "method_gap": 13.64,
-        "since_lock": 0.21,
-        "world": 0.21,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 12.82,
+        "since_lock": 1.03,
+        "world": 1.03,
+        "n_new_polls": 13,
+        "n_polls_at_lock": 25,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -1869,17 +2406,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 83.64,
-            "margin": 3.42,
-            "delta": 13.64
+            "chance": 82.82,
+            "margin": 3.3,
+            "delta": 12.82
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: YouGov 2026-10-04 D+1.0, Mitchell Research & Communications 2026-10-01 D+5.0, Beacon Research/ Shaw & Co. Research 2026-09-28 D+1.0, Marist University 2026-09-27 D+7.0, Guidant Polling & Strategy 2026-09-27 D+5.0, New York Times / Siena University 2026-09-22 D+5.0, Cygnal/Beacon Research 2026-09-21 D+5.0, Suffolk University 2026-09-20 D+7.0; sigma at 0 days out",
             "chance": 83.85,
             "margin": 3.4,
-            "delta": 0.21
+            "delta": 1.03
           },
           {
             "kind": "generic",
@@ -1888,6 +2425,123 @@
             "chance": 83.85,
             "margin": 3.4,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "Marist University through 2026-10-18",
+            "detail": "D+2.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_MI-NOS-and-Tables_202610191238FFx09@Jal.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Michigan State University / YouGov through 2026-10-19",
+            "detail": "D+2.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://ippsr.msu.edu/sites/default/files/soss/soss95.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Glengariff Group through 2026-10-22",
+            "detail": "D+6.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://www.clickondetroit.com/news/local/2026/10/27/democratic-candidate-el-sayed-leads-michigan-us-senate-race-new-poll-finds/"
+          },
+          {
+            "kind": "poll",
+            "label": "Michigan State University /Verasight through 2026-10-23",
+            "detail": "D+8.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://polisci.msu.edu/news-events/news/smidt-poll102926.html"
+          },
+          {
+            "kind": "poll",
+            "label": "Mitchell Research & Communications through 2026-10-27",
+            "detail": "D+7.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://www.cbsnews.com/detroit/news/el-sayed-widens-lead-rogers-michigan-senate-poll/"
+          },
+          {
+            "kind": "poll",
+            "label": "SSRS through 2026-10-27",
+            "detail": "D+7.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://www.documentcloud.org/documents/28856720-cnn-poll-conducted-by-ssrs-michigan-october/"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D+4.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+8.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-michigan-atlaspollstergraph-poll-2026-11-02"
+          },
+          {
+            "kind": "poll",
+            "label": "Emerson College through 2026-11-01",
+            "detail": "D+6.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and"
+          },
+          {
+            "kind": "poll",
+            "label": "HarrisX through 2026-11-01",
+            "detail": "D+3.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://www.harrisx.com/posts/final-harrisx-2026-midterm-poll"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-11-01",
+            "detail": "D+11.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-mi-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "Research Co. through 2026-11-01",
+            "detail": "D+2.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://researchco.ca/2026/11/01/midterms-2026-one/"
+          },
+          {
+            "kind": "poll",
+            "label": "John Zogby Strategies through 2026-11-02",
+            "detail": "D+2.0 among LV voters",
+            "chance": 83.85,
+            "margin": 3.4,
+            "delta": 0.0,
+            "source_url": "https://johnzogbystrategies.com/el-sayed-leads-rogers-51-49-new-john-zogby-strategies-eve-of-election-day-poll/"
           },
           {
             "kind": "judgment",
@@ -1907,8 +2561,8 @@
       "as_of": "2026-11-03",
       "days_before": 0,
       "total": 2444449,
-      "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "ratio_2022": 2.17,
+      "share_of_2022_turnout": 54.3,
       "gap_2026": null,
       "gap_2022": null,
       "swing": null,
@@ -1931,31 +2585,51 @@
         "swing_day": null
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "MI",
+      "state_name": "Michigan",
+      "votes_cast": 2632953,
+      "absentee": 1882465,
+      "early_in_person": 750488,
+      "pct_d": 50,
+      "pct_r": 39,
+      "pct_other": 11,
+      "votes_d": 1309511,
+      "votes_r": 1003492,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/michigan-results",
+      "retrieved_at": "2026-11-30T10:06:52-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 83.85,
       "lock_judgment": 70.0,
-      "model_at_lock": 83.64,
-      "d_lock": 0.21,
+      "model_at_lock": 82.82,
+      "d_lock": 1.03,
       "d_lock_vs_judgment": 13.85,
-      "method_gap": 13.64,
-      "prev_day": "2026-11-28",
-      "chance_prev": 83.85,
+      "method_gap": 12.82,
+      "prev_day": "2026-11-29",
+      "chance_prev": 70.26,
       "prev_reconstructed": true,
-      "d_day": 0.0,
+      "d_day": 13.59,
       "chance_prev_published": 83.85,
-      "day_5d": "2026-11-24",
-      "chance_5d": 83.85,
+      "day_5d": "2026-11-25",
+      "chance_5d": 90.27,
       "reconstructed_5d": true,
-      "chance_5d_published": 90.92,
-      "d_5d": 0.0,
+      "chance_5d_published": 90.27,
+      "d_5d": -6.42,
       "margin": 3.4,
-      "margin_prev": 3.4,
+      "margin_prev": 1.83,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_sc",
     "label": "Senate · SC",
     "office": "senate",
@@ -1996,11 +2670,6 @@
     "trump_2024": 17.87,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 13.0,
-        "markets": 99.8
-      },
-      {
         "date": "2026-11-24",
         "ours": 13.0,
         "markets": 99.8
@@ -2029,6 +2698,11 @@
         "date": "2026-11-29",
         "ours": 13.0,
         "markets": 99.8
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 13.0,
+        "markets": 99.8
       }
     ],
     "source_url": "https://polymarket.com/event/south-carolina-senate-election-winner",
@@ -2047,10 +2721,18 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 1718626,
       "band": null,
-      "point": null,
-      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
+      "point": {
+        "point": 1980000.0,
+        "factor": 1.15,
+        "ratio": 1.86,
+        "capped": true,
+        "label": "inferred from retrieved counts"
+      },
+      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15",
+      "d": 930000.0,
+      "r": 1010000.0
     },
     "night": {
       "midnight_margin": null,
@@ -2104,7 +2786,7 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 20.0,
         "model_at_lock": 2.24,
         "chance": 9.84,
@@ -2112,8 +2794,8 @@
         "method_gap": -17.76,
         "since_lock": 7.6,
         "world": 7.6,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "n_new_polls": 4,
+        "n_polls_at_lock": 2,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -2152,6 +2834,42 @@
             "delta": 0.0
           },
           {
+            "kind": "poll",
+            "label": "East Carolina University through 2026-10-24",
+            "detail": "D-4.0 among LV voters",
+            "chance": 12.54,
+            "margin": -3.95,
+            "delta": 0.0,
+            "source_url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-finds-graham-leading-andrews-by-four-points"
+          },
+          {
+            "kind": "poll",
+            "label": "Targoz Media Research through 2026-10-25",
+            "detail": "D-1.0 among LV voters",
+            "chance": 12.54,
+            "margin": -3.95,
+            "delta": 0.0,
+            "source_url": "https://www.foxcarolina.com/2026/10/26/new-poll-shows-neck-and-neck-senate-race-double-digit-lead-governor-sc-midterms/"
+          },
+          {
+            "kind": "poll",
+            "label": "The Citadel through 2026-10-25",
+            "detail": "D-4.0 among LV voters",
+            "chance": 12.54,
+            "margin": -3.95,
+            "delta": 0.0,
+            "source_url": "https://poll.citadel.edu/wp-content/uploads/2026/10/The-Citadel-Poll-Oct2026.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-10-26",
+            "detail": "D+0.0 among LV voters",
+            "chance": 12.54,
+            "margin": -3.95,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/10/28/polls/times-siena-sc-poll-toplines.html"
+          },
+          {
             "kind": "judgment",
             "label": "The run's judgment",
             "detail": "the lock said 20.0, the run says 13.0",
@@ -2166,11 +2884,11 @@
       "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)"
     },
     "early_vote": {
-      "as_of": "2026-11-03",
-      "days_before": 0,
-      "total": 1086338,
-      "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "as_of": "2026-10-31",
+      "days_before": 3,
+      "total": 1043810,
+      "ratio_2022": 1.86,
+      "share_of_2022_turnout": 60.7,
       "gap_2026": null,
       "gap_2022": null,
       "swing": null,
@@ -2178,22 +2896,121 @@
       "has_baseline": false,
       "measure": "South Carolina",
       "caveat": "Who votes early is not who wins. In 2022 Democrats led the early vote in Pennsylvania and North Carolina and the results split; in 2024 Republicans led Florida's early vote and won it, while Democrats led Pennsylvania's and lost it.",
-      "source_url": "https://election.lab.ufl.edu/early-vote/2026-early-voting/",
+      "source_url": "https://scvotes.gov/wp-content/uploads/2026/11/EV-Totals-10-31-26.csv",
       "label": "retrieved",
       "in_number": false,
       "day": {
-        "last_date": "2026-11-03",
-        "prev_date": "2026-11-02",
-        "total": 1086338,
-        "added": 1796,
+        "last_date": "2026-10-31",
+        "prev_date": "2026-10-30",
+        "total": 1043810,
+        "added": 95218,
         "gap": null,
         "gap_prev": null,
         "swing": null,
         "swing_prev": null,
         "swing_day": null
+      },
+      "composition": {
+        "as_of": "2026-10-31",
+        "days_out": 3,
+        "through_2022": "2022-11-05",
+        "ratio_2022": 1.859,
+        "groups": [
+          {
+            "label": "Charleston, Richland and Greenville",
+            "share_2026": 28.4,
+            "share_2022": 28.83,
+            "change": -0.43,
+            "ratio_2022": 1.831
+          },
+          {
+            "label": "Counties Harris won in 2024",
+            "share_2026": 24.62,
+            "share_2022": 25.32,
+            "change": -0.7,
+            "ratio_2022": 1.808
+          },
+          {
+            "label": "Counties at Harris 45 percent or more of the two-party vote in 2024",
+            "share_2026": 27.98,
+            "share_2022": 28.6,
+            "change": -0.62,
+            "ratio_2022": 1.818
+          },
+          {
+            "label": "The Pee Dee (the lock's phrase, ten counties, inferred list)",
+            "share_2026": 8.69,
+            "share_2022": 8.3,
+            "change": 0.39,
+            "ratio_2022": 1.947
+          }
+        ],
+        "race": {
+          "black_ballots_2026": 12092,
+          "all_ballots_2026": 44014,
+          "black_share_2026": 27.47,
+          "black_ballots_2022_final": 14166,
+          "all_ballots_2022_final": 58583,
+          "black_share_2022_final": 24.18,
+          "white_share_2026": 69.45,
+          "note": "mail ballots returned only; the in-person early vote carries no race; 2022 is the final report, not the same point",
+          "label_kind": "retrieved"
+        },
+        "race_not_retrieved": null,
+        "geography": {
+          "by_2024_lean": {
+            "now_2026": {
+              "d_two_party": 42.11,
+              "ballots_weighted": 1043810
+            },
+            "same_point_2022": {
+              "d_two_party": 42.01,
+              "ballots_weighted": 556346
+            },
+            "weights": "each county's 2024 presidential two-party Democratic share",
+            "swing": 0.1
+          },
+          "by_primary_2026": {
+            "now_2026": {
+              "d_two_party": 55.67,
+              "ballots_weighted": 944535
+            },
+            "same_point_2022": {
+              "d_two_party": 54.99,
+              "ballots_weighted": 490058
+            },
+            "weights": "each county's Democratic share of June 2026 primary participation",
+            "swing": 0.68
+          },
+          "label": "modeled",
+          "in_number": false,
+          "note": "a model of who voted from where the ballots come from, not a count; ElectIndex's version of this method carries about a 4-point error and leans Republican at the close"
+        },
+        "source_url": "https://scvotes.gov/elections-statistics/voter-participation/",
+        "label": "retrieved"
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "SC",
+      "state_name": "South Carolina",
+      "votes_cast": 1087814,
+      "absentee": 44004,
+      "early_in_person": 1043810,
+      "pct_d": 45,
+      "pct_r": 45,
+      "pct_other": 10,
+      "votes_d": 476368,
+      "votes_r": 479748,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/south-carolina-results",
+      "retrieved_at": "2026-11-30T10:06:51-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 9.84,
       "lock_judgment": 20.0,
@@ -2201,12 +3018,12 @@
       "d_lock": 7.6,
       "d_lock_vs_judgment": -10.16,
       "method_gap": -17.76,
-      "prev_day": "2026-11-28",
+      "prev_day": "2026-11-29",
       "chance_prev": 9.84,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 9.84,
-      "day_5d": "2026-11-24",
+      "day_5d": "2026-11-25",
       "chance_5d": 9.84,
       "reconstructed_5d": true,
       "chance_5d_published": 9.84,
@@ -2217,7 +3034,7 @@
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_mn",
     "label": "Senate · MN",
     "office": "senate",
@@ -2258,11 +3075,6 @@
     "trump_2024": -4.24,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 93.0,
-        "markets": 99.9
-      },
-      {
         "date": "2026-11-24",
         "ours": 93.0,
         "markets": 99.9
@@ -2291,6 +3103,11 @@
         "date": "2026-11-29",
         "ours": 93.0,
         "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 93.0,
+        "markets": 99.9
       }
     ],
     "source_url": "https://polymarket.com/event/minnesota-senate-election-winner",
@@ -2309,7 +3126,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 2526646,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -2366,16 +3183,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 86.0,
-        "model_at_lock": 97.76,
+        "model_at_lock": 85.85,
         "chance": 98.58,
         "total": 12.58,
-        "method_gap": 11.76,
-        "since_lock": 0.82,
-        "world": 0.82,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": -0.15,
+        "since_lock": 12.73,
+        "world": 12.73,
+        "n_new_polls": 5,
+        "n_polls_at_lock": 6,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -2385,17 +3202,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 97.76,
-            "margin": 7.0,
-            "delta": 11.76
+            "chance": 85.85,
+            "margin": 3.75,
+            "delta": -0.15
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: KSTP / SurveyUSA 2026-10-12 D+3.0, Morning Consult 2026-10-07 D+4.0, Mason-Dixon Polling & Strategy 2026-10-07 D+4.0; sigma at 0 days out",
             "chance": 97.91,
             "margin": 7.0,
-            "delta": 0.15
+            "delta": 12.06
           },
           {
             "kind": "generic",
@@ -2404,6 +3221,51 @@
             "chance": 97.91,
             "margin": 7.0,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-10-26",
+            "detail": "D+14.0 among LV voters",
+            "chance": 97.91,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/10/28/polls/times-siena-mn-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "KSTP / SurveyUSA through 2026-10-28",
+            "detail": "D+7.0 among LV voters",
+            "chance": 97.91,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://kstp.com/kstp-news/top-news/kstp-surveyusa-minnesota-statewide-races-inch-left-in-final-poll-before-election-day/"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+2.0 among LV voters",
+            "chance": 97.91,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-minnesota-atlaspollstergraph-poll-2026-11-02"
+          },
+          {
+            "kind": "poll",
+            "label": "Research Co. through 2026-11-01",
+            "detail": "D+5.0 among LV voters",
+            "chance": 97.91,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://researchco.ca/2026/11/01/midterms-2026-one/"
+          },
+          {
+            "kind": "poll",
+            "label": "Survey 160 through 2026-11-01",
+            "detail": "D+9.0 among LV voters",
+            "chance": 97.91,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states"
           },
           {
             "kind": "judgment",
@@ -2424,7 +3286,7 @@
       "days_before": 1,
       "total": 886427,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 35.1,
       "gap_2026": null,
       "gap_2022": null,
       "swing": null,
@@ -2447,31 +3309,51 @@
         "swing_day": null
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "MN",
+      "state_name": "Minnesota",
+      "votes_cast": 1017724,
+      "absentee": 308568,
+      "early_in_person": 709156,
+      "pct_d": 44,
+      "pct_r": 18,
+      "pct_other": 38,
+      "votes_d": 433904,
+      "votes_r": 178976,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/minnesota-results",
+      "retrieved_at": "2026-11-30T10:06:54-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 98.58,
       "lock_judgment": 86.0,
-      "model_at_lock": 97.76,
-      "d_lock": 0.82,
+      "model_at_lock": 85.85,
+      "d_lock": 12.73,
       "d_lock_vs_judgment": 12.58,
-      "method_gap": 11.76,
-      "prev_day": "2026-11-28",
+      "method_gap": -0.15,
+      "prev_day": "2026-11-29",
       "chance_prev": 98.58,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 98.58,
-      "day_5d": "2026-11-24",
-      "chance_5d": 98.58,
+      "day_5d": "2026-11-25",
+      "chance_5d": 90.76,
       "reconstructed_5d": true,
-      "chance_5d_published": 90.92,
-      "d_5d": 0.0,
+      "chance_5d_published": 90.76,
+      "d_5d": 7.82,
       "margin": 7.54,
       "margin_prev": 7.54,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_nh",
     "label": "Senate · NH",
     "office": "senate",
@@ -2512,11 +3394,6 @@
     "trump_2024": -2.78,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 94.0,
-        "markets": 99.9
-      },
-      {
         "date": "2026-11-24",
         "ours": 94.0,
         "markets": 99.9
@@ -2543,6 +3420,11 @@
       },
       {
         "date": "2026-11-29",
+        "ours": 94.0,
+        "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
         "ours": 94.0,
         "markets": 99.9
       }
@@ -2620,16 +3502,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 86.0,
-        "model_at_lock": 97.76,
+        "model_at_lock": 96.78,
         "chance": 98.71,
         "total": 12.71,
-        "method_gap": 11.76,
-        "since_lock": 0.95,
-        "world": 0.95,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 10.78,
+        "since_lock": 1.93,
+        "world": 1.93,
+        "n_new_polls": 4,
+        "n_polls_at_lock": 16,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -2639,17 +3521,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 97.76,
-            "margin": 7.0,
-            "delta": 11.76
+            "chance": 96.78,
+            "margin": 6.46,
+            "delta": 10.78
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: YouGov 2026-10-05 D+8.0, Saint Anselm College 2026-09-29 D+7.0, New York Times / Siena University 2026-09-22 D+5.0, University of New Hampshire 2026-09-21 D+8.0; sigma at 0 days out",
             "chance": 97.91,
             "margin": 7.0,
-            "delta": 0.15
+            "delta": 1.13
           },
           {
             "kind": "generic",
@@ -2658,6 +3540,42 @@
             "chance": 97.91,
             "margin": 7.0,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "UMass Lowell / YouGov through 2026-10-19",
+            "detail": "D+7.0 among LV voters",
+            "chance": 97.91,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx"
+          },
+          {
+            "kind": "poll",
+            "label": "Saint Anselm College through 2026-10-20",
+            "detail": "D+7.0 among LV voters",
+            "chance": 97.91,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://www.anselm.edu/about/anselmian-hub/news/new-saint-anselm-college-poll-finds-democrats-leading-congressional-races-affordability-concerns-shape-election-landscape"
+          },
+          {
+            "kind": "poll",
+            "label": "University of New Hampshire through 2026-10-31",
+            "detail": "D+12.0 among LV voters",
+            "chance": 97.91,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://scholars.unh.edu/survey_center_polls/1011/"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+8.0 among LV voters",
+            "chance": 97.91,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-new-hampshire-atlaspollstergraph-poll-2026-11-02"
           },
           {
             "kind": "judgment",
@@ -2678,27 +3596,27 @@
     "move": {
       "chance": 98.71,
       "lock_judgment": 86.0,
-      "model_at_lock": 97.76,
-      "d_lock": 0.95,
+      "model_at_lock": 96.78,
+      "d_lock": 1.93,
       "d_lock_vs_judgment": 12.71,
-      "method_gap": 11.76,
-      "prev_day": "2026-11-28",
+      "method_gap": 10.78,
+      "prev_day": "2026-11-29",
       "chance_prev": 98.71,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 98.71,
-      "day_5d": "2026-11-24",
-      "chance_5d": 98.71,
+      "day_5d": "2026-11-25",
+      "chance_5d": 99.14,
       "reconstructed_5d": true,
-      "chance_5d_published": 99.34,
-      "d_5d": 0.0,
+      "chance_5d_published": 99.14,
+      "d_5d": -0.43,
       "margin": 7.67,
       "margin_prev": 7.67,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_fl",
     "label": "Senate · FL special",
     "office": "senate",
@@ -2739,11 +3657,6 @@
     "trump_2024": 13.1,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 6.0,
-        "markets": 0.1
-      },
-      {
         "date": "2026-11-24",
         "ours": 6.0,
         "markets": 0.1
@@ -2772,6 +3685,11 @@
         "date": "2026-11-29",
         "ours": 6.0,
         "markets": 0.1
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 6.0,
+        "markets": 0.1
       }
     ],
     "source_url": "https://polymarket.com/event/florida-senate-election-winner",
@@ -2790,7 +3708,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 7796916,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -2847,16 +3765,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 11.0,
-        "model_at_lock": 2.04,
+        "model_at_lock": 2.61,
         "chance": 1.29,
         "total": -9.71,
-        "method_gap": -8.96,
-        "since_lock": -0.75,
-        "world": -0.75,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": -8.39,
+        "since_lock": -1.32,
+        "world": -1.32,
+        "n_new_polls": 9,
+        "n_polls_at_lock": 15,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -2866,17 +3784,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 2.04,
-            "margin": -7.14,
-            "delta": -8.96
+            "chance": 2.61,
+            "margin": -6.78,
+            "delta": -8.39
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: Univision / YouGov 2026-10-15 D-9.0, ActiVote 2026-10-15 D-6.0, MDW Communications 2026-10-10 D-6.0, Stetson University 2026-10-09 D-11.0, St. Pete Polls 2026-10-07 D-2.0, YouGov 2026-10-05 D-5.0, Targoz Market Research 2026-10-04 D-10.0, Mason-Dixon 2026-10-01 D-10.0, Stetson University 2026-09-21 D-11.0; sigma at 0 days out",
             "chance": 1.94,
             "margin": -7.11,
-            "delta": -0.1
+            "delta": -0.67
           },
           {
             "kind": "generic",
@@ -2885,6 +3803,87 @@
             "chance": 1.94,
             "margin": -7.11,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "University of North Florida through 2026-10-19",
+            "detail": "D-4.0 among LV voters",
+            "chance": 1.94,
+            "margin": -7.11,
+            "delta": 0.0,
+            "source_url": "https://static1.squarespace.com/static/6994d571bce3436c60d86870/t/6ad8a5ec13c20404a1f8052b/1792583148294/UNF+PORL+FALL+Statewide+2026+FLLV+-+Press+Release+1021+EMBARGO.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-10-25",
+            "detail": "D-6.0 among LV voters",
+            "chance": 1.94,
+            "margin": -7.11,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/10/28/polls/times-siena-fl-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "ActiVote through 2026-10-27",
+            "detail": "D-6.0 among LV voters",
+            "chance": 1.94,
+            "margin": -7.11,
+            "delta": 0.0,
+            "source_url": "https://www.activote.net/polls/2026/fl-u-s-senate/"
+          },
+          {
+            "kind": "poll",
+            "label": "St. Pete Polls through 2026-10-27",
+            "detail": "D-4.0 among LV voters",
+            "chance": 1.94,
+            "margin": -7.11,
+            "delta": 0.0,
+            "source_url": "https://data.ddhq.io/polls/2026/10/28/St.-Pete-Polls-Florida"
+          },
+          {
+            "kind": "poll",
+            "label": "Political Matrix/The Listener Group through 2026-10-28",
+            "detail": "D-6.0 among LV voters",
+            "chance": 1.94,
+            "margin": -7.11,
+            "delta": 0.0,
+            "source_url": "https://palafoxproductions.com/new-florida-statewide-poll-for-november-election/"
+          },
+          {
+            "kind": "poll",
+            "label": "Targoz Market Research through 2026-10-29",
+            "detail": "D-9.0 among LV voters",
+            "chance": 1.94,
+            "margin": -7.11,
+            "delta": 0.0,
+            "source_url": "https://www.targoz.com/market-matters-blog/2026/11/2/republicans-lead-all-five-florida-statewide-races"
+          },
+          {
+            "kind": "poll",
+            "label": "Big Data Poll through 2026-10-30",
+            "detail": "D-7.0 among LV voters",
+            "chance": 1.94,
+            "margin": -7.11,
+            "delta": 0.0,
+            "source_url": "https://www.bigdatapoll.com/blog/sunshine-state-poll-ashley-moody-leads-angie-craig-governors-race-tight/"
+          },
+          {
+            "kind": "poll",
+            "label": "Stetson University through 2026-10-30",
+            "detail": "D-4.0 among RV voters",
+            "chance": 1.94,
+            "margin": -7.11,
+            "delta": 0.0,
+            "source_url": "https://www.stetson.edu/artsci/cpor/media/cpor-fall-2026-report-wave-3-october.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Research Co. through 2026-11-02",
+            "detail": "D-7.0 among LV voters",
+            "chance": 1.94,
+            "margin": -7.11,
+            "delta": 0.0,
+            "source_url": "https://researchco.ca/2026/11/02/midterms-2026-two/"
           },
           {
             "kind": "judgment",
@@ -2901,12 +3900,12 @@
       "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)"
     },
     "early_vote": {
-      "as_of": "2026-11-18",
-      "days_before": -15,
-      "total": 5548040,
+      "as_of": "2026-11-03",
+      "days_before": 0,
+      "total": 5465190,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
-      "gap_2026": -2.3,
+      "share_of_2022_turnout": 70.1,
+      "gap_2026": -2.4,
       "gap_2022": null,
       "swing": null,
       "has_party": true,
@@ -2917,12 +3916,12 @@
       "label": "retrieved",
       "in_number": false,
       "day": {
-        "last_date": "2026-11-18",
-        "prev_date": "2026-11-17",
-        "total": 5548040,
-        "added": 6,
-        "gap": -2.28,
-        "gap_prev": -2.28,
+        "last_date": "2026-11-03",
+        "prev_date": "2026-11-02",
+        "total": 5465190,
+        "added": 56398,
+        "gap": -2.36,
+        "gap_prev": -2.46,
         "swing": null,
         "swing_prev": null,
         "swing_day": null
@@ -2932,27 +3931,27 @@
     "move": {
       "chance": 1.29,
       "lock_judgment": 11.0,
-      "model_at_lock": 2.04,
-      "d_lock": -0.75,
+      "model_at_lock": 2.61,
+      "d_lock": -1.32,
       "d_lock_vs_judgment": -9.71,
-      "method_gap": -8.96,
-      "prev_day": "2026-11-28",
-      "chance_prev": 1.29,
+      "method_gap": -8.39,
+      "prev_day": "2026-11-29",
+      "chance_prev": 5.56,
       "prev_reconstructed": true,
-      "d_day": 0.0,
+      "d_day": -4.27,
       "chance_prev_published": 1.29,
-      "day_5d": "2026-11-24",
-      "chance_5d": 1.29,
+      "day_5d": "2026-11-25",
+      "chance_5d": 3.89,
       "reconstructed_5d": true,
-      "chance_5d_published": 3.5,
-      "d_5d": 0.0,
+      "chance_5d_published": 3.89,
+      "d_5d": -2.6,
       "margin": -7.67,
-      "margin_prev": -7.67,
+      "margin_prev": -5.48,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_nc",
     "label": "Senate · NC",
     "office": "senate",
@@ -2993,11 +3992,6 @@
     "trump_2024": 3.21,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 96.0,
-        "markets": 99.8
-      },
-      {
         "date": "2026-11-24",
         "ours": 96.0,
         "markets": 99.8
@@ -3026,6 +4020,11 @@
         "date": "2026-11-29",
         "ours": 96.0,
         "markets": 99.8
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 96.0,
+        "markets": 99.8
       }
     ],
     "source_url": "https://polymarket.com/event/north-carolina-senate-election-winner",
@@ -3044,10 +4043,18 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 3790202,
       "band": null,
-      "point": null,
-      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
+      "point": {
+        "point": 4360000.0,
+        "factor": 1.15,
+        "ratio": 1.29,
+        "capped": true,
+        "label": "inferred from retrieved counts"
+      },
+      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15",
+      "d": 2310000.0,
+      "r": 1960000.0
     },
     "night": {
       "midnight_margin": null,
@@ -3101,16 +4108,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 95.0,
-        "model_at_lock": 98.79,
+        "model_at_lock": 99.78,
         "chance": 99.01,
         "total": 4.01,
-        "method_gap": 3.79,
-        "since_lock": 0.22,
-        "world": 0.22,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 4.78,
+        "since_lock": -0.77,
+        "world": -0.77,
+        "n_new_polls": 5,
+        "n_polls_at_lock": 28,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -3120,17 +4127,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 98.79,
-            "margin": 7.87,
-            "delta": 3.79
+            "chance": 99.78,
+            "margin": 9.95,
+            "delta": 4.78
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: SurveyUSA 2026-10-11 D+14.0, Elon University / YouGov 2026-10-08 D+13.0, East Carolina University 2026-10-03 D+7.0, Big Data Poll 2026-09-29 D+12.0, Opinion Diagnostics 2026-09-20 D+10.0, Fabrizio Ward/ Impact Research 2026-09-20 D+11.0; sigma at 0 days out",
             "chance": 98.86,
             "margin": 7.83,
-            "delta": 0.07
+            "delta": -0.92
           },
           {
             "kind": "generic",
@@ -3139,6 +4146,51 @@
             "chance": 98.86,
             "margin": 7.83,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "ActiVote through 2026-10-20",
+            "detail": "D+14.0 among LV voters",
+            "chance": 98.86,
+            "margin": 7.83,
+            "delta": 0.0,
+            "source_url": "https://www.activote.net/polls/2026/nc-u-s-senate/"
+          },
+          {
+            "kind": "poll",
+            "label": "High Point University / YouGov through 2026-10-20",
+            "detail": "D+14.0 among LV voters",
+            "chance": 98.86,
+            "margin": 7.83,
+            "delta": 0.0,
+            "source_url": "https://www.highpoint.edu/blog/2026/10/hpu-yougov-poll-north-carolina-likely-voters-weigh-in-on-u-s-senate-race-and-more/"
+          },
+          {
+            "kind": "poll",
+            "label": "East Carolina University through 2026-10-29",
+            "detail": "D+9.0 among LV voters",
+            "chance": 98.86,
+            "margin": 7.83,
+            "delta": 0.0,
+            "source_url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-9-points-as-election-day-nears"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D+11.0 among LV voters",
+            "chance": 98.86,
+            "margin": 7.83,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_nc_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+14.0 among LV voters",
+            "chance": 98.86,
+            "margin": 7.83,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-north-carolina-atlaspollstergraph-poll-2026-11-02"
           },
           {
             "kind": "judgment",
@@ -3155,58 +4207,58 @@
       "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)"
     },
     "early_vote": {
-      "as_of": "2026-11-20",
-      "days_before": -17,
-      "total": 2837522,
-      "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "as_of": "2026-11-03",
+      "days_before": 0,
+      "total": 2823772,
+      "ratio_2022": 1.29,
+      "share_of_2022_turnout": 74.5,
       "gap_2026": 12.3,
-      "gap_2022": null,
-      "swing": null,
+      "gap_2022": 7.1,
+      "swing": 5.2,
       "has_party": true,
-      "has_baseline": false,
+      "has_baseline": true,
       "measure": "North Carolina",
       "caveat": "Who votes early is not who wins. In 2022 Democrats led the early vote in Pennsylvania and North Carolina and the results split; in 2024 Republicans led Florida's early vote and won it, while Democrats led Pennsylvania's and lost it.",
-      "source_url": "https://electindex.com/early-vote/",
+      "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/absentee_20261103.zip",
       "label": "retrieved",
       "in_number": false,
       "day": {
-        "last_date": "2026-11-20",
-        "prev_date": "2026-11-19",
-        "total": 2837522,
-        "added": 0,
-        "gap": 12.29,
-        "gap_prev": 12.29,
-        "swing": null,
-        "swing_prev": null,
-        "swing_day": null
+        "last_date": "2026-11-03",
+        "prev_date": "2026-11-02",
+        "total": 2823772,
+        "added": 6416,
+        "gap": 12.23,
+        "gap_prev": 12.21,
+        "swing": 5.13,
+        "swing_prev": 5.25,
+        "swing_day": -0.12
       }
     },
     "modeled_party": null,
     "move": {
       "chance": 99.01,
       "lock_judgment": 95.0,
-      "model_at_lock": 98.79,
-      "d_lock": 0.22,
+      "model_at_lock": 99.78,
+      "d_lock": -0.77,
       "d_lock_vs_judgment": 4.01,
-      "method_gap": 3.79,
-      "prev_day": "2026-11-28",
+      "method_gap": 4.78,
+      "prev_day": "2026-11-29",
       "chance_prev": 99.01,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 99.01,
-      "day_5d": "2026-11-24",
-      "chance_5d": 99.01,
+      "day_5d": "2026-11-25",
+      "chance_5d": 99.78,
       "reconstructed_5d": true,
-      "chance_5d_published": 99.8,
-      "d_5d": 0.0,
+      "chance_5d_published": 99.78,
+      "d_5d": -0.77,
       "margin": 8.01,
       "margin_prev": 8.01,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "senate_ga",
     "label": "Senate · GA",
     "office": "senate",
@@ -3247,11 +4299,6 @@
     "trump_2024": 2.19,
     "trend7": [
       {
-        "date": "2026-11-23",
-        "ours": 96.0,
-        "markets": 99.8
-      },
-      {
         "date": "2026-11-24",
         "ours": 96.0,
         "markets": 99.8
@@ -3280,6 +4327,11 @@
         "date": "2026-11-29",
         "ours": 96.0,
         "markets": 99.8
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 96.0,
+        "markets": 99.8
       }
     ],
     "source_url": "https://polymarket.com/event/georgia-senate-election-winner",
@@ -3298,7 +4350,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 3964926,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -3355,7 +4407,7 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 95.0,
         "model_at_lock": 98.79,
         "chance": 99.01,
@@ -3363,8 +4415,8 @@
         "method_gap": 3.79,
         "since_lock": 0.22,
         "world": 0.22,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "n_new_polls": 3,
+        "n_polls_at_lock": 6,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -3395,6 +4447,33 @@
             "delta": 0.0
           },
           {
+            "kind": "poll",
+            "label": "University of Georgia through 2026-10-15",
+            "detail": "D+8.0 among LV voters",
+            "chance": 98.86,
+            "margin": 7.83,
+            "delta": 0.0,
+            "source_url": "https://www.ajc.com/politics/2026/10/ajc-poll-ossoff-leads-collins-in-georgias-us-senate-race/"
+          },
+          {
+            "kind": "poll",
+            "label": "ActiVote through 2026-10-20",
+            "detail": "D+8.0 among LV voters",
+            "chance": 98.86,
+            "margin": 7.83,
+            "delta": 0.0,
+            "source_url": "https://www.activote.net/polls/2026/ga-u-s-senate/"
+          },
+          {
+            "kind": "poll",
+            "label": "Research Co. through 2026-11-02",
+            "detail": "D+10.0 among LV voters",
+            "chance": 98.86,
+            "margin": 7.83,
+            "delta": 0.0,
+            "source_url": "https://researchco.ca/2026/11/02/midterms-2026-two/"
+          },
+          {
             "kind": "judgment",
             "label": "The run's judgment",
             "detail": "the lock said 95.0, the run says 96.0",
@@ -3413,7 +4492,7 @@
       "days_before": 0,
       "total": 2834893,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 71.5,
       "gap_2026": null,
       "gap_2022": null,
       "swing": null,
@@ -3436,7 +4515,27 @@
         "swing_day": null
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "GA",
+      "state_name": "Georgia",
+      "votes_cast": 2847033,
+      "absentee": 141710,
+      "early_in_person": 2705323,
+      "pct_d": 54,
+      "pct_r": 40,
+      "pct_other": 6,
+      "votes_d": 1514267,
+      "votes_r": 1142444,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/georgia-results",
+      "retrieved_at": "2026-11-30T10:06:47-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 99.01,
       "lock_judgment": 95.0,
@@ -3444,23 +4543,23 @@
       "d_lock": 0.22,
       "d_lock_vs_judgment": 4.01,
       "method_gap": 3.79,
-      "prev_day": "2026-11-28",
-      "chance_prev": 99.01,
+      "prev_day": "2026-11-29",
+      "chance_prev": 97.91,
       "prev_reconstructed": true,
-      "d_day": 0.0,
+      "d_day": 1.1,
       "chance_prev_published": 99.01,
-      "day_5d": "2026-11-24",
-      "chance_5d": 99.01,
+      "day_5d": "2026-11-25",
+      "chance_5d": 98.28,
       "reconstructed_5d": true,
-      "chance_5d_published": 98.48,
-      "d_5d": 0.0,
+      "chance_5d_published": 98.28,
+      "d_5d": 0.73,
       "margin": 8.01,
-      "margin_prev": 8.01,
+      "margin_prev": 7.0,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "gov_ga",
     "label": "Governor · GA",
     "office": "governor",
@@ -3496,15 +4595,10 @@
     "brief_headline": null,
     "upset": null,
     "incumbent_party": "R",
-    "cand_d": null,
-    "cand_r": null,
+    "cand_d": "Keisha Lance Bottoms",
+    "cand_r": "Rick Jackson",
     "trump_2024": 2.19,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 50.0,
-        "markets": 99.8
-      },
       {
         "date": "2026-11-24",
         "ours": 50.0,
@@ -3534,6 +4628,11 @@
         "date": "2026-11-29",
         "ours": 50.0,
         "markets": 99.8
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 50.0,
+        "markets": 99.8
       }
     ],
     "source_url": "https://polymarket.com/event/georgia-governor-winner-2026",
@@ -3552,7 +4651,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 3964926,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -3609,16 +4708,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 50.0,
-        "model_at_lock": 50.0,
+        "model_at_lock": 46.82,
         "chance": 61.08,
         "total": 11.08,
-        "method_gap": 0.0,
-        "since_lock": 11.08,
-        "world": 11.08,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": -3.18,
+        "since_lock": 14.26,
+        "world": 14.26,
+        "n_new_polls": 3,
+        "n_polls_at_lock": 6,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -3628,25 +4727,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 50.0,
-            "margin": 0.0,
-            "delta": 0.0
-          },
-          {
-            "kind": "ratings",
-            "label": "Ratings moved to today's",
-            "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 60 today",
-            "chance": 56.72,
-            "margin": 1.25,
-            "delta": 6.72
+            "chance": 46.82,
+            "margin": -0.59,
+            "delta": -3.18
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: University of Georgia 2026-10-15 D-1.0; sigma at 0 days out",
             "chance": 61.08,
             "margin": 1.25,
-            "delta": 4.36
+            "delta": 14.26
           },
           {
             "kind": "generic",
@@ -3655,6 +4746,33 @@
             "chance": 61.08,
             "margin": 1.25,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "ActiVote through 2026-10-20",
+            "detail": "D-3.0 among LV voters",
+            "chance": 61.08,
+            "margin": 1.25,
+            "delta": 0.0,
+            "source_url": "https://www.activote.net/polls/2026/ga-governor/"
+          },
+          {
+            "kind": "poll",
+            "label": "State Navigate through 2026-10-27",
+            "detail": "D+3.0 among LV voters",
+            "chance": 61.08,
+            "margin": 1.25,
+            "delta": 0.0,
+            "source_url": "https://articles.statenavigate.com/ga/keisha-lance-bottoms-holds-narrow-lead-in-georgia-governor-race/"
+          },
+          {
+            "kind": "poll",
+            "label": "Research Co. through 2026-11-02",
+            "detail": "D+1.0 among LV voters",
+            "chance": 61.08,
+            "margin": 1.25,
+            "delta": 0.0,
+            "source_url": "https://researchco.ca/2026/11/02/midterms-2026-two/"
           },
           {
             "kind": "judgment",
@@ -3675,7 +4793,7 @@
       "days_before": 0,
       "total": 2834893,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 71.5,
       "gap_2026": null,
       "gap_2022": null,
       "swing": null,
@@ -3698,31 +4816,51 @@
         "swing_day": null
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "GA",
+      "state_name": "Georgia",
+      "votes_cast": 2847033,
+      "absentee": 141710,
+      "early_in_person": 2705323,
+      "pct_d": 54,
+      "pct_r": 40,
+      "pct_other": 6,
+      "votes_d": 1514267,
+      "votes_r": 1142444,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/georgia-results",
+      "retrieved_at": "2026-11-30T10:06:47-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 61.08,
       "lock_judgment": 50.0,
-      "model_at_lock": 50.0,
-      "d_lock": 11.08,
+      "model_at_lock": 46.82,
+      "d_lock": 14.26,
       "d_lock_vs_judgment": 11.08,
-      "method_gap": 0.0,
-      "prev_day": "2026-11-28",
-      "chance_prev": 61.08,
+      "method_gap": -3.18,
+      "prev_day": "2026-11-29",
+      "chance_prev": 50.72,
       "prev_reconstructed": true,
-      "d_day": 0.0,
+      "d_day": 10.36,
       "chance_prev_published": 61.08,
-      "day_5d": "2026-11-24",
-      "chance_5d": 61.08,
+      "day_5d": "2026-11-25",
+      "chance_5d": 52.87,
       "reconstructed_5d": true,
-      "chance_5d_published": 53.23,
-      "d_5d": 0.0,
+      "chance_5d_published": 52.87,
+      "d_5d": 8.21,
       "margin": 1.25,
-      "margin_prev": 1.25,
+      "margin_prev": 0.08,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "gov_nv",
     "label": "Governor · NV",
     "office": "governor",
@@ -3758,15 +4896,10 @@
     "brief_headline": null,
     "upset": null,
     "incumbent_party": "R",
-    "cand_d": null,
-    "cand_r": null,
+    "cand_d": "Aaron Ford",
+    "cand_r": "Joe Lombardo",
     "trump_2024": 3.1,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 42.0,
-        "markets": 99.9
-      },
       {
         "date": "2026-11-24",
         "ours": 42.0,
@@ -3796,6 +4929,11 @@
         "date": "2026-11-29",
         "ours": 42.0,
         "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 42.0,
+        "markets": 99.9
       }
     ],
     "source_url": "https://polymarket.com/event/nevada-governor-winner-2026",
@@ -3814,7 +4952,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 1023617,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -3850,7 +4988,7 @@
       "inc_sign": null,
       "incumbent": "Joe Lombardo",
       "appointed": false,
-      "incumbent_on_ballot": false,
+      "incumbent_on_ballot": true,
       "m_p": null,
       "n_polls": 0,
       "n_eff": 0.0,
@@ -3871,16 +5009,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 45.0,
-        "model_at_lock": 47.52,
+        "model_at_lock": 42.22,
         "chance": 45.96,
         "total": 0.96,
-        "method_gap": 2.52,
-        "since_lock": -1.56,
-        "world": -1.56,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": -2.78,
+        "since_lock": 3.74,
+        "world": 3.74,
+        "n_new_polls": 1,
+        "n_polls_at_lock": 7,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -3890,17 +5028,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 47.52,
-            "margin": -0.46,
-            "delta": 2.52
+            "chance": 42.22,
+            "margin": -1.45,
+            "delta": -2.78
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: Noble Predictive Insights 2026-09-26 D-2.0; sigma at 0 days out",
             "chance": 47.49,
             "margin": -0.28,
-            "delta": -0.03
+            "delta": 5.27
           },
           {
             "kind": "generic",
@@ -3909,6 +5047,15 @@
             "chance": 47.49,
             "margin": -0.28,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "Noble Predictive Insights through 2026-10-28",
+            "detail": "D+0.0 among LV voters",
+            "chance": 47.49,
+            "margin": -0.28,
+            "delta": 0.0,
+            "source_url": "https://www.noblepredictiveinsights.com/post/nevada-poll-of-record-lombardo-ford-deadlocked-at-47"
           },
           {
             "kind": "judgment",
@@ -3929,7 +5076,7 @@
       "days_before": -4,
       "total": 1094834,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 107.0,
       "gap_2026": 3.4,
       "gap_2022": null,
       "swing": null,
@@ -3956,19 +5103,19 @@
     "move": {
       "chance": 45.96,
       "lock_judgment": 45.0,
-      "model_at_lock": 47.52,
-      "d_lock": -1.56,
+      "model_at_lock": 42.22,
+      "d_lock": 3.74,
       "d_lock_vs_judgment": 0.96,
-      "method_gap": 2.52,
-      "prev_day": "2026-11-28",
+      "method_gap": -2.78,
+      "prev_day": "2026-11-29",
       "chance_prev": 45.96,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 45.96,
-      "day_5d": "2026-11-24",
+      "day_5d": "2026-11-25",
       "chance_5d": 45.96,
       "reconstructed_5d": true,
-      "chance_5d_published": 42.67,
+      "chance_5d_published": 45.96,
       "d_5d": 0.0,
       "margin": -0.45,
       "margin_prev": -0.45,
@@ -3976,7 +5123,7 @@
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "gov_oh",
     "label": "Governor · OH",
     "office": "governor",
@@ -4012,15 +5159,10 @@
     "brief_headline": null,
     "upset": null,
     "incumbent_party": "R",
-    "cand_d": null,
-    "cand_r": null,
+    "cand_d": "Amy Acton",
+    "cand_r": "Vivek Ramaswamy",
     "trump_2024": 11.21,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 60.0,
-        "markets": 99.8
-      },
       {
         "date": "2026-11-24",
         "ours": 60.0,
@@ -4050,6 +5192,11 @@
         "date": "2026-11-29",
         "ours": 60.0,
         "markets": 99.8
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 60.0,
+        "markets": 99.8
       }
     ],
     "source_url": "https://polymarket.com/event/ohio-governor-winner-2026",
@@ -4068,7 +5215,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 4201368,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -4125,16 +5272,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 62.0,
-        "model_at_lock": 56.08,
+        "model_at_lock": 76.22,
         "chance": 75.46,
         "total": 13.46,
-        "method_gap": -5.92,
-        "since_lock": 19.38,
-        "world": 19.38,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 14.22,
+        "since_lock": -0.76,
+        "world": -0.76,
+        "n_new_polls": 14,
+        "n_polls_at_lock": 13,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -4144,25 +5291,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 56.08,
-            "margin": 1.13,
-            "delta": -5.92
-          },
-          {
-            "kind": "ratings",
-            "label": "Ratings moved to today's",
-            "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 70 today",
-            "chance": 68.84,
-            "margin": 3.63,
-            "delta": 12.76
+            "chance": 76.22,
+            "margin": 5.27,
+            "delta": 14.22
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: Bowling Green State University / YouGov 2026-10-09 D+6.0, SSRS 2026-10-05 D+8.0, New York Times / Siena University 2026-10-01 D+4.0, YouGov 2026-09-30 D+4.0, Suffolk University 2026-09-27 D+9.0, Marist University 2026-09-27 D+6.0; sigma at 0 days out",
             "chance": 76.31,
             "margin": 3.18,
-            "delta": 7.47
+            "delta": 0.09
           },
           {
             "kind": "generic",
@@ -4171,6 +5310,132 @@
             "chance": 76.31,
             "margin": 3.18,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "GS Strategy Group/ New River Strategies through 2026-10-13",
+            "detail": "D+5.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october"
+          },
+          {
+            "kind": "poll",
+            "label": "Marist University through 2026-10-18",
+            "detail": "D+8.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_OH-NOS-and-Tables_202610191215zz9hjdV2l.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "ActiVote through 2026-10-19",
+            "detail": "D-2.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://www.activote.net/polls/2026/oh-governor/"
+          },
+          {
+            "kind": "poll",
+            "label": "Beacon Research/ Shaw & Co. Research through 2026-10-19",
+            "detail": "D+2.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/fox_october-15-19-2026_ohio_topline_october-21-release.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Verasight/VoteHub through 2026-10-20",
+            "detail": "D+1.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://cdn.votehub.com/pdfs/VoteHub_Verasight_Oct_2026_Ohio_Report_D1CB7735.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Suffolk University through 2026-10-26",
+            "detail": "D+4.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/10_28_2026_ohio_statewide_marginals.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D+6.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_oh_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "ActiVote through 2026-10-31",
+            "detail": "D+2.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://www.activote.net/polls/2026/oh-governor/"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+8.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-ohio-atlaspollstergraph-poll-2026-11-02"
+          },
+          {
+            "kind": "poll",
+            "label": "Emerson College through 2026-11-01",
+            "detail": "D+0.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and"
+          },
+          {
+            "kind": "poll",
+            "label": "HarrisX through 2026-11-01",
+            "detail": "D-2.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://www.harrisx.com/posts/final-harrisx-2026-midterm-poll"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-11-01",
+            "detail": "D+6.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-oh-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "Research Co. through 2026-11-01",
+            "detail": "D+6.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://researchco.ca/2026/11/01/midterms-2026-one/"
+          },
+          {
+            "kind": "poll",
+            "label": "Survey 160 through 2026-11-01",
+            "detail": "D+7.0 among LV voters",
+            "chance": 76.31,
+            "margin": 3.18,
+            "delta": 0.0,
+            "source_url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states"
           },
           {
             "kind": "judgment",
@@ -4187,11 +5452,11 @@
       "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)"
     },
     "early_vote": {
-      "as_of": "2026-11-26",
-      "days_before": -23,
+      "as_of": "2026-11-30",
+      "days_before": -27,
       "total": 1777904,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 42.3,
       "gap_2026": 2.0,
       "gap_2022": null,
       "swing": null,
@@ -4203,8 +5468,8 @@
       "label": "retrieved",
       "in_number": false,
       "day": {
-        "last_date": "2026-11-26",
-        "prev_date": "2026-11-25",
+        "last_date": "2026-11-30",
+        "prev_date": "2026-11-26",
         "total": 1777904,
         "added": 0,
         "gap": 1.96,
@@ -4214,31 +5479,51 @@
         "swing_day": null
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "OH",
+      "state_name": "Ohio",
+      "votes_cast": 1780871,
+      "absentee": 679883,
+      "early_in_person": 1100988,
+      "pct_d": 48,
+      "pct_r": 43,
+      "pct_other": 9,
+      "votes_d": 832793,
+      "votes_r": 765229,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/ohio-results",
+      "retrieved_at": "2026-11-30T10:06:47-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 75.46,
       "lock_judgment": 62.0,
-      "model_at_lock": 56.08,
-      "d_lock": 19.38,
+      "model_at_lock": 76.22,
+      "d_lock": -0.76,
       "d_lock_vs_judgment": 13.46,
-      "method_gap": -5.92,
-      "prev_day": "2026-11-28",
+      "method_gap": 14.22,
+      "prev_day": "2026-11-29",
       "chance_prev": 75.46,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 75.46,
-      "day_5d": "2026-11-24",
-      "chance_5d": 75.46,
+      "day_5d": "2026-11-25",
+      "chance_5d": 81.4,
       "reconstructed_5d": true,
-      "chance_5d_published": 82.44,
-      "d_5d": 0.0,
+      "chance_5d_published": 81.4,
+      "d_5d": -5.94,
       "margin": 3.06,
       "margin_prev": 3.06,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "gov_ks",
     "label": "Governor · KS",
     "office": "governor",
@@ -4271,18 +5556,13 @@
     "flag_today": null,
     "flag_triggers": [],
     "verdict_today": "No",
-    "brief_headline": "Count unchanged, model now leans Masterson against the AP call",
+    "brief_headline": "Count unchanged, model still on the wrong side of it",
     "upset": null,
     "incumbent_party": "D",
-    "cand_d": null,
-    "cand_r": null,
+    "cand_d": "Cindy Holscher",
+    "cand_r": "Ty Masterson",
     "trump_2024": 16.12,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 30.0,
-        "markets": 99.9
-      },
       {
         "date": "2026-11-24",
         "ours": 30.0,
@@ -4312,6 +5592,11 @@
         "date": "2026-11-29",
         "ours": 30.0,
         "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 30.0,
+        "markets": 99.9
       }
     ],
     "source_url": "https://polymarket.com/event/kansas-governor-winner-2026",
@@ -4330,7 +5615,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 1008998,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -4387,16 +5672,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 27.0,
-        "model_at_lock": 25.98,
+        "model_at_lock": 27.97,
         "chance": 29.36,
         "total": 2.36,
-        "method_gap": -1.02,
-        "since_lock": 3.38,
-        "world": 3.38,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 0.97,
+        "since_lock": 1.39,
+        "world": 1.39,
+        "n_new_polls": 7,
+        "n_polls_at_lock": 3,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -4406,25 +5691,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 25.98,
-            "margin": -4.76,
-            "delta": -1.02
-          },
-          {
-            "kind": "ratings",
-            "label": "Ratings moved to today's",
-            "detail": "the raters' consensus chance for the Democrat, 30 on Oct 16 and 40 today",
-            "chance": 31.74,
-            "margin": -3.51,
-            "delta": 5.76
+            "chance": 27.97,
+            "margin": -4.31,
+            "delta": 0.97
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: YouGov 2026-10-04 D-3.0, New York Times / Siena University 2026-09-30 D-5.0; sigma at 0 days out",
             "chance": 27.83,
             "margin": -2.61,
-            "delta": -3.91
+            "delta": -0.14
           },
           {
             "kind": "generic",
@@ -4433,6 +5710,69 @@
             "chance": 27.83,
             "margin": -2.61,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "SSRS through 2026-10-26",
+            "detail": "D-5.0 among LV voters",
+            "chance": 27.83,
+            "margin": -2.61,
+            "delta": 0.0,
+            "source_url": "https://www.documentcloud.org/documents/28856723-cnn-poll-conducted-by-ssrs-kansas-october/"
+          },
+          {
+            "kind": "poll",
+            "label": "The Washington Post / SSPG through 2026-10-26",
+            "detail": "D+6.0 among LV voters",
+            "chance": 27.83,
+            "margin": -2.61,
+            "delta": 0.0,
+            "source_url": "https://www.washingtonpost.com/documents/91bad124-1d3a-437b-b1ba-07af61cb729d.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Emerson College through 2026-10-28",
+            "detail": "D-5.0 among LV voters",
+            "chance": 27.83,
+            "margin": -2.61,
+            "delta": 0.0,
+            "source_url": "https://emersoncollegepolling.com/october-2026-kansas-poll-hamilton-maintains-edge-over-marshall/"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D-1.0 among LV voters",
+            "chance": 27.83,
+            "margin": -2.61,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ks_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+4.0 among LV voters",
+            "chance": 27.83,
+            "margin": -2.61,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-kansas-atlaspollstergraph-poll-2026-11-02"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-11-01",
+            "detail": "D+1.0 among LV voters",
+            "chance": 27.83,
+            "margin": -2.61,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ks-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "Survey 160 through 2026-11-01",
+            "detail": "D+1.0 among LV voters",
+            "chance": 27.83,
+            "margin": -2.61,
+            "delta": 0.0,
+            "source_url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states"
           },
           {
             "kind": "judgment",
@@ -4453,7 +5793,7 @@
       "days_before": -3,
       "total": 515292,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 51.1,
       "gap_2026": -3.5,
       "gap_2022": null,
       "swing": null,
@@ -4480,27 +5820,27 @@
     "move": {
       "chance": 29.36,
       "lock_judgment": 27.0,
-      "model_at_lock": 25.98,
-      "d_lock": 3.38,
+      "model_at_lock": 27.97,
+      "d_lock": 1.39,
       "d_lock_vs_judgment": 2.36,
-      "method_gap": -1.02,
-      "prev_day": "2026-11-28",
+      "method_gap": 0.97,
+      "prev_day": "2026-11-29",
       "chance_prev": 29.36,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 29.36,
-      "day_5d": "2026-11-24",
-      "chance_5d": 29.36,
+      "day_5d": "2026-11-25",
+      "chance_5d": 58.37,
       "reconstructed_5d": true,
-      "chance_5d_published": 57.82,
-      "d_5d": 0.0,
+      "chance_5d_published": 58.37,
+      "d_5d": -29.01,
       "margin": -2.41,
       "margin_prev": -2.41,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "gov_ia",
     "label": "Governor · IA",
     "office": "governor",
@@ -4536,15 +5876,10 @@
     "brief_headline": null,
     "upset": null,
     "incumbent_party": "R",
-    "cand_d": null,
-    "cand_r": null,
+    "cand_d": "Rob Sand",
+    "cand_r": "Zach Lahn",
     "trump_2024": 13.21,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 72.0,
-        "markets": 99.8
-      },
       {
         "date": "2026-11-24",
         "ours": 72.0,
@@ -4574,6 +5909,11 @@
         "date": "2026-11-29",
         "ours": 72.0,
         "markets": 99.8
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 72.0,
+        "markets": 99.8
       }
     ],
     "source_url": "https://polymarket.com/event/iowa-governor-winner-2026",
@@ -4592,10 +5932,18 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 1230417,
       "band": null,
-      "point": null,
-      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
+      "point": {
+        "point": 1410000.0,
+        "factor": 1.15,
+        "ratio": 1.36,
+        "capped": true,
+        "label": "inferred from retrieved counts"
+      },
+      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15",
+      "d": 720000.0,
+      "r": 660000.0
     },
     "night": {
       "midnight_margin": null,
@@ -4649,16 +5997,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 78.0,
-        "model_at_lock": 76.55,
+        "model_at_lock": 84.41,
         "chance": 80.33,
         "total": 2.33,
-        "method_gap": -1.45,
-        "since_lock": 3.78,
-        "world": 3.78,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 6.41,
+        "since_lock": -4.08,
+        "world": -4.08,
+        "n_new_polls": 4,
+        "n_polls_at_lock": 15,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -4668,17 +6016,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 76.55,
-            "margin": 5.35,
-            "delta": -1.45
+            "chance": 84.41,
+            "margin": 7.47,
+            "delta": 6.41
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: YouGov 2026-10-12 D+6.0, NPA Polling 2026-10-12 D+5.0, Marist University 2026-10-11 D+7.0, Emerson College 2026-10-06 D+4.0, SSRS 2026-10-05 D+9.0, Suffolk University 2026-10-04 D+12.0, New York Times / Siena University 2026-10-01 D+11.0, Beacon Research/ Shaw & Co. Research 2026-09-28 D+9.0, Marist University 2026-09-20 D+12.0; sigma at 0 days out",
             "chance": 82.85,
             "margin": 4.21,
-            "delta": 6.3
+            "delta": -1.56
           },
           {
             "kind": "generic",
@@ -4687,6 +6035,42 @@
             "chance": 82.85,
             "margin": 4.21,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "GS Strategy Group/ New River Strategies through 2026-10-13",
+            "detail": "D+11.0 among LV voters",
+            "chance": 82.85,
+            "margin": 4.21,
+            "delta": 0.0,
+            "source_url": "https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D+7.0 among LV voters",
+            "chance": 82.85,
+            "margin": 4.21,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ia_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+10.0 among LV voters",
+            "chance": 82.85,
+            "margin": 4.21,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-iowa-atlaspollstergraph-poll-2026-11-02"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-11-01",
+            "detail": "D+8.0 among LV voters",
+            "chance": 82.85,
+            "margin": 4.21,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ia-poll-toplines.html"
           },
           {
             "kind": "judgment",
@@ -4706,13 +6090,13 @@
       "as_of": "2026-11-05",
       "days_before": -2,
       "total": 504743,
-      "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "ratio_2022": 1.36,
+      "share_of_2022_turnout": 41.0,
       "gap_2026": 10.5,
-      "gap_2022": null,
-      "swing": null,
+      "gap_2022": 17.6,
+      "swing": -7.1,
       "has_party": true,
-      "has_baseline": false,
+      "has_baseline": true,
       "measure": "Iowa",
       "caveat": "Who votes early is not who wins. In 2022 Democrats led the early vote in Pennsylvania and North Carolina and the results split; in 2024 Republicans led Florida's early vote and won it, while Democrats led Pennsylvania's and lost it.",
       "source_url": "https://election.lab.ufl.edu/early-vote/2026-early-voting/",
@@ -4726,7 +6110,7 @@
         "gap": 10.51,
         "gap_prev": 10.73,
         "swing": null,
-        "swing_prev": null,
+        "swing_prev": -6.82,
         "swing_day": null
       }
     },
@@ -4734,27 +6118,27 @@
     "move": {
       "chance": 80.33,
       "lock_judgment": 78.0,
-      "model_at_lock": 76.55,
-      "d_lock": 3.78,
+      "model_at_lock": 84.41,
+      "d_lock": -4.08,
       "d_lock_vs_judgment": 2.33,
-      "method_gap": -1.45,
-      "prev_day": "2026-11-28",
+      "method_gap": 6.41,
+      "prev_day": "2026-11-29",
       "chance_prev": 80.33,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 80.33,
-      "day_5d": "2026-11-24",
-      "chance_5d": 80.33,
+      "day_5d": "2026-11-25",
+      "chance_5d": 91.68,
       "reconstructed_5d": true,
-      "chance_5d_published": 92.91,
-      "d_5d": 0.0,
+      "chance_5d_published": 91.68,
+      "d_5d": -11.35,
       "margin": 3.79,
       "margin_prev": 3.79,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "gov_wi",
     "label": "Governor · WI",
     "office": "governor",
@@ -4790,15 +6174,10 @@
     "brief_headline": null,
     "upset": null,
     "incumbent_party": "D",
-    "cand_d": null,
-    "cand_r": null,
+    "cand_d": "David Crowley",
+    "cand_r": "Tom Tiffany",
     "trump_2024": 0.86,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 75.0,
-        "markets": 98.6
-      },
       {
         "date": "2026-11-24",
         "ours": 75.0,
@@ -4828,6 +6207,11 @@
         "date": "2026-11-29",
         "ours": 75.0,
         "markets": 98.6
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 75.0,
+        "markets": 98.6
       }
     ],
     "source_url": "https://polymarket.com/event/wisconsin-governor-winner-2026",
@@ -4846,7 +6230,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 2673154,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -4903,16 +6287,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 68.0,
-        "model_at_lock": 59.25,
+        "model_at_lock": 67.34,
         "chance": 81.62,
         "total": 13.62,
-        "method_gap": -8.75,
-        "since_lock": 22.37,
-        "world": 22.37,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": -0.66,
+        "since_lock": 14.28,
+        "world": 14.28,
+        "n_new_polls": 2,
+        "n_polls_at_lock": 5,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -4922,25 +6306,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 59.25,
-            "margin": 1.73,
-            "delta": -8.75
-          },
-          {
-            "kind": "ratings",
-            "label": "Ratings moved to today's",
-            "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 70 today",
-            "chance": 71.65,
-            "margin": 4.23,
-            "delta": 12.4
+            "chance": 67.34,
+            "margin": 3.32,
+            "delta": -0.66
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: Marquette University 2026-09-23 D+3.0; sigma at 0 days out",
             "chance": 78.74,
             "margin": 3.54,
-            "delta": 7.09
+            "delta": 11.4
           },
           {
             "kind": "generic",
@@ -4949,6 +6325,24 @@
             "chance": 78.74,
             "margin": 3.54,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "Marquette University through 2026-10-22",
+            "detail": "D+7.0 among LV voters",
+            "chance": 78.74,
+            "margin": 3.54,
+            "delta": 0.0,
+            "source_url": "https://law.marquette.edu/poll/2026/10/28/mlsp92-press-release/"
+          },
+          {
+            "kind": "poll",
+            "label": "Research Co. through 2026-11-01",
+            "detail": "D+5.0 among LV voters",
+            "chance": 78.74,
+            "margin": 3.54,
+            "delta": 0.0,
+            "source_url": "https://researchco.ca/2026/11/01/midterms-2026-one/"
           },
           {
             "kind": "judgment",
@@ -4969,7 +6363,7 @@
       "days_before": 0,
       "total": 796607,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 29.8,
       "gap_2026": null,
       "gap_2022": null,
       "swing": null,
@@ -4992,31 +6386,51 @@
         "swing_day": null
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "WI",
+      "state_name": "Wisconsin",
+      "votes_cast": 811042,
+      "absentee": 345535,
+      "early_in_person": 465507,
+      "pct_d": 38,
+      "pct_r": 19,
+      "pct_other": 43,
+      "votes_d": 286371,
+      "votes_r": 143074,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/wisconsin-results",
+      "retrieved_at": "2026-11-30T10:06:51-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 81.62,
       "lock_judgment": 68.0,
-      "model_at_lock": 59.25,
-      "d_lock": 22.37,
+      "model_at_lock": 67.34,
+      "d_lock": 14.28,
       "d_lock_vs_judgment": 13.62,
-      "method_gap": -8.75,
-      "prev_day": "2026-11-28",
+      "method_gap": -0.66,
+      "prev_day": "2026-11-29",
       "chance_prev": 81.62,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 81.62,
-      "day_5d": "2026-11-24",
-      "chance_5d": 81.62,
+      "day_5d": "2026-11-25",
+      "chance_5d": 78.67,
       "reconstructed_5d": true,
-      "chance_5d_published": 79.32,
-      "d_5d": 0.0,
+      "chance_5d_published": 78.67,
+      "d_5d": 2.95,
       "margin": 4.0,
       "margin_prev": 4.0,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "gov_az",
     "label": "Governor · AZ",
     "office": "governor",
@@ -5052,15 +6466,10 @@
     "brief_headline": null,
     "upset": null,
     "incumbent_party": "D",
-    "cand_d": null,
-    "cand_r": null,
+    "cand_d": "Katie Hobbs",
+    "cand_r": "Andy Biggs",
     "trump_2024": 5.53,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 90.0,
-        "markets": 99.8
-      },
       {
         "date": "2026-11-24",
         "ours": 90.0,
@@ -5090,6 +6499,11 @@
         "date": "2026-11-29",
         "ours": 90.0,
         "markets": 99.8
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 90.0,
+        "markets": 99.8
       }
     ],
     "source_url": "https://polymarket.com/event/arizona-governor-winner-2026",
@@ -5108,7 +6522,7 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 2592313,
       "band": null,
       "point": null,
       "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
@@ -5144,7 +6558,7 @@
       "inc_sign": null,
       "incumbent": "Katie Hobbs",
       "appointed": false,
-      "incumbent_on_ballot": false,
+      "incumbent_on_ballot": true,
       "m_p": null,
       "n_polls": 0,
       "n_eff": 0.0,
@@ -5165,16 +6579,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 80.0,
-        "model_at_lock": 77.61,
+        "model_at_lock": 97.09,
         "chance": 96.15,
         "total": 16.15,
-        "method_gap": -2.39,
-        "since_lock": 18.54,
-        "world": 18.54,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 17.09,
+        "since_lock": -0.94,
+        "world": -0.94,
+        "n_new_polls": 2,
+        "n_polls_at_lock": 13,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -5184,25 +6598,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 77.61,
-            "margin": 5.61,
-            "delta": -2.39
-          },
-          {
-            "kind": "ratings",
-            "label": "Ratings moved to today's",
-            "detail": "the raters' consensus chance for the Democrat, 70 on Oct 16 and 85 today",
-            "chance": 86.38,
-            "margin": 8.11,
-            "delta": 8.77
+            "chance": 97.09,
+            "margin": 14.0,
+            "delta": 17.09
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: HighGround, Inc. 2026-10-08 D+17.0; sigma at 0 days out",
             "chance": 94.26,
             "margin": 7.0,
-            "delta": 7.88
+            "delta": -2.83
           },
           {
             "kind": "generic",
@@ -5211,6 +6617,24 @@
             "chance": 94.26,
             "margin": 7.0,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "HighGround, Inc. through 2026-10-25",
+            "detail": "D+13.0 among LV voters",
+            "chance": 94.26,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://azhighground.com/trailing-republicans-gain-ground-in-latest-survey/"
+          },
+          {
+            "kind": "poll",
+            "label": "Noble Predictive Insights through 2026-10-28",
+            "detail": "D+6.0 among LV voters",
+            "chance": 94.26,
+            "margin": 7.0,
+            "delta": 0.0,
+            "source_url": "https://www.noblepredictiveinsights.com/post/az-poll-of-record-hobbs-6-yee-bucks-the-trend"
           },
           {
             "kind": "judgment",
@@ -5231,7 +6655,7 @@
       "days_before": 1,
       "total": 1648197,
       "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "share_of_2022_turnout": 63.6,
       "gap_2026": -0.7,
       "gap_2022": null,
       "swing": null,
@@ -5258,19 +6682,19 @@
     "move": {
       "chance": 96.15,
       "lock_judgment": 80.0,
-      "model_at_lock": 77.61,
-      "d_lock": 18.54,
+      "model_at_lock": 97.09,
+      "d_lock": -0.94,
       "d_lock_vs_judgment": 16.15,
-      "method_gap": -2.39,
-      "prev_day": "2026-11-28",
+      "method_gap": 17.09,
+      "prev_day": "2026-11-29",
       "chance_prev": 96.15,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 96.15,
-      "day_5d": "2026-11-24",
+      "day_5d": "2026-11-25",
       "chance_5d": 96.15,
       "reconstructed_5d": true,
-      "chance_5d_published": 90.12,
+      "chance_5d_published": 96.15,
       "d_5d": 0.0,
       "margin": 7.85,
       "margin_prev": 7.85,
@@ -5278,7 +6702,7 @@
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "gov_mi",
     "label": "Governor · MI",
     "office": "governor",
@@ -5314,15 +6738,10 @@
     "brief_headline": null,
     "upset": null,
     "incumbent_party": "D",
-    "cand_d": null,
-    "cand_r": null,
+    "cand_d": "Jocelyn Benson",
+    "cand_r": "John James",
     "trump_2024": 1.42,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 90.0,
-        "markets": 99.9
-      },
       {
         "date": "2026-11-24",
         "ours": 90.0,
@@ -5352,6 +6771,11 @@
         "date": "2026-11-29",
         "ours": 90.0,
         "markets": 99.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 90.0,
+        "markets": 99.9
       }
     ],
     "source_url": "https://polymarket.com/event/michigan-governor-winner-2026",
@@ -5370,10 +6794,18 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 4500400,
       "band": null,
-      "point": null,
-      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
+      "point": {
+        "point": 5180000.0,
+        "factor": 1.15,
+        "ratio": 2.17,
+        "capped": true,
+        "label": "inferred from retrieved counts"
+      },
+      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15",
+      "d": 2680000.0,
+      "r": 2400000.0
     },
     "night": {
       "midnight_margin": null,
@@ -5427,16 +6859,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 85.0,
-        "model_at_lock": 80.42,
+        "model_at_lock": 82.84,
         "chance": 88.59,
         "total": 3.59,
-        "method_gap": -4.58,
-        "since_lock": 8.17,
-        "world": 8.17,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": -2.16,
+        "since_lock": 5.75,
+        "world": 5.75,
+        "n_new_polls": 12,
+        "n_polls_at_lock": 20,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -5446,17 +6878,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 80.42,
-            "margin": 6.33,
-            "delta": -4.58
+            "chance": 82.84,
+            "margin": 7.0,
+            "delta": -2.16
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: YouGov 2026-10-04 D+3.0, Mitchell Research & Communications 2026-10-01 D+7.0, Beacon Research/ Shaw & Co. Research 2026-09-28 D+9.0, Marist University 2026-09-27 D+12.0, Guidant Polling & Strategy 2026-09-27 D+5.0, New York Times / Siena University 2026-09-22 D+5.0, Beacon Research/ Cygnal 2026-09-21 D+7.0, Suffolk University 2026-09-20 D+17.0; sigma at 0 days out",
             "chance": 86.02,
             "margin": 4.8,
-            "delta": 5.6
+            "delta": 3.18
           },
           {
             "kind": "generic",
@@ -5465,6 +6897,114 @@
             "chance": 86.02,
             "margin": 4.8,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "Marist University through 2026-10-18",
+            "detail": "D+6.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_MI-NOS-and-Tables_202610191238FFx09@Jal.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Michigan State University / YouGov through 2026-10-19",
+            "detail": "D+12.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://ippsr.msu.edu/sites/default/files/soss/soss95.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Glengariff Group through 2026-10-22",
+            "detail": "D+6.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://www.detroitnews.com/story/news/politics/2026/10/27/jocelyn-bensons-lead-over-john-james-grows-in-michigan-governor-race/92441176007/"
+          },
+          {
+            "kind": "poll",
+            "label": "Michigan State University /Verasight through 2026-10-23",
+            "detail": "D+9.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://polisci.msu.edu/news-events/news/smidt-poll102926.html"
+          },
+          {
+            "kind": "poll",
+            "label": "Mitchell Research & Communications through 2026-10-27",
+            "detail": "D+5.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://www.cbsnews.com/detroit/news/jocelyn-benson-john-james-october-michigan-gubernatorial-poll/"
+          },
+          {
+            "kind": "poll",
+            "label": "SSRS through 2026-10-27",
+            "detail": "D+12.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://www.documentcloud.org/documents/28856720-cnn-poll-conducted-by-ssrs-michigan-october/"
+          },
+          {
+            "kind": "poll",
+            "label": "YouGov through 2026-10-29",
+            "detail": "D+6.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20261026_lv.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D+8.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-michigan-atlaspollstergraph-poll-2026-11-02"
+          },
+          {
+            "kind": "poll",
+            "label": "Emerson College through 2026-11-01",
+            "detail": "D+4.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and"
+          },
+          {
+            "kind": "poll",
+            "label": "HarrisX through 2026-11-01",
+            "detail": "D+12.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://www.harrisx.com/posts/final-harrisx-2026-midterm-poll"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-11-01",
+            "detail": "D+13.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-mi-poll-toplines.html"
+          },
+          {
+            "kind": "poll",
+            "label": "Research Co. through 2026-11-01",
+            "detail": "D+12.0 among LV voters",
+            "chance": 86.02,
+            "margin": 4.8,
+            "delta": 0.0,
+            "source_url": "https://researchco.ca/2026/11/01/midterms-2026-one/"
           },
           {
             "kind": "judgment",
@@ -5484,8 +7024,8 @@
       "as_of": "2026-11-03",
       "days_before": 0,
       "total": 2444449,
-      "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "ratio_2022": 2.17,
+      "share_of_2022_turnout": 54.3,
       "gap_2026": null,
       "gap_2022": null,
       "swing": null,
@@ -5508,31 +7048,51 @@
         "swing_day": null
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "MI",
+      "state_name": "Michigan",
+      "votes_cast": 2632953,
+      "absentee": 1882465,
+      "early_in_person": 750488,
+      "pct_d": 50,
+      "pct_r": 39,
+      "pct_other": 11,
+      "votes_d": 1309511,
+      "votes_r": 1003492,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/michigan-results",
+      "retrieved_at": "2026-11-30T10:06:52-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 88.59,
       "lock_judgment": 85.0,
-      "model_at_lock": 80.42,
-      "d_lock": 8.17,
+      "model_at_lock": 82.84,
+      "d_lock": 5.75,
       "d_lock_vs_judgment": 3.59,
-      "method_gap": -4.58,
-      "prev_day": "2026-11-28",
+      "method_gap": -2.16,
+      "prev_day": "2026-11-29",
       "chance_prev": 88.59,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 88.59,
-      "day_5d": "2026-11-24",
-      "chance_5d": 88.59,
+      "day_5d": "2026-11-25",
+      "chance_5d": 97.06,
       "reconstructed_5d": true,
-      "chance_5d_published": 97.19,
-      "d_5d": 0.0,
+      "chance_5d_published": 97.06,
+      "d_5d": -8.47,
       "margin": 5.35,
       "margin_prev": 5.35,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "gov_nh",
     "label": "Governor · NH",
     "office": "governor",
@@ -5568,15 +7128,10 @@
     "brief_headline": null,
     "upset": null,
     "incumbent_party": "R",
-    "cand_d": null,
-    "cand_r": null,
+    "cand_d": "Cinde Warmington",
+    "cand_r": "Kelly Ayotte",
     "trump_2024": -2.78,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 8.0,
-        "markets": 0.7
-      },
       {
         "date": "2026-11-24",
         "ours": 8.0,
@@ -5604,6 +7159,11 @@
       },
       {
         "date": "2026-11-29",
+        "ours": 8.0,
+        "markets": 0.7
+      },
+      {
+        "date": "2026-11-30",
         "ours": 8.0,
         "markets": 0.7
       }
@@ -5660,7 +7220,7 @@
       "inc_sign": null,
       "incumbent": "Kelly Ayotte",
       "appointed": false,
-      "incumbent_on_ballot": false,
+      "incumbent_on_ballot": true,
       "m_p": null,
       "n_polls": 0,
       "n_eff": 0.0,
@@ -5681,16 +7241,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 7.0,
-        "model_at_lock": 7.87,
+        "model_at_lock": 13.29,
         "chance": 3.37,
         "total": -3.63,
-        "method_gap": 0.87,
-        "since_lock": -4.5,
-        "world": -4.5,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 6.29,
+        "since_lock": -9.92,
+        "world": -9.92,
+        "n_new_polls": 4,
+        "n_polls_at_lock": 10,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -5700,17 +7260,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 7.87,
-            "margin": -10.45,
-            "delta": 0.87
+            "chance": 13.29,
+            "margin": -8.22,
+            "delta": 6.29
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: YouGov 2026-10-05 D-9.0, Saint Anselm College 2026-09-29 D-7.0, The New York Times / Siena University 2026-09-22 D-11.0, University of New Hampshire 2026-09-21 D-4.0; sigma at 0 days out",
             "chance": 3.11,
             "margin": -8.28,
-            "delta": -4.76
+            "delta": -10.18
           },
           {
             "kind": "generic",
@@ -5719,6 +7279,42 @@
             "chance": 3.11,
             "margin": -8.28,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "UMass Lowell / YouGov through 2026-10-19",
+            "detail": "D-6.0 among LV voters",
+            "chance": 3.11,
+            "margin": -8.28,
+            "delta": 0.0,
+            "source_url": "https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx"
+          },
+          {
+            "kind": "poll",
+            "label": "Saint Anselm College through 2026-10-20",
+            "detail": "D-8.0 among LV voters",
+            "chance": 3.11,
+            "margin": -8.28,
+            "delta": 0.0,
+            "source_url": "https://www.anselm.edu/about/anselmian-hub/news/new-saint-anselm-college-poll-finds-democrats-leading-congressional-races-affordability-concerns-shape-election-landscape"
+          },
+          {
+            "kind": "poll",
+            "label": "University of New Hampshire through 2026-10-31",
+            "detail": "D+0.0 among LV voters",
+            "chance": 3.11,
+            "margin": -8.28,
+            "delta": 0.0,
+            "source_url": "https://scholars.unh.edu/survey_center_polls/1011/"
+          },
+          {
+            "kind": "poll",
+            "label": "AtlasIntel through 2026-11-01",
+            "detail": "D-6.0 among LV voters",
+            "chance": 3.11,
+            "margin": -8.28,
+            "delta": 0.0,
+            "source_url": "https://atlasintel.org/poll/usa-new-hampshire-atlaspollstergraph-poll-2026-11-02"
           },
           {
             "kind": "judgment",
@@ -5739,27 +7335,27 @@
     "move": {
       "chance": 3.37,
       "lock_judgment": 7.0,
-      "model_at_lock": 7.87,
-      "d_lock": -4.5,
+      "model_at_lock": 13.29,
+      "d_lock": -9.92,
       "d_lock_vs_judgment": -3.63,
-      "method_gap": 0.87,
-      "prev_day": "2026-11-28",
+      "method_gap": 6.29,
+      "prev_day": "2026-11-29",
       "chance_prev": 3.37,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 3.37,
-      "day_5d": "2026-11-24",
-      "chance_5d": 3.37,
+      "day_5d": "2026-11-25",
+      "chance_5d": 17.16,
       "reconstructed_5d": true,
-      "chance_5d_published": 18.74,
-      "d_5d": 0.0,
+      "chance_5d_published": 17.16,
+      "d_5d": -13.79,
       "margin": -8.12,
       "margin_prev": -8.12,
       "label": "inferred"
     }
   },
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "id": "gov_sc",
     "label": "Governor · SC",
     "office": "governor",
@@ -5795,15 +7391,10 @@
     "brief_headline": null,
     "upset": null,
     "incumbent_party": "R",
-    "cand_d": null,
-    "cand_r": null,
+    "cand_d": "Jermaine Johnson",
+    "cand_r": "Alan Wilson",
     "trump_2024": 17.87,
     "trend7": [
-      {
-        "date": "2026-11-23",
-        "ours": 4.0,
-        "markets": 1.9
-      },
       {
         "date": "2026-11-24",
         "ours": 4.0,
@@ -5833,6 +7424,11 @@
         "date": "2026-11-29",
         "ours": 4.0,
         "markets": 1.9
+      },
+      {
+        "date": "2026-11-30",
+        "ours": 4.0,
+        "markets": 1.9
       }
     ],
     "source_url": "https://polymarket.com/event/south-carolina-governor-winner-2026",
@@ -5851,10 +7447,18 @@
       "other_source": "default (only 0 polls report other)"
     },
     "votes": {
-      "turnout_2022": null,
+      "turnout_2022": 1718626,
       "band": null,
-      "point": null,
-      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15"
+      "point": {
+        "point": 1980000.0,
+        "factor": 1.15,
+        "ratio": 1.86,
+        "capped": true,
+        "label": "inferred from retrieved counts"
+      },
+      "rule": "early-vote ratio at the same days out, clamped 0.85 to 1.15",
+      "d": 850000.0,
+      "r": 1090000.0
     },
     "night": {
       "midnight_margin": null,
@@ -5908,16 +7512,16 @@
       "run_point": null,
       "since_lock": {
         "lock_date": "2026-10-16",
-        "as_of": "2026-11-29",
+        "as_of": "2026-11-30",
         "lock_chance": 5.0,
-        "model_at_lock": 3.31,
+        "model_at_lock": 6.71,
         "chance": 0.34,
         "total": -4.66,
-        "method_gap": -1.69,
-        "since_lock": -2.97,
-        "world": -2.97,
-        "n_new_polls": 0,
-        "n_polls_at_lock": 0,
+        "method_gap": 1.71,
+        "since_lock": -6.37,
+        "world": -6.37,
+        "n_new_polls": 4,
+        "n_polls_at_lock": 1,
         "generic_lock": null,
         "generic_now": null,
         "closes": true,
@@ -5927,17 +7531,17 @@
             "kind": "method",
             "label": "The model on the lock's information",
             "detail": "polls known by 2026-10-16, the lock's judgment",
-            "chance": 3.31,
-            "margin": -13.58,
-            "delta": -1.69
+            "chance": 6.71,
+            "margin": -11.07,
+            "delta": 1.71
           },
           {
             "kind": "window",
             "label": "Window and days out moved to today",
-            "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+            "detail": "dropped out of the 21-day window: Resonance Media 2026-10-03 D-10.0; sigma at 0 days out",
             "chance": 0.34,
             "margin": -12.0,
-            "delta": -2.97
+            "delta": -6.37
           },
           {
             "kind": "generic",
@@ -5946,6 +7550,42 @@
             "chance": 0.34,
             "margin": -12.0,
             "delta": 0.0
+          },
+          {
+            "kind": "poll",
+            "label": "National Public Affairs through 2026-10-16",
+            "detail": "D-10.0 among LV voters",
+            "chance": 0.34,
+            "margin": -12.0,
+            "delta": 0.0,
+            "source_url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2026/10/SC_Governor_Memo_102026.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "Targoz Media Research through 2026-10-25",
+            "detail": "D-10.0 among LV voters",
+            "chance": 0.34,
+            "margin": -12.0,
+            "delta": 0.0,
+            "source_url": "https://www.foxcarolina.com/2026/10/26/new-poll-shows-neck-and-neck-senate-race-double-digit-lead-governor-sc-midterms/"
+          },
+          {
+            "kind": "poll",
+            "label": "The Citadel through 2026-10-25",
+            "detail": "D-11.0 among LV voters",
+            "chance": 0.34,
+            "margin": -12.0,
+            "delta": 0.0,
+            "source_url": "https://poll.citadel.edu/wp-content/uploads/2026/10/The-Citadel-Poll-Oct2026.pdf"
+          },
+          {
+            "kind": "poll",
+            "label": "New York Times / Siena University through 2026-10-26",
+            "detail": "D-7.0 among LV voters",
+            "chance": 0.34,
+            "margin": -12.0,
+            "delta": 0.0,
+            "source_url": "https://www.nytimes.com/interactive/2026/10/28/polls/times-siena-sc-poll-toplines.html"
           },
           {
             "kind": "judgment",
@@ -5962,11 +7602,11 @@
       "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)"
     },
     "early_vote": {
-      "as_of": "2026-11-03",
-      "days_before": 0,
-      "total": 1086338,
-      "ratio_2022": null,
-      "share_of_2022_turnout": null,
+      "as_of": "2026-10-31",
+      "days_before": 3,
+      "total": 1043810,
+      "ratio_2022": 1.86,
+      "share_of_2022_turnout": 60.7,
       "gap_2026": null,
       "gap_2022": null,
       "swing": null,
@@ -5974,35 +7614,134 @@
       "has_baseline": false,
       "measure": "South Carolina",
       "caveat": "Who votes early is not who wins. In 2022 Democrats led the early vote in Pennsylvania and North Carolina and the results split; in 2024 Republicans led Florida's early vote and won it, while Democrats led Pennsylvania's and lost it.",
-      "source_url": "https://election.lab.ufl.edu/early-vote/2026-early-voting/",
+      "source_url": "https://scvotes.gov/wp-content/uploads/2026/11/EV-Totals-10-31-26.csv",
       "label": "retrieved",
       "in_number": false,
       "day": {
-        "last_date": "2026-11-03",
-        "prev_date": "2026-11-02",
-        "total": 1086338,
-        "added": 1796,
+        "last_date": "2026-10-31",
+        "prev_date": "2026-10-30",
+        "total": 1043810,
+        "added": 95218,
         "gap": null,
         "gap_prev": null,
         "swing": null,
         "swing_prev": null,
         "swing_day": null
+      },
+      "composition": {
+        "as_of": "2026-10-31",
+        "days_out": 3,
+        "through_2022": "2022-11-05",
+        "ratio_2022": 1.859,
+        "groups": [
+          {
+            "label": "Charleston, Richland and Greenville",
+            "share_2026": 28.4,
+            "share_2022": 28.83,
+            "change": -0.43,
+            "ratio_2022": 1.831
+          },
+          {
+            "label": "Counties Harris won in 2024",
+            "share_2026": 24.62,
+            "share_2022": 25.32,
+            "change": -0.7,
+            "ratio_2022": 1.808
+          },
+          {
+            "label": "Counties at Harris 45 percent or more of the two-party vote in 2024",
+            "share_2026": 27.98,
+            "share_2022": 28.6,
+            "change": -0.62,
+            "ratio_2022": 1.818
+          },
+          {
+            "label": "The Pee Dee (the lock's phrase, ten counties, inferred list)",
+            "share_2026": 8.69,
+            "share_2022": 8.3,
+            "change": 0.39,
+            "ratio_2022": 1.947
+          }
+        ],
+        "race": {
+          "black_ballots_2026": 12092,
+          "all_ballots_2026": 44014,
+          "black_share_2026": 27.47,
+          "black_ballots_2022_final": 14166,
+          "all_ballots_2022_final": 58583,
+          "black_share_2022_final": 24.18,
+          "white_share_2026": 69.45,
+          "note": "mail ballots returned only; the in-person early vote carries no race; 2022 is the final report, not the same point",
+          "label_kind": "retrieved"
+        },
+        "race_not_retrieved": null,
+        "geography": {
+          "by_2024_lean": {
+            "now_2026": {
+              "d_two_party": 42.11,
+              "ballots_weighted": 1043810
+            },
+            "same_point_2022": {
+              "d_two_party": 42.01,
+              "ballots_weighted": 556346
+            },
+            "weights": "each county's 2024 presidential two-party Democratic share",
+            "swing": 0.1
+          },
+          "by_primary_2026": {
+            "now_2026": {
+              "d_two_party": 55.67,
+              "ballots_weighted": 944535
+            },
+            "same_point_2022": {
+              "d_two_party": 54.99,
+              "ballots_weighted": 490058
+            },
+            "weights": "each county's Democratic share of June 2026 primary participation",
+            "swing": 0.68
+          },
+          "label": "modeled",
+          "in_number": false,
+          "note": "a model of who voted from where the ballots come from, not a count; ElectIndex's version of this method carries about a 4-point error and leans Republican at the close"
+        },
+        "source_url": "https://scvotes.gov/elections-statistics/voter-participation/",
+        "label": "retrieved"
       }
     },
-    "modeled_party": null,
+    "modeled_party": {
+      "state": "SC",
+      "state_name": "South Carolina",
+      "votes_cast": 1087814,
+      "absentee": 44004,
+      "early_in_person": 1043810,
+      "pct_d": 45,
+      "pct_r": 45,
+      "pct_other": 10,
+      "votes_d": 476368,
+      "votes_r": 479748,
+      "basis": "state registration, as the page labels it",
+      "modeled": false,
+      "party_text": "",
+      "last_updated_text": "November 30, 2026",
+      "provider": "TargetSmart, via NBC News",
+      "source_url": "https://www.nbcnews.com/politics/2026-elections/south-carolina-results",
+      "retrieved_at": "2026-11-30T10:06:51-05:00",
+      "label": "modeled",
+      "in_number": false
+    },
     "move": {
       "chance": 0.34,
       "lock_judgment": 5.0,
-      "model_at_lock": 3.31,
-      "d_lock": -2.97,
+      "model_at_lock": 6.71,
+      "d_lock": -6.37,
       "d_lock_vs_judgment": -4.66,
-      "method_gap": -1.69,
-      "prev_day": "2026-11-28",
+      "method_gap": 1.71,
+      "prev_day": "2026-11-29",
       "chance_prev": 0.34,
       "prev_reconstructed": true,
       "d_day": 0.0,
       "chance_prev_published": 0.34,
-      "day_5d": "2026-11-24",
+      "day_5d": "2026-11-25",
       "chance_5d": 0.34,
       "reconstructed_5d": true,
       "chance_5d_published": 0.34,
