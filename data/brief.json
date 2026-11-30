@@ -6955,5 +6955,81 @@
       "https://politics.api.cnn.io/results/national-races/2026-GG.json"
     ],
     "label": "inferred"
+  },
+  {
+    "as_of": "2026-11-28",
+    "kind": "lead",
+    "item_id": null,
+    "text": null,
+    "written_at": null,
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": "No brief written for this day yet.",
+    "label": null
+  },
+  {
+    "as_of": "2026-11-29",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today. Nothing cleared a threshold and changes.json reads \"Nothing changed since 2026-11-28\" (retrieved). CNN's AP feed read at 19:24 ET shows the Alaska Senate and Kansas governor counts exactly as on Nov 26, both winners still marked (retrieved). The hourly market check flagged nothing (retrieved, alerts). The largest move on the board is ours: since the Nov 27 snapshot the core model reads Alaska at 52.55 and Kansas at 29.36 for the Democrat, down from 68.1 and 56.37 on Nov 26, with no input change logged (retrieved, race_summary). That is a model bug, not a reading. No brief was written on Nov 27 or Nov 28 (retrieved, data/brief).",
+    "written_at": "2026-11-29T19:30:00-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-11-29",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "Kansas has a winner on the AP feed and a different one here.",
+    "vibe": "The Alaska and Kansas counts have not moved since Nov 18, the markets sat still, and the model now puts Holscher under even in a race AP has already called for Holscher.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json",
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json",
+      "https://polymarket.com/event/which-party-will-win-the-house-in-2026"
+    ],
+    "written_at": "2026-11-29T19:30:00-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-11-29",
+    "kind": "item",
+    "item_id": "gov_ks",
+    "item": "Kansas governor",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged, model now leans Masterson against the AP call",
+    "what_happened": "CNN's AP feed read at 19:24 ET on Nov 29 has Holscher 562,012 and Masterson 550,643, 99 percent in, Holscher marked the winner (retrieved). Same as the Nov 18 to 26 reads (retrieved, prior briefs). Our number is 29.36 for Holscher with a margin of -2.41 (core model, retrieved). It read 56.37 and +0.71 on Nov 26 (retrieved, prior brief) and has read 29.36 in every snapshot since Nov 27 (retrieved, git history).",
+    "why_it_moved": "Nothing in the count or the feeds moved. The model's call now has the sign of the margin wrong against the actual count, so the drift logged since Nov 20 has become a sign error (inferred).",
+    "should_it_move_us": "No, the count settles the item and it did not change. The model number is a bug to find before grading.",
+    "trigger": "The Kansas State Board of Canvassers' certified total.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-11-29",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged, model number near even",
+    "what_happened": "CNN's AP feed read at 19:24 ET on Nov 29 has Peltola 144,583, Dan Sullivan (R) 132,022, Heikes (R) 6,107 and the independent Sullivan 4,767, 99 percent in, Peltola marked the winner (retrieved). Identical to Nov 25 and Nov 26 (retrieved, prior briefs). Our number is 52.55 for Peltola with a margin of +0.22 (core model, retrieved). It read 68.1 and +1.62 on Nov 26 (retrieved, prior brief).",
+    "why_it_moved": "The count did not move. The model fell with no logged input, the same drift as Kansas (inferred).",
+    "should_it_move_us": "No, nothing in the count changed. The model drift is a bug to find, not a reading.",
+    "trigger": "The Alaska Division of Elections' certified first-choice total, and whether Peltola stays above 50 percent so no tabulation runs.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json"
+    ],
+    "label": "inferred"
   }
 ]

@@ -234986,5 +234986,6457 @@
       ],
       "label": "inferred"
     }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_me",
+    "race_id": "senate_me",
+    "office": "senate",
+    "state": "ME",
+    "cand_d": "Troy Jackson",
+    "cand_r": "Susan Collins",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Susan Collins",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": false,
+      "sign": -1,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 92.7,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 1.8,
+      "raw": -3.2,
+      "share": 0.5,
+      "applied": -1.6,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 70.0,
+    "run_point": null,
+    "margin": 3.4,
+    "margin_lo": -1.01,
+    "margin_hi": 7.81,
+    "chance": 83.85,
+    "lock_chance": 55.0,
+    "lock_point": null,
+    "d_run": 13.85,
+    "d_lock": 28.85,
+    "posterior": {
+      "mean": 3.4,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.60",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 55.0,
+      "model_at_lock": 52.51,
+      "chance": 83.85,
+      "total": 28.85,
+      "method_gap": -2.49,
+      "since_lock": 31.34,
+      "world": 31.34,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 52.51,
+          "margin": 0.22,
+          "delta": -2.49
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 70 today",
+          "chance": 78.21,
+          "margin": 2.72,
+          "delta": 25.7
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 78.54,
+          "margin": 2.72,
+          "delta": 0.33
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 78.54,
+          "margin": 2.72,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 55.0, the run says 70.0",
+          "chance": 83.85,
+          "margin": 3.4,
+          "delta": 5.31
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_nc",
+    "race_id": "senate_nc",
+    "office": "senate",
+    "state": "NC",
+    "cand_d": "Roy Cooper",
+    "cand_r": "Michael Whatley",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Thom Tillis",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 85.0,
+      "m_r": 10.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 99.82,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 6.02,
+      "raw": -3.98,
+      "share": 0.5,
+      "applied": -1.99,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 96.0,
+    "run_point": null,
+    "margin": 8.01,
+    "margin_lo": 3.6,
+    "margin_hi": 12.42,
+    "chance": 99.01,
+    "lock_chance": 95.0,
+    "lock_point": null,
+    "d_run": 3.01,
+    "d_lock": 4.01,
+    "posterior": {
+      "mean": 8.01,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.99",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 95.0,
+      "model_at_lock": 98.79,
+      "chance": 99.01,
+      "total": 4.01,
+      "method_gap": 3.79,
+      "since_lock": 0.22,
+      "world": 0.22,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 98.79,
+          "margin": 7.87,
+          "delta": 3.79
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 98.86,
+          "margin": 7.83,
+          "delta": 0.07
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 98.86,
+          "margin": 7.83,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 95.0, the run says 96.0",
+          "chance": 99.01,
+          "margin": 8.01,
+          "delta": 0.15
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_oh",
+    "race_id": "senate_oh",
+    "office": "senate",
+    "state": "OH",
+    "cand_d": "Sherrod Brown",
+    "cand_r": "Jon Husted",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Jon Husted",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": true,
+      "sign": 0,
+      "source": "state_overview + APPOINTED"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 65.0,
+      "m_r": 5.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 92.7,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 0.69,
+      "raw": -4.31,
+      "share": 0.5,
+      "applied": -2.15,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 58.0,
+    "run_point": null,
+    "margin": 2.85,
+    "margin_lo": -1.56,
+    "margin_hi": 7.26,
+    "chance": 79.63,
+    "lock_chance": 58.0,
+    "lock_point": null,
+    "d_run": 21.63,
+    "d_lock": 21.63,
+    "posterior": {
+      "mean": 2.85,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -2.15",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 58.0,
+      "model_at_lock": 53.99,
+      "chance": 79.63,
+      "total": 21.63,
+      "method_gap": -4.01,
+      "since_lock": 25.64,
+      "world": 25.64,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 53.99,
+          "margin": 0.35,
+          "delta": -4.01
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 65 today",
+          "chance": 79.29,
+          "margin": 2.85,
+          "delta": 25.3
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 79.63,
+          "margin": 2.85,
+          "delta": 0.34
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 79.63,
+          "margin": 2.85,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 58.0, the run says 58.0",
+          "chance": 79.63,
+          "margin": 2.85,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_tx",
+    "race_id": "senate_tx",
+    "office": "senate",
+    "state": "TX",
+    "cand_d": "James Talarico",
+    "cand_r": "Ken Paxton",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "John Cornyn",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 55.0,
+      "m_r": 2.5
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 2.5,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 76.63,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 0.17,
+      "raw": -2.33,
+      "share": 0.5,
+      "applied": -1.16,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 52.0,
+    "run_point": null,
+    "margin": 1.34,
+    "margin_lo": -3.07,
+    "margin_hi": 5.75,
+    "chance": 65.16,
+    "lock_chance": 52.0,
+    "lock_point": null,
+    "d_run": 13.16,
+    "d_lock": 13.16,
+    "posterior": {
+      "mean": 1.34,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.16",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 52.0,
+      "model_at_lock": 51.03,
+      "chance": 65.16,
+      "total": 13.16,
+      "method_gap": -0.97,
+      "since_lock": 14.13,
+      "world": 14.13,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 51.03,
+          "margin": 0.09,
+          "delta": -0.97
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 55 today",
+          "chance": 64.95,
+          "margin": 1.34,
+          "delta": 13.92
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 65.16,
+          "margin": 1.34,
+          "delta": 0.21
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 65.16,
+          "margin": 1.34,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 52.0, the run says 52.0",
+          "chance": 65.16,
+          "margin": 1.34,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_ak",
+    "race_id": "senate_ak",
+    "office": "senate",
+    "state": "AK",
+    "cand_d": "Mary Peltola",
+    "cand_r": "Daniel J. Sullivan Jr.",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Dan Sullivan",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": false,
+      "sign": -1,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 50.0,
+      "m_r": 0.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 0.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 50.0,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 0.43,
+      "raw": 0.43,
+      "share": 0.5,
+      "applied": 0.22,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 55.0,
+    "run_point": null,
+    "margin": 0.22,
+    "margin_lo": -4.19,
+    "margin_hi": 4.63,
+    "chance": 52.55,
+    "lock_chance": 62.0,
+    "lock_point": null,
+    "d_run": -2.45,
+    "d_lock": -9.45,
+    "posterior": {
+      "mean": 0.22,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +0.22",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 62.0,
+      "model_at_lock": 69.5,
+      "chance": 52.55,
+      "total": -9.45,
+      "method_gap": 7.5,
+      "since_lock": -16.95,
+      "world": -16.95,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 69.5,
+          "margin": 1.78,
+          "delta": 7.5
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 60 on Oct 16 and 50 today",
+          "chance": 56.04,
+          "margin": 0.53,
+          "delta": -13.46
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 56.12,
+          "margin": 0.53,
+          "delta": 0.08
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 56.12,
+          "margin": 0.53,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 62.0, the run says 55.0",
+          "chance": 52.55,
+          "margin": 0.22,
+          "delta": -3.57
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_ia",
+    "race_id": "senate_ia",
+    "office": "senate",
+    "state": "IA",
+    "cand_d": "Josh Turek",
+    "cand_r": "Ashley Hinson",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Joni Ernst",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 50.0,
+      "m_r": 0.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 0.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 50.0,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -1.42,
+      "raw": -1.42,
+      "share": 0.5,
+      "applied": -0.71,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 34.0,
+    "run_point": null,
+    "margin": -0.71,
+    "margin_lo": -5.12,
+    "margin_hi": 3.7,
+    "chance": 41.82,
+    "lock_chance": 40.0,
+    "lock_point": null,
+    "d_run": 7.82,
+    "d_lock": 1.82,
+    "posterior": {
+      "mean": -0.71,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -0.71",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 40.0,
+      "model_at_lock": 44.98,
+      "chance": 41.82,
+      "total": 1.82,
+      "method_gap": 4.98,
+      "since_lock": -3.16,
+      "world": -3.16,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 44.98,
+          "margin": -0.44,
+          "delta": 4.98
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 44.91,
+          "margin": -0.44,
+          "delta": -0.07
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 44.91,
+          "margin": -0.44,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 40.0, the run says 34.0",
+          "chance": 41.82,
+          "margin": -0.71,
+          "delta": -3.09
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_mi",
+    "race_id": "senate_mi",
+    "office": "senate",
+    "state": "MI",
+    "cand_d": "Abdul El-Sayed",
+    "cand_r": "Mike Rogers",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Gary Peters",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 92.7,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 1.8,
+      "raw": -3.2,
+      "share": 0.5,
+      "applied": -1.6,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 70.0,
+    "run_point": null,
+    "margin": 3.4,
+    "margin_lo": -1.01,
+    "margin_hi": 7.81,
+    "chance": 83.85,
+    "lock_chance": 70.0,
+    "lock_point": null,
+    "d_run": 13.85,
+    "d_lock": 13.85,
+    "posterior": {
+      "mean": 3.4,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.60",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 70.0,
+      "model_at_lock": 83.64,
+      "chance": 83.85,
+      "total": 13.85,
+      "method_gap": 13.64,
+      "since_lock": 0.21,
+      "world": 0.21,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 83.64,
+          "margin": 3.42,
+          "delta": 13.64
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 83.85,
+          "margin": 3.4,
+          "delta": 0.21
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 83.85,
+          "margin": 3.4,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 70.0, the run says 70.0",
+          "chance": 83.85,
+          "margin": 3.4,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_ga",
+    "race_id": "senate_ga",
+    "office": "senate",
+    "state": "GA",
+    "cand_d": "Jon Ossoff",
+    "cand_r": "Mike Collins",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Jon Ossoff",
+      "party": "D",
+      "on_ballot": true,
+      "appointed": false,
+      "sign": 1,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 85.0,
+      "m_r": 10.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 99.82,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 6.02,
+      "raw": -3.98,
+      "share": 0.5,
+      "applied": -1.99,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 96.0,
+    "run_point": null,
+    "margin": 8.01,
+    "margin_lo": 3.6,
+    "margin_hi": 12.42,
+    "chance": 99.01,
+    "lock_chance": 95.0,
+    "lock_point": null,
+    "d_run": 3.01,
+    "d_lock": 4.01,
+    "posterior": {
+      "mean": 8.01,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.99",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 95.0,
+      "model_at_lock": 98.79,
+      "chance": 99.01,
+      "total": 4.01,
+      "method_gap": 3.79,
+      "since_lock": 0.22,
+      "world": 0.22,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 98.79,
+          "margin": 7.87,
+          "delta": 3.79
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 98.86,
+          "margin": 7.83,
+          "delta": 0.07
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 98.86,
+          "margin": 7.83,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 95.0, the run says 96.0",
+          "chance": 99.01,
+          "margin": 8.01,
+          "delta": 0.15
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_nh",
+    "race_id": "senate_nh",
+    "office": "senate",
+    "state": "NH",
+    "cand_d": "Chris Pappas",
+    "cand_r": "John Sununu",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Jeanne Shaheen",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 85.0,
+      "m_r": 10.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 99.82,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 5.35,
+      "raw": -4.65,
+      "share": 0.5,
+      "applied": -2.33,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 94.0,
+    "run_point": null,
+    "margin": 7.67,
+    "margin_lo": 3.26,
+    "margin_hi": 12.08,
+    "chance": 98.71,
+    "lock_chance": 86.0,
+    "lock_point": null,
+    "d_run": 4.71,
+    "d_lock": 12.71,
+    "posterior": {
+      "mean": 7.67,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -2.33",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 86.0,
+      "model_at_lock": 97.76,
+      "chance": 98.71,
+      "total": 12.71,
+      "method_gap": 11.76,
+      "since_lock": 0.95,
+      "world": 0.95,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 97.76,
+          "margin": 7.0,
+          "delta": 11.76
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 97.91,
+          "margin": 7.0,
+          "delta": 0.15
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 97.91,
+          "margin": 7.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 86.0, the run says 94.0",
+          "chance": 98.71,
+          "margin": 7.67,
+          "delta": 0.8
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_sc",
+    "race_id": "senate_sc",
+    "office": "senate",
+    "state": "SC",
+    "cand_d": "Annie Andrews",
+    "cand_r": "Darline Graham",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Darline Graham",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": true,
+      "sign": 0,
+      "source": "state_overview + APPOINTED"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 30.0,
+      "m_r": -5.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 7.3,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -3.87,
+      "raw": 1.13,
+      "share": 0.5,
+      "applied": 0.56,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 13.0,
+    "run_point": null,
+    "margin": -4.44,
+    "margin_lo": -8.85,
+    "margin_hi": -0.03,
+    "chance": 9.84,
+    "lock_chance": 20.0,
+    "lock_point": null,
+    "d_run": -3.16,
+    "d_lock": -10.16,
+    "posterior": {
+      "mean": -4.44,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +0.56",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 20.0,
+      "model_at_lock": 2.24,
+      "chance": 9.84,
+      "total": -10.16,
+      "method_gap": -17.76,
+      "since_lock": 7.6,
+      "world": 7.6,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 2.24,
+          "margin": -7.0,
+          "delta": -17.76
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 22.5 on Oct 16 and 30 today",
+          "chance": 12.77,
+          "margin": -3.97,
+          "delta": 10.53
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 12.54,
+          "margin": -3.95,
+          "delta": -0.23
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 12.54,
+          "margin": -3.95,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 20.0, the run says 13.0",
+          "chance": 9.84,
+          "margin": -4.44,
+          "delta": -2.7
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_fl",
+    "race_id": "senate_fl",
+    "office": "senate",
+    "state": "FL",
+    "cand_d": "Angie Nixon",
+    "cand_r": "Ashley Moody",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Ashley Moody",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": true,
+      "sign": 0,
+      "source": "state_overview + APPOINTED"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 15.0,
+      "m_r": -10.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 0.18,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -5.35,
+      "raw": 4.65,
+      "share": 0.5,
+      "applied": 2.33,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 6.0,
+    "run_point": null,
+    "margin": -7.67,
+    "margin_lo": -12.08,
+    "margin_hi": -3.26,
+    "chance": 1.29,
+    "lock_chance": 11.0,
+    "lock_point": null,
+    "d_run": -4.71,
+    "d_lock": -9.71,
+    "posterior": {
+      "mean": -7.67,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +2.33",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 11.0,
+      "model_at_lock": 2.04,
+      "chance": 1.29,
+      "total": -9.71,
+      "method_gap": -8.96,
+      "since_lock": -0.75,
+      "world": -0.75,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 2.04,
+          "margin": -7.14,
+          "delta": -8.96
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 1.94,
+          "margin": -7.11,
+          "delta": -0.1
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 1.94,
+          "margin": -7.11,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 11.0, the run says 6.0",
+          "chance": 1.29,
+          "margin": -7.67,
+          "delta": -0.65
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_ks",
+    "race_id": "senate_ks",
+    "office": "senate",
+    "state": "KS",
+    "cand_d": "Adam Hamilton",
+    "cand_r": "Roger Marshall",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Roger Marshall",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": false,
+      "sign": -1,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 50.0,
+      "m_r": 0.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 0.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 50.0,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -0.87,
+      "raw": -0.87,
+      "share": 0.5,
+      "applied": -0.44,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 40.0,
+    "run_point": null,
+    "margin": -0.44,
+    "margin_lo": -4.85,
+    "margin_hi": 3.97,
+    "chance": 44.91,
+    "lock_chance": 33.0,
+    "lock_point": null,
+    "d_run": 4.91,
+    "d_lock": 11.91,
+    "posterior": {
+      "mean": -0.44,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -0.44",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 33.0,
+      "model_at_lock": 41.27,
+      "chance": 44.91,
+      "total": 11.91,
+      "method_gap": 8.27,
+      "since_lock": 3.64,
+      "world": 3.64,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 41.27,
+          "margin": -0.77,
+          "delta": 8.27
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 41.26,
+          "margin": -0.76,
+          "delta": -0.01
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 41.26,
+          "margin": -0.76,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 33.0, the run says 40.0",
+          "chance": 44.91,
+          "margin": -0.44,
+          "delta": 3.65
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "senate_mn",
+    "race_id": "senate_mn",
+    "office": "senate",
+    "state": "MN",
+    "cand_d": "Peggy Flanagan",
+    "cand_r": "Michele Tafoya",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Tina Smith",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 77.5,
+      "m_r": 10.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 99.82,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 5.08,
+      "raw": -4.92,
+      "share": 0.5,
+      "applied": -2.46,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 93.0,
+    "run_point": null,
+    "margin": 7.54,
+    "margin_lo": 3.13,
+    "margin_hi": 11.95,
+    "chance": 98.58,
+    "lock_chance": 86.0,
+    "lock_point": null,
+    "d_run": 5.58,
+    "d_lock": 12.58,
+    "posterior": {
+      "mean": 7.54,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -2.46",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 86.0,
+      "model_at_lock": 97.76,
+      "chance": 98.58,
+      "total": 12.58,
+      "method_gap": 11.76,
+      "since_lock": 0.82,
+      "world": 0.82,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 97.76,
+          "margin": 7.0,
+          "delta": 11.76
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 97.91,
+          "margin": 7.0,
+          "delta": 0.15
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 97.91,
+          "margin": 7.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 86.0, the run says 93.0",
+          "chance": 98.58,
+          "margin": 7.54,
+          "delta": 0.67
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "gov_ga",
+    "race_id": "gov_ga",
+    "office": "governor",
+    "state": "GA",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Brian Kemp",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 60.0,
+      "m_r": 2.5
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 2.5,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 71.33,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 0.0,
+      "raw": -2.5,
+      "share": 0.5,
+      "applied": -1.25,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 50.0,
+    "run_point": null,
+    "margin": 1.25,
+    "margin_lo": -4.44,
+    "margin_hi": 6.94,
+    "chance": 61.08,
+    "lock_chance": 50.0,
+    "lock_point": null,
+    "d_run": 11.08,
+    "d_lock": 11.08,
+    "posterior": {
+      "mean": 1.25,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.25",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 50.0,
+      "model_at_lock": 50.0,
+      "chance": 61.08,
+      "total": 11.08,
+      "method_gap": 0.0,
+      "since_lock": 11.08,
+      "world": 11.08,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 50.0,
+          "margin": 0.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 60 today",
+          "chance": 56.72,
+          "margin": 1.25,
+          "delta": 6.72
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 61.08,
+          "margin": 1.25,
+          "delta": 4.36
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 61.08,
+          "margin": 1.25,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 50.0, the run says 50.0",
+          "chance": 61.08,
+          "margin": 1.25,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "gov_az",
+    "race_id": "gov_az",
+    "office": "governor",
+    "state": "AZ",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Katie Hobbs",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 85.0,
+      "m_r": 10.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 98.78,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 5.69,
+      "raw": -4.31,
+      "share": 0.5,
+      "applied": -2.15,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 90.0,
+    "run_point": null,
+    "margin": 7.85,
+    "margin_lo": 2.16,
+    "margin_hi": 13.54,
+    "chance": 96.15,
+    "lock_chance": 80.0,
+    "lock_point": null,
+    "d_run": 6.15,
+    "d_lock": 16.15,
+    "posterior": {
+      "mean": 7.85,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -2.15",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 80.0,
+      "model_at_lock": 77.61,
+      "chance": 96.15,
+      "total": 16.15,
+      "method_gap": -2.39,
+      "since_lock": 18.54,
+      "world": 18.54,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 77.61,
+          "margin": 5.61,
+          "delta": -2.39
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 70 on Oct 16 and 85 today",
+          "chance": 86.38,
+          "margin": 8.11,
+          "delta": 8.77
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 94.26,
+          "margin": 7.0,
+          "delta": 7.88
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 94.26,
+          "margin": 7.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 80.0, the run says 90.0",
+          "chance": 96.15,
+          "margin": 7.85,
+          "delta": 1.89
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "gov_nv",
+    "race_id": "gov_nv",
+    "office": "governor",
+    "state": "NV",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Joe Lombardo",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 50.0,
+      "m_r": 0.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 0.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 50.0,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -0.9,
+      "raw": -0.9,
+      "share": 0.5,
+      "applied": -0.45,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 42.0,
+    "run_point": null,
+    "margin": -0.45,
+    "margin_lo": -6.14,
+    "margin_hi": 5.24,
+    "chance": 45.96,
+    "lock_chance": 45.0,
+    "lock_point": null,
+    "d_run": 3.96,
+    "d_lock": 0.96,
+    "posterior": {
+      "mean": -0.45,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -0.45",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 45.0,
+      "model_at_lock": 47.52,
+      "chance": 45.96,
+      "total": 0.96,
+      "method_gap": 2.52,
+      "since_lock": -1.56,
+      "world": -1.56,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 47.52,
+          "margin": -0.46,
+          "delta": 2.52
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 47.49,
+          "margin": -0.28,
+          "delta": -0.03
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 47.49,
+          "margin": -0.28,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 45.0, the run says 42.0",
+          "chance": 45.96,
+          "margin": -0.45,
+          "delta": -1.53
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "gov_wi",
+    "race_id": "gov_wi",
+    "office": "governor",
+    "state": "WI",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Tony Evers",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 86.99,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 2.99,
+      "raw": -2.01,
+      "share": 0.5,
+      "applied": -1.0,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 75.0,
+    "run_point": null,
+    "margin": 4.0,
+    "margin_lo": -1.69,
+    "margin_hi": 9.69,
+    "chance": 81.62,
+    "lock_chance": 68.0,
+    "lock_point": null,
+    "d_run": 6.62,
+    "d_lock": 13.62,
+    "posterior": {
+      "mean": 4.0,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.00",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 68.0,
+      "model_at_lock": 59.25,
+      "chance": 81.62,
+      "total": 13.62,
+      "method_gap": -8.75,
+      "since_lock": 22.37,
+      "world": 22.37,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 59.25,
+          "margin": 1.73,
+          "delta": -8.75
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 70 today",
+          "chance": 71.65,
+          "margin": 4.23,
+          "delta": 12.4
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 78.74,
+          "margin": 3.54,
+          "delta": 7.09
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 78.74,
+          "margin": 3.54,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 68.0, the run says 75.0",
+          "chance": 81.62,
+          "margin": 4.0,
+          "delta": 2.88
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "gov_mi",
+    "race_id": "gov_mi",
+    "office": "governor",
+    "state": "MI",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Gretchen Whitmer",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 86.99,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 5.69,
+      "raw": 0.69,
+      "share": 0.5,
+      "applied": 0.35,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 90.0,
+    "run_point": null,
+    "margin": 5.35,
+    "margin_lo": -0.34,
+    "margin_hi": 11.04,
+    "chance": 88.59,
+    "lock_chance": 85.0,
+    "lock_point": null,
+    "d_run": -1.41,
+    "d_lock": 3.59,
+    "posterior": {
+      "mean": 5.35,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +0.35",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 85.0,
+      "model_at_lock": 80.42,
+      "chance": 88.59,
+      "total": 3.59,
+      "method_gap": -4.58,
+      "since_lock": 8.17,
+      "world": 8.17,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 80.42,
+          "margin": 6.33,
+          "delta": -4.58
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 86.02,
+          "margin": 4.8,
+          "delta": 5.6
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 86.02,
+          "margin": 4.8,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 85.0, the run says 90.0",
+          "chance": 88.59,
+          "margin": 5.35,
+          "delta": 2.57
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "gov_oh",
+    "race_id": "gov_oh",
+    "office": "governor",
+    "state": "OH",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Mike DeWine",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 86.99,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 1.12,
+      "raw": -3.88,
+      "share": 0.5,
+      "applied": -1.94,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 60.0,
+    "run_point": null,
+    "margin": 3.06,
+    "margin_lo": -2.63,
+    "margin_hi": 8.75,
+    "chance": 75.46,
+    "lock_chance": 62.0,
+    "lock_point": null,
+    "d_run": 15.46,
+    "d_lock": 13.46,
+    "posterior": {
+      "mean": 3.06,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.94",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 62.0,
+      "model_at_lock": 56.08,
+      "chance": 75.46,
+      "total": 13.46,
+      "method_gap": -5.92,
+      "since_lock": 19.38,
+      "world": 19.38,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 56.08,
+          "margin": 1.13,
+          "delta": -5.92
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 70 today",
+          "chance": 68.84,
+          "margin": 3.63,
+          "delta": 12.76
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 76.31,
+          "margin": 3.18,
+          "delta": 7.47
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 76.31,
+          "margin": 3.18,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 62.0, the run says 60.0",
+          "chance": 75.46,
+          "margin": 3.06,
+          "delta": -0.85
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "gov_ia",
+    "race_id": "gov_ia",
+    "office": "governor",
+    "state": "IA",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Kim Reynolds",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 86.99,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 2.59,
+      "raw": -2.41,
+      "share": 0.5,
+      "applied": -1.21,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 72.0,
+    "run_point": null,
+    "margin": 3.79,
+    "margin_lo": -1.9,
+    "margin_hi": 9.48,
+    "chance": 80.33,
+    "lock_chance": 78.0,
+    "lock_point": null,
+    "d_run": 8.33,
+    "d_lock": 2.33,
+    "posterior": {
+      "mean": 3.79,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.21",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 78.0,
+      "model_at_lock": 76.55,
+      "chance": 80.33,
+      "total": 2.33,
+      "method_gap": -1.45,
+      "since_lock": 3.78,
+      "world": 3.78,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 76.55,
+          "margin": 5.35,
+          "delta": -1.45
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 82.85,
+          "margin": 4.21,
+          "delta": 6.3
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 82.85,
+          "margin": 4.21,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 78.0, the run says 72.0",
+          "chance": 80.33,
+          "margin": 3.79,
+          "delta": -2.52
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "gov_sc",
+    "race_id": "gov_sc",
+    "office": "governor",
+    "state": "SC",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Henry McMaster",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 3.0,
+      "m_r": -15.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -15.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 0.04,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -7.77,
+      "raw": 7.23,
+      "share": 0.5,
+      "applied": 3.0,
+      "capped": true,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 4.0,
+    "run_point": null,
+    "margin": -12.0,
+    "margin_lo": -17.69,
+    "margin_hi": -6.31,
+    "chance": 0.34,
+    "lock_chance": 5.0,
+    "lock_point": null,
+    "d_run": -3.66,
+    "d_lock": -4.66,
+    "posterior": {
+      "mean": -12.0,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +3.00",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 5.0,
+      "model_at_lock": 3.31,
+      "chance": 0.34,
+      "total": -4.66,
+      "method_gap": -1.69,
+      "since_lock": -2.97,
+      "world": -2.97,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 3.31,
+          "margin": -13.58,
+          "delta": -1.69
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 0.34,
+          "margin": -12.0,
+          "delta": -2.97
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 0.34,
+          "margin": -12.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 5.0, the run says 4.0",
+          "chance": 0.34,
+          "margin": -12.0,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "gov_ks",
+    "race_id": "gov_ks",
+    "office": "governor",
+    "state": "KS",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Laura Kelly",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 40.0,
+      "m_r": -2.5
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -2.5,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 28.67,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -2.33,
+      "raw": 0.17,
+      "share": 0.5,
+      "applied": 0.09,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 30.0,
+    "run_point": null,
+    "margin": -2.41,
+    "margin_lo": -8.1,
+    "margin_hi": 3.28,
+    "chance": 29.36,
+    "lock_chance": 27.0,
+    "lock_point": null,
+    "d_run": -0.64,
+    "d_lock": 2.36,
+    "posterior": {
+      "mean": -2.41,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +0.09",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 27.0,
+      "model_at_lock": 25.98,
+      "chance": 29.36,
+      "total": 2.36,
+      "method_gap": -1.02,
+      "since_lock": 3.38,
+      "world": 3.38,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 25.98,
+          "margin": -4.76,
+          "delta": -1.02
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 30 on Oct 16 and 40 today",
+          "chance": 31.74,
+          "margin": -3.51,
+          "delta": 5.76
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 27.83,
+          "margin": -2.61,
+          "delta": -3.91
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 27.83,
+          "margin": -2.61,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 27.0, the run says 30.0",
+          "chance": 29.36,
+          "margin": -2.41,
+          "delta": 1.53
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "gov_nh",
+    "race_id": "gov_nh",
+    "office": "governor",
+    "state": "NH",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Kelly Ayotte",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 15.0,
+      "m_r": -10.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 1.22,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -6.24,
+      "raw": 3.76,
+      "share": 0.5,
+      "applied": 1.88,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 8.0,
+    "run_point": null,
+    "margin": -8.12,
+    "margin_lo": -13.81,
+    "margin_hi": -2.43,
+    "chance": 3.37,
+    "lock_chance": 7.0,
+    "lock_point": null,
+    "d_run": -4.63,
+    "d_lock": -3.63,
+    "posterior": {
+      "mean": -8.12,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +1.88",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": 7.0,
+      "model_at_lock": 7.87,
+      "chance": 3.37,
+      "total": -3.63,
+      "method_gap": 0.87,
+      "since_lock": -4.5,
+      "world": -4.5,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 7.87,
+          "margin": -10.45,
+          "delta": 0.87
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 3.11,
+          "margin": -8.28,
+          "delta": -4.76
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 3.11,
+          "margin": -8.28,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 7.0, the run says 8.0",
+          "chance": 3.37,
+          "margin": -8.12,
+          "delta": 0.26
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "sc01",
+    "race_id": "sc01",
+    "office": "house",
+    "state": "SC",
+    "cand_d": "Nancy Lacore",
+    "cand_r": "Jenny Honeycutt",
+    "days_out": 0,
+    "kind": "margin",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": null,
+      "party": null,
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 30.0,
+      "m_r": -5.0
+    },
+    "sigma": 6.0,
+    "sigma_source": "not fitted: Senate weights, sigma 6.0 inferred (no House backtest)",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 20.23,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -6.0,
+      "raw": -1.0,
+      "share": 0.5,
+      "applied": -0.5,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": null,
+    "run_point": -6.0,
+    "margin": -5.5,
+    "margin_lo": -13.19,
+    "margin_hi": 2.19,
+    "chance": 17.97,
+    "lock_chance": null,
+    "lock_point": -6.0,
+    "d_run": null,
+    "d_lock": null,
+    "posterior": {
+      "mean": -5.5,
+      "sd_total": 6.0
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -0.50",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": null,
+      "model_at_lock": 17.97,
+      "chance": 17.97,
+      "total": null,
+      "method_gap": null,
+      "since_lock": 0.0,
+      "world": 0.0,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 17.97,
+          "margin": -5.5,
+          "delta": null
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 17.97,
+          "margin": -5.5,
+          "delta": 0.0
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 17.97,
+          "margin": -5.5,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the run's stated margin",
+          "chance": 17.97,
+          "margin": -5.5,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "sc04",
+    "race_id": "sc04",
+    "office": "house",
+    "state": "SC",
+    "cand_d": "Courtney McClain",
+    "cand_r": "William Timmons",
+    "days_out": 0,
+    "kind": "margin",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": null,
+      "party": null,
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": null,
+      "m_r": null
+    },
+    "sigma": 5.462,
+    "sigma_source": "not fitted: Senate weights, sigma 6.0 inferred (no House backtest)",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": null,
+    "core_chance": null,
+    "weights": {},
+    "core_rule": "no input: the run's stated margin stands",
+    "judgment": {
+      "applied": 0.0,
+      "run_margin": -18.0
+    },
+    "run_point": -18.0,
+    "margin": -18.0,
+    "margin_lo": -25.0,
+    "margin_hi": -11.0,
+    "chance": 0.05,
+    "lock_point": -18.0,
+    "posterior": {
+      "mean": -18.0,
+      "sd_total": 5.462
+    },
+    "margin_source_text": "the run's stated margin (no poll, no 2024 baseline, no rating)",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": null,
+      "model_at_lock": 0.05,
+      "chance": 0.05,
+      "total": null,
+      "method_gap": null,
+      "since_lock": 0.0,
+      "world": 0.0,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 0.05,
+          "margin": -18.0,
+          "delta": null
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 0.05,
+          "margin": -18.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 0.05,
+          "margin": -18.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the run's stated margin",
+          "chance": 0.05,
+          "margin": -18.0,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-28",
+    "id": "sc06",
+    "race_id": "sc06",
+    "office": "house",
+    "state": "SC",
+    "cand_d": "Jim Clyburn",
+    "cand_r": "John Peterson",
+    "days_out": 0,
+    "kind": "margin",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": null,
+      "party": null,
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": null,
+      "m_r": null
+    },
+    "sigma": 6.242,
+    "sigma_source": "not fitted: Senate weights, sigma 6.0 inferred (no House backtest)",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": null,
+    "core_chance": null,
+    "weights": {},
+    "core_rule": "no input: the run's stated margin stands",
+    "judgment": {
+      "applied": 0.0,
+      "run_margin": 28.0
+    },
+    "run_point": 28.0,
+    "margin": 28.0,
+    "margin_lo": 20.0,
+    "margin_hi": 36.0,
+    "chance": 100.0,
+    "lock_point": 28.0,
+    "posterior": {
+      "mean": 28.0,
+      "sd_total": 6.242
+    },
+    "margin_source_text": "the run's stated margin (no poll, no 2024 baseline, no rating)",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-28",
+      "lock_chance": null,
+      "model_at_lock": 100.0,
+      "chance": 100.0,
+      "total": null,
+      "method_gap": null,
+      "since_lock": 0.0,
+      "world": 0.0,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 100.0,
+          "margin": 28.0,
+          "delta": null
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 100.0,
+          "margin": 28.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 100.0,
+          "margin": 28.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the run's stated margin",
+          "chance": 100.0,
+          "margin": 28.0,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_me",
+    "race_id": "senate_me",
+    "office": "senate",
+    "state": "ME",
+    "cand_d": "Troy Jackson",
+    "cand_r": "Susan Collins",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Susan Collins",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": false,
+      "sign": -1,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 92.7,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 1.8,
+      "raw": -3.2,
+      "share": 0.5,
+      "applied": -1.6,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 70.0,
+    "run_point": null,
+    "margin": 3.4,
+    "margin_lo": -1.01,
+    "margin_hi": 7.81,
+    "chance": 83.85,
+    "lock_chance": 55.0,
+    "lock_point": null,
+    "d_run": 13.85,
+    "d_lock": 28.85,
+    "posterior": {
+      "mean": 3.4,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.60",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 55.0,
+      "model_at_lock": 52.51,
+      "chance": 83.85,
+      "total": 28.85,
+      "method_gap": -2.49,
+      "since_lock": 31.34,
+      "world": 31.34,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 52.51,
+          "margin": 0.22,
+          "delta": -2.49
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 70 today",
+          "chance": 78.21,
+          "margin": 2.72,
+          "delta": 25.7
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 78.54,
+          "margin": 2.72,
+          "delta": 0.33
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 78.54,
+          "margin": 2.72,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 55.0, the run says 70.0",
+          "chance": 83.85,
+          "margin": 3.4,
+          "delta": 5.31
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_nc",
+    "race_id": "senate_nc",
+    "office": "senate",
+    "state": "NC",
+    "cand_d": "Roy Cooper",
+    "cand_r": "Michael Whatley",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Thom Tillis",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 85.0,
+      "m_r": 10.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 99.82,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 6.02,
+      "raw": -3.98,
+      "share": 0.5,
+      "applied": -1.99,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 96.0,
+    "run_point": null,
+    "margin": 8.01,
+    "margin_lo": 3.6,
+    "margin_hi": 12.42,
+    "chance": 99.01,
+    "lock_chance": 95.0,
+    "lock_point": null,
+    "d_run": 3.01,
+    "d_lock": 4.01,
+    "posterior": {
+      "mean": 8.01,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.99",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 95.0,
+      "model_at_lock": 98.79,
+      "chance": 99.01,
+      "total": 4.01,
+      "method_gap": 3.79,
+      "since_lock": 0.22,
+      "world": 0.22,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 98.79,
+          "margin": 7.87,
+          "delta": 3.79
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 98.86,
+          "margin": 7.83,
+          "delta": 0.07
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 98.86,
+          "margin": 7.83,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 95.0, the run says 96.0",
+          "chance": 99.01,
+          "margin": 8.01,
+          "delta": 0.15
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_oh",
+    "race_id": "senate_oh",
+    "office": "senate",
+    "state": "OH",
+    "cand_d": "Sherrod Brown",
+    "cand_r": "Jon Husted",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Jon Husted",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": true,
+      "sign": 0,
+      "source": "state_overview + APPOINTED"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 65.0,
+      "m_r": 5.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 92.7,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 0.69,
+      "raw": -4.31,
+      "share": 0.5,
+      "applied": -2.15,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 58.0,
+    "run_point": null,
+    "margin": 2.85,
+    "margin_lo": -1.56,
+    "margin_hi": 7.26,
+    "chance": 79.63,
+    "lock_chance": 58.0,
+    "lock_point": null,
+    "d_run": 21.63,
+    "d_lock": 21.63,
+    "posterior": {
+      "mean": 2.85,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -2.15",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 58.0,
+      "model_at_lock": 53.99,
+      "chance": 79.63,
+      "total": 21.63,
+      "method_gap": -4.01,
+      "since_lock": 25.64,
+      "world": 25.64,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 53.99,
+          "margin": 0.35,
+          "delta": -4.01
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 65 today",
+          "chance": 79.29,
+          "margin": 2.85,
+          "delta": 25.3
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 79.63,
+          "margin": 2.85,
+          "delta": 0.34
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 79.63,
+          "margin": 2.85,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 58.0, the run says 58.0",
+          "chance": 79.63,
+          "margin": 2.85,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_tx",
+    "race_id": "senate_tx",
+    "office": "senate",
+    "state": "TX",
+    "cand_d": "James Talarico",
+    "cand_r": "Ken Paxton",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "John Cornyn",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 55.0,
+      "m_r": 2.5
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 2.5,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 76.63,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 0.17,
+      "raw": -2.33,
+      "share": 0.5,
+      "applied": -1.16,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 52.0,
+    "run_point": null,
+    "margin": 1.34,
+    "margin_lo": -3.07,
+    "margin_hi": 5.75,
+    "chance": 65.16,
+    "lock_chance": 52.0,
+    "lock_point": null,
+    "d_run": 13.16,
+    "d_lock": 13.16,
+    "posterior": {
+      "mean": 1.34,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.16",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 52.0,
+      "model_at_lock": 51.03,
+      "chance": 65.16,
+      "total": 13.16,
+      "method_gap": -0.97,
+      "since_lock": 14.13,
+      "world": 14.13,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 51.03,
+          "margin": 0.09,
+          "delta": -0.97
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 55 today",
+          "chance": 64.95,
+          "margin": 1.34,
+          "delta": 13.92
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 65.16,
+          "margin": 1.34,
+          "delta": 0.21
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 65.16,
+          "margin": 1.34,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 52.0, the run says 52.0",
+          "chance": 65.16,
+          "margin": 1.34,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_ak",
+    "race_id": "senate_ak",
+    "office": "senate",
+    "state": "AK",
+    "cand_d": "Mary Peltola",
+    "cand_r": "Daniel J. Sullivan Jr.",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Dan Sullivan",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": false,
+      "sign": -1,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 50.0,
+      "m_r": 0.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 0.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 50.0,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 0.43,
+      "raw": 0.43,
+      "share": 0.5,
+      "applied": 0.22,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 55.0,
+    "run_point": null,
+    "margin": 0.22,
+    "margin_lo": -4.19,
+    "margin_hi": 4.63,
+    "chance": 52.55,
+    "lock_chance": 62.0,
+    "lock_point": null,
+    "d_run": -2.45,
+    "d_lock": -9.45,
+    "posterior": {
+      "mean": 0.22,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +0.22",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 62.0,
+      "model_at_lock": 69.5,
+      "chance": 52.55,
+      "total": -9.45,
+      "method_gap": 7.5,
+      "since_lock": -16.95,
+      "world": -16.95,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 69.5,
+          "margin": 1.78,
+          "delta": 7.5
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 60 on Oct 16 and 50 today",
+          "chance": 56.04,
+          "margin": 0.53,
+          "delta": -13.46
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 56.12,
+          "margin": 0.53,
+          "delta": 0.08
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 56.12,
+          "margin": 0.53,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 62.0, the run says 55.0",
+          "chance": 52.55,
+          "margin": 0.22,
+          "delta": -3.57
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_ia",
+    "race_id": "senate_ia",
+    "office": "senate",
+    "state": "IA",
+    "cand_d": "Josh Turek",
+    "cand_r": "Ashley Hinson",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Joni Ernst",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 50.0,
+      "m_r": 0.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 0.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 50.0,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -1.42,
+      "raw": -1.42,
+      "share": 0.5,
+      "applied": -0.71,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 34.0,
+    "run_point": null,
+    "margin": -0.71,
+    "margin_lo": -5.12,
+    "margin_hi": 3.7,
+    "chance": 41.82,
+    "lock_chance": 40.0,
+    "lock_point": null,
+    "d_run": 7.82,
+    "d_lock": 1.82,
+    "posterior": {
+      "mean": -0.71,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -0.71",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 40.0,
+      "model_at_lock": 44.98,
+      "chance": 41.82,
+      "total": 1.82,
+      "method_gap": 4.98,
+      "since_lock": -3.16,
+      "world": -3.16,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 44.98,
+          "margin": -0.44,
+          "delta": 4.98
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 44.91,
+          "margin": -0.44,
+          "delta": -0.07
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 44.91,
+          "margin": -0.44,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 40.0, the run says 34.0",
+          "chance": 41.82,
+          "margin": -0.71,
+          "delta": -3.09
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_mi",
+    "race_id": "senate_mi",
+    "office": "senate",
+    "state": "MI",
+    "cand_d": "Abdul El-Sayed",
+    "cand_r": "Mike Rogers",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Gary Peters",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 92.7,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 1.8,
+      "raw": -3.2,
+      "share": 0.5,
+      "applied": -1.6,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 70.0,
+    "run_point": null,
+    "margin": 3.4,
+    "margin_lo": -1.01,
+    "margin_hi": 7.81,
+    "chance": 83.85,
+    "lock_chance": 70.0,
+    "lock_point": null,
+    "d_run": 13.85,
+    "d_lock": 13.85,
+    "posterior": {
+      "mean": 3.4,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.60",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 70.0,
+      "model_at_lock": 83.64,
+      "chance": 83.85,
+      "total": 13.85,
+      "method_gap": 13.64,
+      "since_lock": 0.21,
+      "world": 0.21,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 83.64,
+          "margin": 3.42,
+          "delta": 13.64
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 83.85,
+          "margin": 3.4,
+          "delta": 0.21
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 83.85,
+          "margin": 3.4,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 70.0, the run says 70.0",
+          "chance": 83.85,
+          "margin": 3.4,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_ga",
+    "race_id": "senate_ga",
+    "office": "senate",
+    "state": "GA",
+    "cand_d": "Jon Ossoff",
+    "cand_r": "Mike Collins",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Jon Ossoff",
+      "party": "D",
+      "on_ballot": true,
+      "appointed": false,
+      "sign": 1,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 85.0,
+      "m_r": 10.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 99.82,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 6.02,
+      "raw": -3.98,
+      "share": 0.5,
+      "applied": -1.99,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 96.0,
+    "run_point": null,
+    "margin": 8.01,
+    "margin_lo": 3.6,
+    "margin_hi": 12.42,
+    "chance": 99.01,
+    "lock_chance": 95.0,
+    "lock_point": null,
+    "d_run": 3.01,
+    "d_lock": 4.01,
+    "posterior": {
+      "mean": 8.01,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.99",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 95.0,
+      "model_at_lock": 98.79,
+      "chance": 99.01,
+      "total": 4.01,
+      "method_gap": 3.79,
+      "since_lock": 0.22,
+      "world": 0.22,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 98.79,
+          "margin": 7.87,
+          "delta": 3.79
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 98.86,
+          "margin": 7.83,
+          "delta": 0.07
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 98.86,
+          "margin": 7.83,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 95.0, the run says 96.0",
+          "chance": 99.01,
+          "margin": 8.01,
+          "delta": 0.15
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_nh",
+    "race_id": "senate_nh",
+    "office": "senate",
+    "state": "NH",
+    "cand_d": "Chris Pappas",
+    "cand_r": "John Sununu",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Jeanne Shaheen",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 85.0,
+      "m_r": 10.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 99.82,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 5.35,
+      "raw": -4.65,
+      "share": 0.5,
+      "applied": -2.33,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 94.0,
+    "run_point": null,
+    "margin": 7.67,
+    "margin_lo": 3.26,
+    "margin_hi": 12.08,
+    "chance": 98.71,
+    "lock_chance": 86.0,
+    "lock_point": null,
+    "d_run": 4.71,
+    "d_lock": 12.71,
+    "posterior": {
+      "mean": 7.67,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -2.33",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 86.0,
+      "model_at_lock": 97.76,
+      "chance": 98.71,
+      "total": 12.71,
+      "method_gap": 11.76,
+      "since_lock": 0.95,
+      "world": 0.95,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 97.76,
+          "margin": 7.0,
+          "delta": 11.76
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 97.91,
+          "margin": 7.0,
+          "delta": 0.15
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 97.91,
+          "margin": 7.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 86.0, the run says 94.0",
+          "chance": 98.71,
+          "margin": 7.67,
+          "delta": 0.8
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_sc",
+    "race_id": "senate_sc",
+    "office": "senate",
+    "state": "SC",
+    "cand_d": "Annie Andrews",
+    "cand_r": "Darline Graham",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Darline Graham",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": true,
+      "sign": 0,
+      "source": "state_overview + APPOINTED"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 30.0,
+      "m_r": -5.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 7.3,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -3.87,
+      "raw": 1.13,
+      "share": 0.5,
+      "applied": 0.56,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 13.0,
+    "run_point": null,
+    "margin": -4.44,
+    "margin_lo": -8.85,
+    "margin_hi": -0.03,
+    "chance": 9.84,
+    "lock_chance": 20.0,
+    "lock_point": null,
+    "d_run": -3.16,
+    "d_lock": -10.16,
+    "posterior": {
+      "mean": -4.44,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +0.56",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 20.0,
+      "model_at_lock": 2.24,
+      "chance": 9.84,
+      "total": -10.16,
+      "method_gap": -17.76,
+      "since_lock": 7.6,
+      "world": 7.6,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 2.24,
+          "margin": -7.0,
+          "delta": -17.76
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 22.5 on Oct 16 and 30 today",
+          "chance": 12.77,
+          "margin": -3.97,
+          "delta": 10.53
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 12.54,
+          "margin": -3.95,
+          "delta": -0.23
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 12.54,
+          "margin": -3.95,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 20.0, the run says 13.0",
+          "chance": 9.84,
+          "margin": -4.44,
+          "delta": -2.7
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_fl",
+    "race_id": "senate_fl",
+    "office": "senate",
+    "state": "FL",
+    "cand_d": "Angie Nixon",
+    "cand_r": "Ashley Moody",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Ashley Moody",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": true,
+      "sign": 0,
+      "source": "state_overview + APPOINTED"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 15.0,
+      "m_r": -10.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 0.18,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -5.35,
+      "raw": 4.65,
+      "share": 0.5,
+      "applied": 2.33,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 6.0,
+    "run_point": null,
+    "margin": -7.67,
+    "margin_lo": -12.08,
+    "margin_hi": -3.26,
+    "chance": 1.29,
+    "lock_chance": 11.0,
+    "lock_point": null,
+    "d_run": -4.71,
+    "d_lock": -9.71,
+    "posterior": {
+      "mean": -7.67,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +2.33",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 11.0,
+      "model_at_lock": 2.04,
+      "chance": 1.29,
+      "total": -9.71,
+      "method_gap": -8.96,
+      "since_lock": -0.75,
+      "world": -0.75,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 2.04,
+          "margin": -7.14,
+          "delta": -8.96
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 1.94,
+          "margin": -7.11,
+          "delta": -0.1
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 1.94,
+          "margin": -7.11,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 11.0, the run says 6.0",
+          "chance": 1.29,
+          "margin": -7.67,
+          "delta": -0.65
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_ks",
+    "race_id": "senate_ks",
+    "office": "senate",
+    "state": "KS",
+    "cand_d": "Adam Hamilton",
+    "cand_r": "Roger Marshall",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Roger Marshall",
+      "party": "R",
+      "on_ballot": true,
+      "appointed": false,
+      "sign": -1,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 50.0,
+      "m_r": 0.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 0.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 50.0,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -0.87,
+      "raw": -0.87,
+      "share": 0.5,
+      "applied": -0.44,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 40.0,
+    "run_point": null,
+    "margin": -0.44,
+    "margin_lo": -4.85,
+    "margin_hi": 3.97,
+    "chance": 44.91,
+    "lock_chance": 33.0,
+    "lock_point": null,
+    "d_run": 4.91,
+    "d_lock": 11.91,
+    "posterior": {
+      "mean": -0.44,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -0.44",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 33.0,
+      "model_at_lock": 41.27,
+      "chance": 44.91,
+      "total": 11.91,
+      "method_gap": 8.27,
+      "since_lock": 3.64,
+      "world": 3.64,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 41.27,
+          "margin": -0.77,
+          "delta": 8.27
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 41.26,
+          "margin": -0.76,
+          "delta": -0.01
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 41.26,
+          "margin": -0.76,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 33.0, the run says 40.0",
+          "chance": 44.91,
+          "margin": -0.44,
+          "delta": 3.65
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "senate_mn",
+    "race_id": "senate_mn",
+    "office": "senate",
+    "state": "MN",
+    "cand_d": "Peggy Flanagan",
+    "cand_r": "Michele Tafoya",
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Tina Smith",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 77.5,
+      "m_r": 10.0
+    },
+    "sigma": 3.44,
+    "sigma_source": "2022, 12 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 99.82,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 5.08,
+      "raw": -4.92,
+      "share": 0.5,
+      "applied": -2.46,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 93.0,
+    "run_point": null,
+    "margin": 7.54,
+    "margin_lo": 3.13,
+    "margin_hi": 11.95,
+    "chance": 98.58,
+    "lock_chance": 86.0,
+    "lock_point": null,
+    "d_run": 5.58,
+    "d_lock": 12.58,
+    "posterior": {
+      "mean": 7.54,
+      "sd_total": 3.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -2.46",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 86.0,
+      "model_at_lock": 97.76,
+      "chance": 98.58,
+      "total": 12.58,
+      "method_gap": 11.76,
+      "since_lock": 0.82,
+      "world": 0.82,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 97.76,
+          "margin": 7.0,
+          "delta": 11.76
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 97.91,
+          "margin": 7.0,
+          "delta": 0.15
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 97.91,
+          "margin": 7.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 86.0, the run says 93.0",
+          "chance": 98.58,
+          "margin": 7.54,
+          "delta": 0.67
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "gov_ga",
+    "race_id": "gov_ga",
+    "office": "governor",
+    "state": "GA",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Brian Kemp",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 60.0,
+      "m_r": 2.5
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 2.5,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 71.33,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 0.0,
+      "raw": -2.5,
+      "share": 0.5,
+      "applied": -1.25,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 50.0,
+    "run_point": null,
+    "margin": 1.25,
+    "margin_lo": -4.44,
+    "margin_hi": 6.94,
+    "chance": 61.08,
+    "lock_chance": 50.0,
+    "lock_point": null,
+    "d_run": 11.08,
+    "d_lock": 11.08,
+    "posterior": {
+      "mean": 1.25,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.25",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 50.0,
+      "model_at_lock": 50.0,
+      "chance": 61.08,
+      "total": 11.08,
+      "method_gap": 0.0,
+      "since_lock": 11.08,
+      "world": 11.08,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 50.0,
+          "margin": 0.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 60 today",
+          "chance": 56.72,
+          "margin": 1.25,
+          "delta": 6.72
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 61.08,
+          "margin": 1.25,
+          "delta": 4.36
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 61.08,
+          "margin": 1.25,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 50.0, the run says 50.0",
+          "chance": 61.08,
+          "margin": 1.25,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "gov_az",
+    "race_id": "gov_az",
+    "office": "governor",
+    "state": "AZ",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Katie Hobbs",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 85.0,
+      "m_r": 10.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 98.78,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 5.69,
+      "raw": -4.31,
+      "share": 0.5,
+      "applied": -2.15,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 90.0,
+    "run_point": null,
+    "margin": 7.85,
+    "margin_lo": 2.16,
+    "margin_hi": 13.54,
+    "chance": 96.15,
+    "lock_chance": 80.0,
+    "lock_point": null,
+    "d_run": 6.15,
+    "d_lock": 16.15,
+    "posterior": {
+      "mean": 7.85,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -2.15",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 80.0,
+      "model_at_lock": 77.61,
+      "chance": 96.15,
+      "total": 16.15,
+      "method_gap": -2.39,
+      "since_lock": 18.54,
+      "world": 18.54,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 77.61,
+          "margin": 5.61,
+          "delta": -2.39
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 70 on Oct 16 and 85 today",
+          "chance": 86.38,
+          "margin": 8.11,
+          "delta": 8.77
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 94.26,
+          "margin": 7.0,
+          "delta": 7.88
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 94.26,
+          "margin": 7.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 80.0, the run says 90.0",
+          "chance": 96.15,
+          "margin": 7.85,
+          "delta": 1.89
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "gov_nv",
+    "race_id": "gov_nv",
+    "office": "governor",
+    "state": "NV",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Joe Lombardo",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 50.0,
+      "m_r": 0.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 0.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 50.0,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -0.9,
+      "raw": -0.9,
+      "share": 0.5,
+      "applied": -0.45,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 42.0,
+    "run_point": null,
+    "margin": -0.45,
+    "margin_lo": -6.14,
+    "margin_hi": 5.24,
+    "chance": 45.96,
+    "lock_chance": 45.0,
+    "lock_point": null,
+    "d_run": 3.96,
+    "d_lock": 0.96,
+    "posterior": {
+      "mean": -0.45,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -0.45",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 45.0,
+      "model_at_lock": 47.52,
+      "chance": 45.96,
+      "total": 0.96,
+      "method_gap": 2.52,
+      "since_lock": -1.56,
+      "world": -1.56,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 47.52,
+          "margin": -0.46,
+          "delta": 2.52
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 47.49,
+          "margin": -0.28,
+          "delta": -0.03
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 47.49,
+          "margin": -0.28,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 45.0, the run says 42.0",
+          "chance": 45.96,
+          "margin": -0.45,
+          "delta": -1.53
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "gov_wi",
+    "race_id": "gov_wi",
+    "office": "governor",
+    "state": "WI",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Tony Evers",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 86.99,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 2.99,
+      "raw": -2.01,
+      "share": 0.5,
+      "applied": -1.0,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 75.0,
+    "run_point": null,
+    "margin": 4.0,
+    "margin_lo": -1.69,
+    "margin_hi": 9.69,
+    "chance": 81.62,
+    "lock_chance": 68.0,
+    "lock_point": null,
+    "d_run": 6.62,
+    "d_lock": 13.62,
+    "posterior": {
+      "mean": 4.0,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.00",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 68.0,
+      "model_at_lock": 59.25,
+      "chance": 81.62,
+      "total": 13.62,
+      "method_gap": -8.75,
+      "since_lock": 22.37,
+      "world": 22.37,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 59.25,
+          "margin": 1.73,
+          "delta": -8.75
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 70 today",
+          "chance": 71.65,
+          "margin": 4.23,
+          "delta": 12.4
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 78.74,
+          "margin": 3.54,
+          "delta": 7.09
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 78.74,
+          "margin": 3.54,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 68.0, the run says 75.0",
+          "chance": 81.62,
+          "margin": 4.0,
+          "delta": 2.88
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "gov_mi",
+    "race_id": "gov_mi",
+    "office": "governor",
+    "state": "MI",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Gretchen Whitmer",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 86.99,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 5.69,
+      "raw": 0.69,
+      "share": 0.5,
+      "applied": 0.35,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 90.0,
+    "run_point": null,
+    "margin": 5.35,
+    "margin_lo": -0.34,
+    "margin_hi": 11.04,
+    "chance": 88.59,
+    "lock_chance": 85.0,
+    "lock_point": null,
+    "d_run": -1.41,
+    "d_lock": 3.59,
+    "posterior": {
+      "mean": 5.35,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +0.35",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 85.0,
+      "model_at_lock": 80.42,
+      "chance": 88.59,
+      "total": 3.59,
+      "method_gap": -4.58,
+      "since_lock": 8.17,
+      "world": 8.17,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 80.42,
+          "margin": 6.33,
+          "delta": -4.58
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 86.02,
+          "margin": 4.8,
+          "delta": 5.6
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 86.02,
+          "margin": 4.8,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 85.0, the run says 90.0",
+          "chance": 88.59,
+          "margin": 5.35,
+          "delta": 2.57
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "gov_oh",
+    "race_id": "gov_oh",
+    "office": "governor",
+    "state": "OH",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Mike DeWine",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 86.99,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 1.12,
+      "raw": -3.88,
+      "share": 0.5,
+      "applied": -1.94,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 60.0,
+    "run_point": null,
+    "margin": 3.06,
+    "margin_lo": -2.63,
+    "margin_hi": 8.75,
+    "chance": 75.46,
+    "lock_chance": 62.0,
+    "lock_point": null,
+    "d_run": 15.46,
+    "d_lock": 13.46,
+    "posterior": {
+      "mean": 3.06,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.94",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 62.0,
+      "model_at_lock": 56.08,
+      "chance": 75.46,
+      "total": 13.46,
+      "method_gap": -5.92,
+      "since_lock": 19.38,
+      "world": 19.38,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 56.08,
+          "margin": 1.13,
+          "delta": -5.92
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 50 on Oct 16 and 70 today",
+          "chance": 68.84,
+          "margin": 3.63,
+          "delta": 12.76
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 76.31,
+          "margin": 3.18,
+          "delta": 7.47
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 76.31,
+          "margin": 3.18,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 62.0, the run says 60.0",
+          "chance": 75.46,
+          "margin": 3.06,
+          "delta": -0.85
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "gov_ia",
+    "race_id": "gov_ia",
+    "office": "governor",
+    "state": "IA",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Kim Reynolds",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 70.0,
+      "m_r": 5.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": 5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 86.99,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": 2.59,
+      "raw": -2.41,
+      "share": 0.5,
+      "applied": -1.21,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 72.0,
+    "run_point": null,
+    "margin": 3.79,
+    "margin_lo": -1.9,
+    "margin_hi": 9.48,
+    "chance": 80.33,
+    "lock_chance": 78.0,
+    "lock_point": null,
+    "d_run": 8.33,
+    "d_lock": 2.33,
+    "posterior": {
+      "mean": 3.79,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -1.21",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 78.0,
+      "model_at_lock": 76.55,
+      "chance": 80.33,
+      "total": 2.33,
+      "method_gap": -1.45,
+      "since_lock": 3.78,
+      "world": 3.78,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 76.55,
+          "margin": 5.35,
+          "delta": -1.45
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 82.85,
+          "margin": 4.21,
+          "delta": 6.3
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 82.85,
+          "margin": 4.21,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 78.0, the run says 72.0",
+          "chance": 80.33,
+          "margin": 3.79,
+          "delta": -2.52
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "gov_sc",
+    "race_id": "gov_sc",
+    "office": "governor",
+    "state": "SC",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Henry McMaster",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 3.0,
+      "m_r": -15.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -15.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 0.04,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -7.77,
+      "raw": 7.23,
+      "share": 0.5,
+      "applied": 3.0,
+      "capped": true,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 4.0,
+    "run_point": null,
+    "margin": -12.0,
+    "margin_lo": -17.69,
+    "margin_hi": -6.31,
+    "chance": 0.34,
+    "lock_chance": 5.0,
+    "lock_point": null,
+    "d_run": -3.66,
+    "d_lock": -4.66,
+    "posterior": {
+      "mean": -12.0,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +3.00",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 5.0,
+      "model_at_lock": 3.31,
+      "chance": 0.34,
+      "total": -4.66,
+      "method_gap": -1.69,
+      "since_lock": -2.97,
+      "world": -2.97,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 3.31,
+          "margin": -13.58,
+          "delta": -1.69
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 0.34,
+          "margin": -12.0,
+          "delta": -2.97
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 0.34,
+          "margin": -12.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 5.0, the run says 4.0",
+          "chance": 0.34,
+          "margin": -12.0,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "gov_ks",
+    "race_id": "gov_ks",
+    "office": "governor",
+    "state": "KS",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Laura Kelly",
+      "party": "D",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 40.0,
+      "m_r": -2.5
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -2.5,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 28.67,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -2.33,
+      "raw": 0.17,
+      "share": 0.5,
+      "applied": 0.09,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 30.0,
+    "run_point": null,
+    "margin": -2.41,
+    "margin_lo": -8.1,
+    "margin_hi": 3.28,
+    "chance": 29.36,
+    "lock_chance": 27.0,
+    "lock_point": null,
+    "d_run": -0.64,
+    "d_lock": 2.36,
+    "posterior": {
+      "mean": -2.41,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +0.09",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 27.0,
+      "model_at_lock": 25.98,
+      "chance": 29.36,
+      "total": 2.36,
+      "method_gap": -1.02,
+      "since_lock": 3.38,
+      "world": 3.38,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 25.98,
+          "margin": -4.76,
+          "delta": -1.02
+        },
+        {
+          "kind": "ratings",
+          "label": "Ratings moved to today's",
+          "detail": "the raters' consensus chance for the Democrat, 30 on Oct 16 and 40 today",
+          "chance": 31.74,
+          "margin": -3.51,
+          "delta": 5.76
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 27.83,
+          "margin": -2.61,
+          "delta": -3.91
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 27.83,
+          "margin": -2.61,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 27.0, the run says 30.0",
+          "chance": 29.36,
+          "margin": -2.41,
+          "delta": 1.53
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "gov_nh",
+    "race_id": "gov_nh",
+    "office": "governor",
+    "state": "NH",
+    "cand_d": null,
+    "cand_r": null,
+    "days_out": 0,
+    "kind": "chance",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": "Kelly Ayotte",
+      "party": "R",
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 15.0,
+      "m_r": -10.0
+    },
+    "sigma": 4.44,
+    "sigma_source": "2022, 18 competitive races, leave-one-out",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -10.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 1.22,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -6.24,
+      "raw": 3.76,
+      "share": 0.5,
+      "applied": 1.88,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": 8.0,
+    "run_point": null,
+    "margin": -8.12,
+    "margin_lo": -13.81,
+    "margin_hi": -2.43,
+    "chance": 3.37,
+    "lock_chance": 7.0,
+    "lock_point": null,
+    "d_run": -4.63,
+    "d_lock": -3.63,
+    "posterior": {
+      "mean": -8.12,
+      "sd_total": 4.44
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment +1.88",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": 7.0,
+      "model_at_lock": 7.87,
+      "chance": 3.37,
+      "total": -3.63,
+      "method_gap": 0.87,
+      "since_lock": -4.5,
+      "world": -4.5,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 7.87,
+          "margin": -10.45,
+          "delta": 0.87
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 3.11,
+          "margin": -8.28,
+          "delta": -4.76
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 3.11,
+          "margin": -8.28,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the lock said 7.0, the run says 8.0",
+          "chance": 3.37,
+          "margin": -8.12,
+          "delta": 0.26
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "sc01",
+    "race_id": "sc01",
+    "office": "house",
+    "state": "SC",
+    "cand_d": "Nancy Lacore",
+    "cand_r": "Jenny Honeycutt",
+    "days_out": 0,
+    "kind": "margin",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": null,
+      "party": null,
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": 30.0,
+      "m_r": -5.0
+    },
+    "sigma": 6.0,
+    "sigma_source": "not fitted: Senate weights, sigma 6.0 inferred (no House backtest)",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": -5.0,
+    "core_rule": "ratings only (no poll, no baseline)",
+    "weights": {
+      "ratings": 1.0
+    },
+    "core_chance": 20.23,
+    "chance_at_cap": false,
+    "core_chance_at_cap": false,
+    "judgment": {
+      "run_margin": -6.0,
+      "raw": -1.0,
+      "share": 0.5,
+      "applied": -0.5,
+      "capped": false,
+      "weight": 0.25,
+      "cap": 3.0
+    },
+    "run_chance": null,
+    "run_point": -6.0,
+    "margin": -5.5,
+    "margin_lo": -13.19,
+    "margin_hi": 2.19,
+    "chance": 17.97,
+    "lock_chance": null,
+    "lock_point": -6.0,
+    "d_run": null,
+    "d_lock": null,
+    "posterior": {
+      "mean": -5.5,
+      "sd_total": 6.0
+    },
+    "margin_source_text": "core model: fundamentals and the ratings, no poll in the window, run judgment -0.50",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": null,
+      "model_at_lock": 17.97,
+      "chance": 17.97,
+      "total": null,
+      "method_gap": null,
+      "since_lock": 0.0,
+      "world": 0.0,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 17.97,
+          "margin": -5.5,
+          "delta": null
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 17.97,
+          "margin": -5.5,
+          "delta": 0.0
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 17.97,
+          "margin": -5.5,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the run's stated margin",
+          "chance": 17.97,
+          "margin": -5.5,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "sc04",
+    "race_id": "sc04",
+    "office": "house",
+    "state": "SC",
+    "cand_d": "Courtney McClain",
+    "cand_r": "William Timmons",
+    "days_out": 0,
+    "kind": "margin",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": null,
+      "party": null,
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": null,
+      "m_r": null
+    },
+    "sigma": 5.462,
+    "sigma_source": "not fitted: Senate weights, sigma 6.0 inferred (no House backtest)",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": null,
+    "core_chance": null,
+    "weights": {},
+    "core_rule": "no input: the run's stated margin stands",
+    "judgment": {
+      "applied": 0.0,
+      "run_margin": -18.0
+    },
+    "run_point": -18.0,
+    "margin": -18.0,
+    "margin_lo": -25.0,
+    "margin_hi": -11.0,
+    "chance": 0.05,
+    "lock_point": -18.0,
+    "posterior": {
+      "mean": -18.0,
+      "sd_total": 5.462
+    },
+    "margin_source_text": "the run's stated margin (no poll, no 2024 baseline, no rating)",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": null,
+      "model_at_lock": 0.05,
+      "chance": 0.05,
+      "total": null,
+      "method_gap": null,
+      "since_lock": 0.0,
+      "world": 0.0,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 0.05,
+          "margin": -18.0,
+          "delta": null
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 0.05,
+          "margin": -18.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 0.05,
+          "margin": -18.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the run's stated margin",
+          "chance": 0.05,
+          "margin": -18.0,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
+  },
+  {
+    "as_of": "2026-11-29",
+    "id": "sc06",
+    "race_id": "sc06",
+    "office": "house",
+    "state": "SC",
+    "cand_d": "Jim Clyburn",
+    "cand_r": "John Peterson",
+    "days_out": 0,
+    "kind": "margin",
+    "fundamentals": null,
+    "incumbent": {
+      "incumbent": null,
+      "party": null,
+      "on_ballot": false,
+      "appointed": false,
+      "sign": 0,
+      "source": "state_overview"
+    },
+    "polls": {
+      "margin": null,
+      "n_eff": 0.0,
+      "n": 0,
+      "used": [],
+      "excluded": [],
+      "window_days": 21,
+      "taper_days": 7,
+      "recency": 112.0
+    },
+    "ratings": {
+      "consensus_p": null,
+      "m_r": null
+    },
+    "sigma": 6.242,
+    "sigma_source": "not fitted: Senate weights, sigma 6.0 inferred (no House backtest)",
+    "label": "inferred",
+    "rule": "fundamentals plus polls, 2022 constants, the run's judgment capped; polls fade over 7 days after the 21-day window (amendment 2026-10-23)",
+    "core_margin": null,
+    "core_chance": null,
+    "weights": {},
+    "core_rule": "no input: the run's stated margin stands",
+    "judgment": {
+      "applied": 0.0,
+      "run_margin": 28.0
+    },
+    "run_point": 28.0,
+    "margin": 28.0,
+    "margin_lo": 20.0,
+    "margin_hi": 36.0,
+    "chance": 100.0,
+    "lock_point": 28.0,
+    "posterior": {
+      "mean": 28.0,
+      "sd_total": 6.242
+    },
+    "margin_source_text": "the run's stated margin (no poll, no 2024 baseline, no rating)",
+    "since_lock": {
+      "lock_date": "2026-10-16",
+      "as_of": "2026-11-29",
+      "lock_chance": null,
+      "model_at_lock": 100.0,
+      "chance": 100.0,
+      "total": null,
+      "method_gap": null,
+      "since_lock": 0.0,
+      "world": 0.0,
+      "n_new_polls": 0,
+      "n_polls_at_lock": 0,
+      "generic_lock": null,
+      "generic_now": null,
+      "closes": true,
+      "residual": 0.0,
+      "steps": [
+        {
+          "kind": "method",
+          "label": "The model on the lock's information",
+          "detail": "polls known by 2026-10-16, the lock's judgment",
+          "chance": 100.0,
+          "margin": 28.0,
+          "delta": null
+        },
+        {
+          "kind": "window",
+          "label": "Window and days out moved to today",
+          "detail": "no poll dropped out of the 21-day window; sigma at 0 days out",
+          "chance": 100.0,
+          "margin": 28.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "generic",
+          "label": "Generic ballot",
+          "detail": "no change",
+          "chance": 100.0,
+          "margin": 28.0,
+          "delta": 0.0
+        },
+        {
+          "kind": "judgment",
+          "label": "The run's judgment",
+          "detail": "the run's stated margin",
+          "chance": 100.0,
+          "margin": 28.0,
+          "delta": 0.0
+        }
+      ],
+      "label": "inferred"
+    }
   }
 ]
