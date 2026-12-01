@@ -7097,5 +7097,70 @@
       "https://politics.api.cnn.io/results/national-races/2026-SG.json"
     ],
     "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-01",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today. changes.json says nothing changed since Nov 30 and no forecast number changed (retrieved). The hourly market check has no flagged move and its last rows are from Nov 30 (retrieved, alerts). The only change found was outside the board's change list: CNN's AP feed for the Alaska Senate shows every candidate a few dozen votes lower than on Nov 30, Peltola still marked the winner (retrieved). Kansas is unchanged (retrieved). The core model still reads Kansas at 29.36 for Holscher and Alaska at 52.55 for Peltola, the drop logged on Nov 29 and still unexplained (retrieved, race_summary). The 09:30 launchd snapshot failed again (exit 126) and was run by hand at 10:15 (retrieved, launchctl).",
+    "written_at": "2026-12-01T11:25:00-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-01",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "Alaska's count got a little smaller, and nothing else moved.",
+    "vibe": "No flag, no poll and no market move since Monday. The one change anywhere was the AP count in Alaska trimming a few votes from every candidate, and Peltola is still marked the winner.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json",
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json",
+      "https://polymarket.com/event/which-party-will-win-the-house-in-2026"
+    ],
+    "written_at": "2026-12-01T11:25:00-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-01",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "AP count trimmed slightly, winner unchanged",
+    "what_happened": "CNN's AP feed read at about 11:20 ET on Dec 1 has Peltola 144,486, Dan Sullivan (R) 131,965, Heikes 6,105 and the independent Sullivan 4,765, 99 percent in, Peltola marked the winner (retrieved). On Nov 30 the same feed had 144,583, 132,022, 6,107 and 4,767 (retrieved, Nov 30 brief). Our number is 52.55 for Peltola with a margin of +0.22 (core model, retrieved), unchanged.",
+    "why_it_moved": "Every candidate lost votes at once, which reads as a canvass correction such as duplicate or rejected ballots removed, not new ballots counted (inferred). The source of the correction was not retrieved.",
+    "should_it_move_us": "No, the reduction is tiny relative to the lead and the count settles the item.",
+    "trigger": "Alaska Division of Elections certification of the Senate result.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-01",
+    "kind": "item",
+    "item_id": "gov_ks",
+    "item": "Kansas governor",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged, model still on the wrong side of it",
+    "what_happened": "CNN's AP feed on Dec 1 has Holscher 562,012 and Masterson 550,643, 99 percent in, Holscher marked the winner (retrieved). Same as every read since Nov 18 (retrieved, prior briefs). Our number is 29.36 for Holscher with a margin of -2.41 (core model, retrieved).",
+    "why_it_moved": "It did not move today. The model margin still has the wrong sign against the count (inferred).",
+    "should_it_move_us": "No, the count settles the item. The model number is a bug to find before grading.",
+    "trigger": "The Kansas State Board of Canvassers' certified total.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "label": "inferred"
   }
 ]
