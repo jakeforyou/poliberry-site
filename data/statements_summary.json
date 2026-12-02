@@ -1,17 +1,45 @@
 [
   {
-    "as_of": null,
+    "as_of": "2026-12-01",
     "days": 7,
-    "this_period": null,
-    "prior_period": null,
+    "this_period": {
+      "start": "2026-11-25",
+      "end": "2026-12-01",
+      "articles": 176,
+      "usable_days": 5,
+      "skipped_days": [
+        "2026-11-27",
+        "2026-12-01"
+      ]
+    },
+    "prior_period": {
+      "start": "2026-11-18",
+      "end": "2026-11-24",
+      "articles": 127,
+      "usable_days": 1,
+      "skipped_days": [
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23"
+      ]
+    },
     "change_pct": null,
-    "direction": "none",
-    "top_kind": null,
-    "top_kind_articles": 0,
-    "top_speaker": null,
-    "top_speaker_articles": 0,
-    "counts_source": null,
-    "sentence": "No coverage of election-legitimacy statements was retrieved.",
+    "direction": "unclear",
+    "top_kind": "federal deployment",
+    "top_kind_articles": 3,
+    "top_speaker": "Donald Trump",
+    "top_speaker_articles": 188,
+    "counts_source": "daily",
+    "baseline": {
+      "usable_days": 37,
+      "per_day": 233.6,
+      "this_per_day": 35.2,
+      "change_pct": -84.9
+    },
+    "sentence": "Coverage of election-legitimacy statements runs 84.9 percent below its average over the 37 earlier usable days (35.2 articles a day against 233.6) but cannot be compared week over week because GDELT has usable data for 5 of 7 days this week and 1 of 7 days the week before.",
     "labels": {
       "articles": "retrieved",
       "daily": "retrieved",

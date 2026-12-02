@@ -7103,7 +7103,7 @@
     "kind": "lead",
     "item_id": null,
     "text": "No flag today. changes.json says nothing changed since Nov 30 and no forecast number changed (retrieved). The hourly market check has no flagged move and its last rows are from Nov 30 (retrieved, alerts). The only change found was outside the board's change list: CNN's AP feed for the Alaska Senate shows every candidate a few dozen votes lower than on Nov 30, Peltola still marked the winner (retrieved). Kansas is unchanged (retrieved). The core model still reads Kansas at 29.36 for Holscher and Alaska at 52.55 for Peltola, the drop logged on Nov 29 and still unexplained (retrieved, race_summary). The 09:30 launchd snapshot failed again (exit 126) and was run by hand at 10:15 (retrieved, launchctl).",
-    "written_at": "2026-12-01T11:25:00-05:00",
+    "written_at": "2026-12-01T11:17:00-05:00",
     "n_flags": 0,
     "n_explained": 0,
     "stale": null,
@@ -7120,7 +7120,7 @@
       "https://politics.api.cnn.io/results/national-races/2026-GG.json",
       "https://polymarket.com/event/which-party-will-win-the-house-in-2026"
     ],
-    "written_at": "2026-12-01T11:25:00-05:00",
+    "written_at": "2026-12-01T11:17:00-05:00",
     "label": "inferred"
   },
   {
@@ -7134,7 +7134,7 @@
     "why": null,
     "explained": true,
     "headline": "AP count trimmed slightly, winner unchanged",
-    "what_happened": "CNN's AP feed read at about 11:20 ET on Dec 1 has Peltola 144,486, Dan Sullivan (R) 131,965, Heikes 6,105 and the independent Sullivan 4,765, 99 percent in, Peltola marked the winner (retrieved). On Nov 30 the same feed had 144,583, 132,022, 6,107 and 4,767 (retrieved, Nov 30 brief). Our number is 52.55 for Peltola with a margin of +0.22 (core model, retrieved), unchanged.",
+    "what_happened": "CNN's AP feed read at about 11:10 ET on Dec 1 has Peltola 144,486, Dan Sullivan (R) 131,965, Heikes 6,105 and the independent Sullivan 4,765, 99 percent in, Peltola marked the winner (retrieved). On Nov 30 the same feed had 144,583, 132,022, 6,107 and 4,767 (retrieved, Nov 30 brief). Our number is 52.55 for Peltola with a margin of +0.22 (core model, retrieved), unchanged.",
     "why_it_moved": "Every candidate lost votes at once, which reads as a canvass correction such as duplicate or rejected ballots removed, not new ballots counted (inferred). The source of the correction was not retrieved.",
     "should_it_move_us": "No, the reduction is tiny relative to the lead and the count settles the item.",
     "trigger": "Alaska Division of Elections certification of the Senate result.",
@@ -7155,6 +7155,91 @@
     "explained": true,
     "headline": "Count unchanged, model still on the wrong side of it",
     "what_happened": "CNN's AP feed on Dec 1 has Holscher 562,012 and Masterson 550,643, 99 percent in, Holscher marked the winner (retrieved). Same as every read since Nov 18 (retrieved, prior briefs). Our number is 29.36 for Holscher with a margin of -2.41 (core model, retrieved).",
+    "why_it_moved": "It did not move today. The model margin still has the wrong sign against the count (inferred).",
+    "should_it_move_us": "No, the count settles the item. The model number is a bug to find before grading.",
+    "trigger": "The Kansas State Board of Canvassers' certified total.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-02",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today. It was a money day by default: changes.json has one change since Dec 1, Jon Husted's post-general FEC report, cash $4,239,097 to $1,373,488 through Nov 23 (retrieved). No forecast, Decision Desk number, market price or rating changed (retrieved, changes.json). The hourly market check has no flagged move and its last rows are still from Nov 30 (retrieved, alerts). CNN's AP feed for Alaska shows the Nov 30 totals again, so the small trim read on Dec 1 did not hold (retrieved). Kansas is unchanged (retrieved). The 09:30 launchd snapshot failed again (exit 1, nothing written to its log since Nov 30) and was run by hand at 10:14. Its commit took over 45 minutes because iCloud has evicted 164 raw poll files from the Desktop folder and the disk is 97 percent full (retrieved, ls and df).",
+    "written_at": "2026-12-02T11:10:00-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-02",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "The first post-election receipts arrived, and nothing else did.",
+    "vibe": "Husted's post-general FEC report shows cash going from $4,239,097 to $1,373,488 through Nov 23, which is what a campaign account looks like after a campaign, and no poll, market or count moved.",
+    "sources": [
+      "https://api.open.fec.gov/v1/",
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json",
+      "https://polymarket.com/event/which-party-will-win-the-house-in-2026"
+    ],
+    "written_at": "2026-12-02T11:10:00-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-02",
+    "kind": "item",
+    "item_id": "senate_oh",
+    "item": "Ohio Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Husted files post-general report, cash down 68 percent",
+    "what_happened": "A new FEC report for Jon Husted (R) covers through 2026-11-23. Cash on hand went from $4,239,097 in the report through 2026-10-22 to $1,373,488 (retrieved, changes.json from the FEC pull on Dec 2).",
+    "why_it_moved": "The period covers the last twelve days of the campaign and the three weeks after. Cash falling across an election is spending (inferred). Base rate: nearly every general-election campaign account falls sharply in the post-general report (inferred, not counted here).",
+    "should_it_move_us": "No, the election is over and a post-general balance carries no information about the result.",
+    "trigger": "None for the forecast. For the record, Sherrod Brown's post-general report, due Dec 3.",
+    "sources": [
+      "https://api.open.fec.gov/v1/"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-02",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count back to the Nov 30 totals",
+    "what_happened": "CNN's AP feed read at about 11:10 ET on Dec 2 has Peltola 144,583, Dan Sullivan (R) 132,022, Heikes 6,107 and the independent Sullivan 4,767, 99 percent in, Peltola marked the winner (retrieved). Those are the Nov 30 figures. The Dec 1 read was 144,486, 131,965, 6,105 and 4,765 (retrieved, Dec 1 brief). Our number is 52.55 for Peltola with a margin of +0.22 (core model, retrieved), unchanged.",
+    "why_it_moved": "Either the Dec 1 correction was reversed or the Dec 1 read caught a stale or alternate copy of the feed (inferred). Which one was not retrieved. The Dec 1 brief's canvass-correction reading is now doubtful.",
+    "should_it_move_us": "No, either total leaves the lead near 12,500 votes and the count settles the item.",
+    "trigger": "Alaska Division of Elections certification of the Senate result.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-02",
+    "kind": "item",
+    "item_id": "gov_ks",
+    "item": "Kansas governor",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged, model still on the wrong side of it",
+    "what_happened": "CNN's AP feed on Dec 2 has Holscher 562,012 and Masterson 550,643, 99 percent in, Holscher marked the winner (retrieved). Same as every read since Nov 18 (retrieved, prior briefs). Our number is 29.36 for Holscher with a margin of -2.41 (core model, retrieved).",
     "why_it_moved": "It did not move today. The model margin still has the wrong sign against the count (inferred).",
     "should_it_move_us": "No, the count settles the item. The model number is a bug to find before grading.",
     "trigger": "The Kansas State Board of Canvassers' certified total.",
