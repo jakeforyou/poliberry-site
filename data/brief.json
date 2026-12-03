@@ -7247,5 +7247,90 @@
       "https://politics.api.cnn.io/results/national-races/2026-GG.json"
     ],
     "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-03",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today, and no change of any kind. changes.json reads \"Nothing changed since 2026-12-02\" (retrieved). Polls, ballots, money and markets were all flat, so no one of the four led the day. No forecast, Decision Desk number, market price or rating changed (retrieved, changes.json). The hourly market check has no flagged move and its last rows are still from Nov 30 (retrieved, alerts). CNN's AP feed has Alaska and Kansas at the same totals as Dec 2 (retrieved). Sherrod Brown's post-general FEC report is due today and the 10:13 pull still shows his report through Oct 14 (retrieved). The 09:30 launchd snapshot failed again (last exit status 1, retrieved from launchctl) and was run by hand at 10:13. iCloud has now evicted about 24,000 repo files from the Desktop folder with the disk 97 percent full, and the snapshot's git staging step stalled for more than 45 minutes while each file downloaded again (retrieved, find, df and a process sample).",
+    "written_at": "2026-12-03T11:20:00-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-03",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "A month on, the board changed nothing overnight.",
+    "vibe": "No poll, count, market or filing moved since Dec 2: Alaska and Kansas read the same as yesterday, and Brown's post-general report, due today, had not reached the morning FEC pull.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json",
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json",
+      "https://api.open.fec.gov/v1/"
+    ],
+    "written_at": "2026-12-03T11:20:00-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-03",
+    "kind": "item",
+    "item_id": "senate_oh",
+    "item": "Ohio Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Brown's post-general report not in the pull yet",
+    "what_happened": "The FEC pull at 10:13 ET on Dec 3 shows Sherrod Brown's latest processed report covering through 2026-10-14, cash on hand $4,452,803 (retrieved). His post-general report is due Dec 3. Jon Husted's post-general report arrived on Dec 2 (retrieved, Dec 2 brief).",
+    "why_it_moved": "It did not move today. A report filed on the due date usually takes a day or more to show as processed in the FEC API (inferred).",
+    "should_it_move_us": "No, the election is over and a post-general balance carries no information about the result.",
+    "trigger": "None for the forecast. For the record, Brown's post-general report appearing in the FEC pull.",
+    "sources": [
+      "https://api.open.fec.gov/v1/"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-03",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged from Dec 2",
+    "what_happened": "CNN's AP feed read at about 11:10 ET on Dec 3 has Peltola 144,583, Dan Sullivan (R) 132,022, Heikes 6,107 and the independent Sullivan 4,767, 99 percent in, Peltola marked the winner (retrieved). Those match the Dec 2 and Nov 30 reads (retrieved, prior briefs). Our number is 52.55 for Peltola with a margin of +0.22 (core model, retrieved), unchanged.",
+    "why_it_moved": "It did not move today. The lower Dec 1 read now looks like a stale or alternate copy of the feed, not a correction (inferred).",
+    "should_it_move_us": "No, the count settles the item.",
+    "trigger": "Alaska Division of Elections certification of the Senate result.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-03",
+    "kind": "item",
+    "item_id": "gov_ks",
+    "item": "Kansas governor",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged, model still on the wrong side of it",
+    "what_happened": "CNN's AP feed on Dec 3 has Holscher 562,012 and Masterson 550,643, 99 percent in, Holscher marked the winner (retrieved). Same as every read since Nov 18 (retrieved, prior briefs). Our number is 29.36 for Holscher with a margin of -2.41 (core model, retrieved).",
+    "why_it_moved": "It did not move today. The model margin still has the wrong sign against the count (inferred).",
+    "should_it_move_us": "No, the count settles the item. The model number is a bug to find before grading.",
+    "trigger": "The Kansas State Board of Canvassers' certified total.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "label": "inferred"
   }
 ]
