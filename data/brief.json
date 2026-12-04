@@ -7332,5 +7332,110 @@
       "https://politics.api.cnn.io/results/national-races/2026-GG.json"
     ],
     "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-04",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today. Money led the day, and only money: changes.json lists 20 changes since Dec 3, all cash, and no forecast, Decision Desk number, market price or rating changed (retrieved). The 20 are post-general FEC reports, most through Nov 23, and they show campaigns that spent what they had (retrieved). Polls, ballots and markets were flat. The hourly market check has no flagged move and its last rows are still from Nov 30 (retrieved, alerts.json). Alaska and Kansas read the same as Dec 3 on CNN's AP feed (retrieved). The 09:30 launchd snapshot failed again (last exit 1, retrieved from launchctl) and was run by hand at 10:00. The dashboard build then crashed because the Senate ratings table has been gone from Wikipedia since Nov 19 and the 12-pull carry-forward ran out. The carry-forward now has no limit (retrieved, DECISIONS.md).",
+    "written_at": "2026-12-04T10:20:10-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-04",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "Twenty post-election reports landed, and the money is mostly spent.",
+    "vibe": "The FEC pull picked up post-general filings for 20 campaigns: Hinson went from $2,172,989 to $88,877, Ossoff from $15,134,336 to $2,380,785, and Brown's report is still not in a day after it was due.",
+    "sources": [
+      "https://api.open.fec.gov/v1/",
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json",
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "written_at": "2026-12-04T10:20:10-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-04",
+    "kind": "item",
+    "item_id": "senate_ia",
+    "item": "Post-general FEC reports",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Twenty campaigns report, balances down as expected",
+    "what_happened": "The FEC pull at 10:00 ET on Dec 4 shows new processed reports for 20 tracked candidates, most covering through 2026-11-23 (retrieved). Largest falls from the prior report: Ashley Hinson $2,172,989 to $88,877, Chris Pappas $1,984,366 to $135,633, Dan Sullivan $2,839,758 to $392,765, Jon Ossoff $15,134,336 to $2,380,785 (retrieved, changes.json). Abdul El-Sayed's balance is unchanged at $2,734,029 on a report through 2026-12-03 (retrieved).",
+    "why_it_moved": "The post-general report was due Dec 3 and the FEC processed a batch overnight (inferred). The base rate is that campaigns spend down to near nothing by Election Day, so a fall of 70 to 96 percent is the usual case (inferred). An unchanged balance to the dollar on a newer report looks like a placeholder or carried figure, not a real flat month (inferred).",
+    "should_it_move_us": "No, the election is over and a post-general balance carries no information about the result.",
+    "trigger": "None for the forecast. For the record, whether El-Sayed's figure changes when the full report is processed.",
+    "sources": [
+      "https://api.open.fec.gov/v1/"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-04",
+    "kind": "item",
+    "item_id": "senate_oh",
+    "item": "Ohio Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Brown's post-general report still not in the pull",
+    "what_happened": "The 10:00 ET pull on Dec 4 still shows Sherrod Brown's latest processed report covering through 2026-10-14, cash on hand $4,452,803 (retrieved). His post-general report was due Dec 3. Twenty other campaigns' reports arrived in the same pull (retrieved).",
+    "why_it_moved": "It did not move. Either the filing is not processed yet or it was filed late (inferred). The pull cannot tell the two apart.",
+    "should_it_move_us": "No, the election is over and a post-general balance carries no information about the result.",
+    "trigger": "None for the forecast. For the record, Brown's post-general report appearing in the FEC pull.",
+    "sources": [
+      "https://api.open.fec.gov/v1/"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-04",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged from Dec 3",
+    "what_happened": "CNN's AP feed read at about 10:40 ET on Dec 4 has Peltola 144,583, Dan Sullivan (R) 132,022, Heikes 6,107 and the independent Sullivan 4,767, 99 percent in, Peltola marked the winner (retrieved). Those match the Dec 3 read (retrieved, prior brief). Our number is 52.55 for Peltola with a margin of +0.22 (core model, retrieved), unchanged.",
+    "why_it_moved": "It did not move today (retrieved).",
+    "should_it_move_us": "No, the count settles the item.",
+    "trigger": "Alaska Division of Elections certification of the Senate result.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-04",
+    "kind": "item",
+    "item_id": "gov_ks",
+    "item": "Kansas governor",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged, model still on the wrong side of it",
+    "what_happened": "CNN's AP feed on Dec 4 has Holscher 562,012 and Masterson 550,643, 99 percent in, Holscher marked the winner (retrieved). Same as every read since Nov 18 (retrieved, prior briefs). Our number is 29.36 for Holscher with a margin of -2.41 (core model, retrieved).",
+    "why_it_moved": "It did not move today. The model margin still has the wrong sign against the count (inferred).",
+    "should_it_move_us": "No, the count settles the item. The model number is a bug to find before grading.",
+    "trigger": "The Kansas State Board of Canvassers' certified total.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "label": "inferred"
   }
 ]
