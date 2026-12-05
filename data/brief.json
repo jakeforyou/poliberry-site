@@ -7437,5 +7437,113 @@
       "https://politics.api.cnn.io/results/national-races/2026-GG.json"
     ],
     "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-05",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today. Money led the day again, and only money: changes.json lists 11 changes since Dec 4, all cash, and no forecast, Decision Desk number, market price or rating changed (retrieved). Nine are post-general FEC reports through Nov 23 and two are amended reports (retrieved). Both open questions from the Dec 4 brief closed: Sherrod Brown's report is in, and Abdul El-Sayed's balance changed on an amendment (retrieved). Polls, ballots and markets were flat. The hourly market check has no flagged move and its last rows are still from Nov 30 (retrieved, alerts.json). Alaska and Kansas read the same as Dec 4 on CNN's AP feed (retrieved). The 09:30 launchd snapshot failed again (last exit 2, retrieved from launchctl) and was run by hand at 10:00.",
+    "written_at": "2026-12-05T10:11:24-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-05",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "Brown's report arrived a day late, with $2,418,421 left over.",
+    "vibe": "Eleven more post-general filings landed: Paxton went from $4,784,408 to $384,127, Nixon from $3,266,795 to $228,262, and McClain in SC-04 ended at $-6,311, which is one way to leave nothing on the table.",
+    "sources": [
+      "https://www.fec.gov/data/candidate/S6OH00163/?cycle=2026&election_full=true",
+      "https://www.fec.gov/data/candidate/S6TX00388/?cycle=2026&election_full=true",
+      "https://www.fec.gov/data/candidate/H6SC04171/?cycle=2026&election_full=true"
+    ],
+    "written_at": "2026-12-05T10:11:24-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-05",
+    "kind": "item",
+    "item_id": "senate_oh",
+    "item": "Ohio Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Brown's post-general report is in",
+    "what_happened": "The FEC pull at 10:00 ET on Dec 5 shows Sherrod Brown's report through 2026-11-23, cash on hand $4,452,803 to $2,418,421, down 46 percent from the report through 2026-10-14 (retrieved, changes.json). The Dec 4 pull did not have it (retrieved, prior brief).",
+    "why_it_moved": "The report was due Dec 3 and the FEC processed it a day after the first batch (inferred). The pull still cannot say whether it was filed late or processed late.",
+    "should_it_move_us": "No, the election is over and a post-general balance carries no information about the result.",
+    "trigger": "None for the forecast.",
+    "sources": [
+      "https://www.fec.gov/data/candidate/S6OH00163/?cycle=2026&election_full=true",
+      "https://api.open.fec.gov/v1/"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-05",
+    "kind": "item",
+    "item_id": "senate_tx",
+    "item": "Post-general FEC reports",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Nine more campaigns report, two amend",
+    "what_happened": "New processed reports through 2026-11-23 in the Dec 5 pull (retrieved, changes.json): Courtney McClain (SC-04) $50,465 to $-6,311, Angie Nixon $3,266,795 to $228,262, Ken Paxton $4,784,408 to $384,127, Annie Andrews $1,709,466 to $193,238, Adam Hamilton $2,874,364 to $501,490, Susan Collins $2,689,883 to $972,030, James Talarico $9,922,857 to $4,007,654, Nancy Lacore (SC-01) $175,304 to $136,215, plus Brown. Two amended reports: Abdul El-Sayed $2,734,029 to $1,358,482 on a report through 2026-12-03, and Mike Collins $1,105,740 to $303,052 on a report through 2026-11-23 (retrieved).",
+    "why_it_moved": "A second batch of the post-general reports due Dec 3 was processed (inferred). The base rate is that campaigns spend down to near nothing by Election Day, so falls of 46 to 93 percent are the usual case (inferred). A negative balance as reported is usually debts or a reporting quirk, not money spent that did not exist (inferred). El-Sayed's unchanged figure on Dec 4 was a carried number, as the Dec 4 brief guessed, and the amendment replaced it (inferred).",
+    "should_it_move_us": "No, the election is over and a post-general balance carries no information about the result.",
+    "trigger": "None for the forecast. For the record, whether McClain's negative balance is restated on an amendment.",
+    "sources": [
+      "https://api.open.fec.gov/v1/",
+      "https://www.fec.gov/data/candidate/H6SC04171/?cycle=2026&election_full=true",
+      "https://www.fec.gov/data/candidate/S6MI00418/?cycle=2026&election_full=true"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-05",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged from Dec 4",
+    "what_happened": "CNN's AP feed read at about 10:15 ET on Dec 5 has Peltola 144,583, Dan Sullivan (R) 132,022, Heikes 6,107 and the independent Sullivan 4,767, 99 percent in, Peltola marked the winner (retrieved). Those match the Dec 4 read (retrieved, prior brief). Our number is 52.55 for Peltola with a margin of +0.22 (core model, retrieved), unchanged.",
+    "why_it_moved": "It did not move today (retrieved).",
+    "should_it_move_us": "No, the count settles the item.",
+    "trigger": "Alaska Division of Elections certification of the Senate result.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-05",
+    "kind": "item",
+    "item_id": "gov_ks",
+    "item": "Kansas governor",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged, model still on the wrong side of it",
+    "what_happened": "CNN's AP feed on Dec 5 has Holscher 562,012 and Masterson 550,643, 99 percent in, Holscher marked the winner (retrieved). Same as every read since Nov 18 (retrieved, prior briefs). Our number is 29.36 for Holscher with a margin of -2.41 (core model, retrieved).",
+    "why_it_moved": "It did not move today. The model margin still has the wrong sign against the count (inferred).",
+    "should_it_move_us": "No, the count settles the item. The model number is a bug to find before grading.",
+    "trigger": "The Kansas State Board of Canvassers' certified total.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "label": "inferred"
   }
 ]

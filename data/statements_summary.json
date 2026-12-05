@@ -1,45 +1,45 @@
 [
   {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-04",
     "days": 7,
     "this_period": {
-      "start": "2026-11-26",
-      "end": "2026-12-02",
-      "articles": 140,
-      "usable_days": 4,
+      "start": "2026-11-28",
+      "end": "2026-12-04",
+      "articles": 108,
+      "usable_days": 3,
       "skipped_days": [
-        "2026-11-27",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
       ]
     },
     "prior_period": {
-      "start": "2026-11-19",
-      "end": "2026-11-25",
-      "articles": 145,
-      "usable_days": 2,
+      "start": "2026-11-21",
+      "end": "2026-11-27",
+      "articles": 170,
+      "usable_days": 3,
       "skipped_days": [
-        "2026-11-19",
-        "2026-11-20",
         "2026-11-21",
         "2026-11-22",
-        "2026-11-23"
+        "2026-11-23",
+        "2026-11-27"
       ]
     },
-    "change_pct": null,
-    "direction": "unclear",
+    "change_pct": -36.5,
+    "direction": "down",
     "top_kind": "other",
-    "top_kind_articles": 55,
+    "top_kind_articles": 20,
     "top_speaker": "Donald Trump",
-    "top_speaker_articles": 183,
+    "top_speaker_articles": 165,
     "counts_source": "daily",
     "baseline": {
-      "usable_days": 38,
-      "per_day": 223.3,
-      "this_per_day": 35.0,
-      "change_pct": -84.3
+      "usable_days": 42,
+      "per_day": 203.8,
+      "this_per_day": 36.0,
+      "change_pct": -82.3
     },
-    "sentence": "Coverage of election-legitimacy statements runs 84.3 percent below its average over the 38 earlier usable days (35 articles a day against 223.3) but cannot be compared week over week because GDELT has usable data for 4 of 7 days this week and 2 of 7 days the week before.",
+    "sentence": "Coverage of election-legitimacy statements is down 36.5 percent this week (108 articles on 3 days against 170 on 3), led by Trump on other topics.",
     "labels": {
       "articles": "retrieved",
       "daily": "retrieved",
