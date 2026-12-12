@@ -7935,5 +7935,70 @@
       "https://politics.api.cnn.io/results/national-races/2026-GG.json"
     ],
     "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-12",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today, and nothing led the day. changes.json reads \"Nothing changed since 2026-12-11\": no cash, market, rating, Decision Desk or forecast number moved (retrieved). Polls, ballots, money and markets were all flat, so no one of the four led. The base rate for a Saturday five weeks after the election with no FEC deadline is a flat board (inferred). Alaska and Kansas read the same as Dec 11 on CNN's AP feed (retrieved). The hourly market check has no flagged move and its last rows are still from Nov 30 (retrieved, alerts.json). Certification status in either state was not retrieved today.",
+    "written_at": "2026-12-12T10:01:41-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-12",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "Seventh flat day. House 88, Senate 56, now on a weekend.",
+    "vibe": "Polls, ballots, money and markets all matched Dec 11, Alaska and Kansas reported the same totals again, and the only fresh pulls were forecasts last updated Nov 2.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json",
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json",
+      "https://api.open.fec.gov/v1/"
+    ],
+    "written_at": "2026-12-12T10:01:41-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-12",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged from Dec 11",
+    "what_happened": "CNN's AP feed read at about 10:10 ET on Dec 12 has Peltola 144,583 and Dan Sullivan (R) 132,022, 99 percent in, Peltola marked the winner (retrieved). Those match the Dec 11 read (retrieved, prior brief). Our number is 52.55 for Peltola with a margin of +0.22 (core model, retrieved), unchanged.",
+    "why_it_moved": "It did not move today (retrieved).",
+    "should_it_move_us": "No, the count settles the item.",
+    "trigger": "Alaska Division of Elections certification of the Senate result.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-12",
+    "kind": "item",
+    "item_id": "gov_ks",
+    "item": "Kansas governor",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged, model number still a miss",
+    "what_happened": "CNN's AP feed on Dec 12 has Holscher 562,012 and Masterson 550,643, 99 percent in, Holscher marked the winner (retrieved). Same as every read since Nov 18 (retrieved, prior briefs). Our number is 29.36 for Holscher with a margin of -2.41 and an interval of -8.10 to +3.28 (core model, retrieved).",
+    "why_it_moved": "It did not move today. The model margin has the wrong sign against the count (inferred). Whether the count falls inside the model's interval is for the grade script to say, not this brief.",
+    "should_it_move_us": "No, the count settles the item. The model number goes to the grade as it stands.",
+    "trigger": "The Kansas State Board of Canvassers' certified total.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "label": "inferred"
   }
 ]
