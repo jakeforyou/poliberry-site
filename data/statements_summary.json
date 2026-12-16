@@ -1,46 +1,49 @@
 [
   {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-15",
     "days": 7,
     "this_period": {
-      "start": "2026-12-04",
-      "end": "2026-12-10",
+      "start": "2026-12-09",
+      "end": "2026-12-15",
       "articles": 0,
       "usable_days": 0,
       "skipped_days": [
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-07",
-        "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15"
       ]
     },
     "prior_period": {
-      "start": "2026-11-27",
-      "end": "2026-12-03",
-      "articles": 139,
-      "usable_days": 5,
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "articles": 30,
+      "usable_days": 2,
       "skipped_days": [
-        "2026-12-01",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "change_pct": null,
     "direction": "unclear",
-    "top_kind": null,
-    "top_kind_articles": 0,
+    "top_kind": "other",
+    "top_kind_articles": 3,
     "top_speaker": "Donald Trump",
-    "top_speaker_articles": 28,
+    "top_speaker_articles": 11,
     "counts_source": "daily",
     "baseline": {
-      "usable_days": 51,
-      "per_day": 178.0,
+      "usable_days": 54,
+      "per_day": 167.1,
       "this_per_day": null,
       "change_pct": null
     },
-    "sentence": "Coverage of election-legitimacy statements cannot be compared this week: GDELT has usable data for 0 of 7 days this week and 5 of 7 days the week before.",
+    "sentence": "Coverage of election-legitimacy statements cannot be compared this week: GDELT has usable data for 0 of 7 days this week and 2 of 7 days the week before.",
     "labels": {
       "articles": "retrieved",
       "daily": "retrieved",
