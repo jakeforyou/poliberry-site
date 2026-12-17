@@ -8172,5 +8172,90 @@
       "https://politics.api.cnn.io/results/national-races/2026-GG.json"
     ],
     "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-17",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today. Ballots led the day, because they were the only thing that moved: changes.json reads \"1 change since 2026-12-16 (1 vote)\" and no forecast, Decision Desk number, market price or rating changed (retrieved). The one change is North Carolina's absentee file, restated down 268 accepted ballots to 2,823,618 with every party share unchanged to one decimal (retrieved). The base rate for a mid-December weekday six weeks after the election is a flat board with stray file corrections (inferred), and this day fits it. Alaska and Kansas read the same as Dec 16 on CNN's AP feed (retrieved). The hourly market check has no flagged move and its last rows are still from Nov 30 (retrieved, alerts.json). Certification status in Alaska and Kansas was not retrieved today.",
+    "written_at": "2026-12-17T10:01:42-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-17",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "North Carolina found 268 fewer early ballots than it had yesterday.",
+    "vibe": "The state's absentee file went from 2,823,886 accepted ballots to 2,823,618, the party shares held at 38.4 and 26.1, and nothing else on the board moved, so the House stays at 88 and the Senate at 56.",
+    "sources": [
+      "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/absentee_20261103.zip",
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json",
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "written_at": "2026-12-17T10:01:42-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-17",
+    "kind": "item",
+    "item_id": "ev_NC",
+    "item": "North Carolina early vote",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Absentee file restated down 268 ballots",
+    "what_happened": "The Dec 17 pull of the State Board of Elections absentee file shows 2,823,618 accepted early and mail ballots, against 2,823,886 on Dec 16 (retrieved, changes.json). Shares by registration are unchanged: Democrats 38.4, Republicans 26.1, unaffiliated 35.2 (retrieved). The measure is party registration of ballots. It says who voted, not how they voted.",
+    "why_it_moved": "A post-election correction to the state's file, most likely records removed or reclassified (inferred). The state's reason was not retrieved. It is under the flag thresholds and no script flagged it.",
+    "should_it_move_us": "No, the election is over and the shares did not move. The lock's 30 percent Republican-share test had an Oct 25 deadline and reads 26.1 (retrieved).",
+    "trigger": "None for the forecast. The grade is the next thing that touches this item.",
+    "sources": [
+      "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/absentee_20261103.zip"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-17",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged from Dec 16",
+    "what_happened": "CNN's AP feed read at about 10:10 ET on Dec 17 has Peltola 144,583 and Dan Sullivan (R) 132,022, 99 percent in, Peltola marked the winner (retrieved). Those match the Dec 16 read (retrieved, prior brief). No forecast number changed today (retrieved, changes.json).",
+    "why_it_moved": "It did not move today (retrieved).",
+    "should_it_move_us": "No, the count settles the item.",
+    "trigger": "Alaska Division of Elections certification of the Senate result.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-17",
+    "kind": "item",
+    "item_id": "gov_ks",
+    "item": "Kansas governor",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged, model number still a miss",
+    "what_happened": "CNN's AP feed on Dec 17 has Holscher 562,012 and Masterson 550,643, 99 percent in, Holscher marked the winner (retrieved). Same as every read since Nov 18 (retrieved, prior briefs). No forecast number changed today (retrieved, changes.json).",
+    "why_it_moved": "It did not move today. The model margin has the wrong sign against the count (inferred). Whether the count falls inside the model's interval is for the grade script to say, not this brief.",
+    "should_it_move_us": "No, the count settles the item. The model number goes to the grade as it stands.",
+    "trigger": "The Kansas State Board of Canvassers' certified total.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "label": "inferred"
   }
 ]
