@@ -8322,5 +8322,70 @@
       "https://politics.api.cnn.io/results/national-races/2026-GG.json"
     ],
     "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-19",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today, and nothing led the day. changes.json reads \"Nothing changed since 2026-12-18\": no poll, ballot count, cash figure, market price, rating or forecast moved (retrieved). The base rate for a mid-December Saturday six weeks after the election is a flat board (inferred), and today matched it. Alaska and Kansas read the same as Dec 18 on CNN's AP feed (retrieved). The hourly market check has no flagged move and its last rows are still from Nov 30 (retrieved, alerts.json). The 09:30 snapshot job did not run on its own for the second day and was run by hand at 10:13 (retrieved, refresh.log). Certification status in Alaska and Kansas was not retrieved today.",
+    "written_at": "2026-12-19T15:20:00-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-19",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "Two days running, the board has nothing new to say.",
+    "vibe": "Polls, ballots, money and markets all sat still again, so the House stays at 88 and the Senate at 56, and the only thing that failed to show up on a Saturday was the morning job.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json",
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json",
+      "https://polymarket.com/event/which-party-will-win-the-house-in-2026"
+    ],
+    "written_at": "2026-12-19T15:20:00-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-19",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged from Dec 18",
+    "what_happened": "CNN's AP feed read at about 15:14 ET on Dec 19 has Peltola 144,583 and Dan Sullivan (R) 132,022, 99 percent in, Peltola marked the winner (retrieved). The feed's vote timestamp is Dec 1 (retrieved). Those match the Dec 18 read (retrieved, prior brief). No forecast number changed today (retrieved, changes.json).",
+    "why_it_moved": "It did not move today (retrieved).",
+    "should_it_move_us": "No, the count settles the item.",
+    "trigger": "Alaska Division of Elections certification of the Senate result.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-SG.json"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-19",
+    "kind": "item",
+    "item_id": "gov_ks",
+    "item": "Kansas governor",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Count unchanged, model number still a miss",
+    "what_happened": "CNN's AP feed on Dec 19 has Holscher 562,012 and Masterson 550,643, 99 percent in, Holscher marked the winner (retrieved). The feed's vote timestamp is Dec 14 (retrieved). Same as the Dec 18 read (retrieved, prior brief). No forecast number changed today (retrieved, changes.json).",
+    "why_it_moved": "It did not move today. The model margin has the wrong sign against the count (inferred). Whether the count falls inside the model's interval is for the grade script to say, not this brief.",
+    "should_it_move_us": "No, the count settles the item. The model number goes to the grade as it stands.",
+    "trigger": "The Kansas State Board of Canvassers' certified total.",
+    "sources": [
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "label": "inferred"
   }
 ]
