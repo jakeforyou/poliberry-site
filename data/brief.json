@@ -8517,5 +8517,94 @@
       "https://politics.api.cnn.io/results/national-races/2026-GG.json"
     ],
     "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-22",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today. changes.json reads \"Nothing changed since 2026-12-21\": no poll, ballot count, cash figure, market price, rating or forecast moved (retrieved). The news was in court. On Dec 21 the Ninth Circuit dismissed the Justice Department's appeal over the Alaska Senate result as moot, and left the lower court's dismissal standing (retrieved). A correction to our own briefs: they listed certification in Alaska and Kansas as still to come through Dec 21, but Alaska certified on Nov 23 and Kansas on Dec 1 (retrieved). Both official totals name the winners the board already had.",
+    "written_at": "2026-12-22T10:06:03-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-22",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "A court closed the Alaska appeal. Alaska had certified in November.",
+    "vibe": "Polls, ballots, money and markets held still again, the House stays at 88 and the Senate at 56, and the day's one event was the Ninth Circuit calling the case against Peltola's win moot.",
+    "sources": [
+      "https://www.nbcconnecticut.com/elections/appeals-court-dismisses-trump-administration-lawsuit-peltola-alaska-senate-win/3807768/",
+      "https://alaskapublic.org/news/politics/elections/2026-11-23/alaska-certifies-midterm-election-starting-the-clock-for-challenges-and-recounts",
+      "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
+    ],
+    "written_at": "2026-12-22T10:06:03-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-22",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Appeal dismissed as moot, result certified since Nov 23",
+    "what_happened": "The Ninth Circuit dismissed the Justice Department's appeal as moot on Dec 21 and refused to vacate the district court's ruling (retrieved, AP). The suit was filed before the election and sought to stop certification of a Peltola win while the second Dan Sullivan on the ballot was investigated (retrieved, AP). Alaska certified on Nov 23 (retrieved, Alaska Public Media). The official total is Peltola 144,583 and Dan S. Sullivan (R) 132,022 (retrieved, Division of Elections). CNN's feed shows the same counts today (retrieved).",
+    "why_it_moved": "No number moved (retrieved). The appeal became moot because the state had already certified, and the department itself asked for a mootness finding (retrieved for the request, inferred for the cause). It is not a ruling on the merits (retrieved).",
+    "should_it_move_us": "No, the certified count settles the item, and the model number goes to the grade as it stands.",
+    "trigger": "A further filing by the Justice Department. None was found in today's coverage, and the court docket was not checked.",
+    "sources": [
+      "https://www.nbcconnecticut.com/elections/appeals-court-dismisses-trump-administration-lawsuit-peltola-alaska-senate-win/3807768/",
+      "https://alaskapublic.org/news/politics/elections/2026-11-23/alaska-certifies-midterm-election-starting-the-clock-for-challenges-and-recounts",
+      "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-22",
+    "kind": "item",
+    "item_id": "litigation_changes_called_outcome",
+    "item": "Litigation changes a called outcome",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "The Alaska case ended without changing the result",
+    "what_happened": "The appeal over Alaska's Senate result was dismissed on Dec 21 and the district court's dismissal stands (retrieved, AP). A Justice Department investigation into the second Sullivan's candidacy is still open (retrieved, AP).",
+    "why_it_moved": "It did not move. One case that could have resolved this item yes has closed the other way (inferred). Cases in other states were not checked today.",
+    "should_it_move_us": "No, the run's number stays until a run changes it, and this ruling points the way the run already leaned.",
+    "trigger": "Any court order that alters a certified winner.",
+    "sources": [
+      "https://www.nbcconnecticut.com/elections/appeals-court-dismisses-trump-administration-lawsuit-peltola-alaska-senate-win/3807768/"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-22",
+    "kind": "item",
+    "item_id": "gov_ks",
+    "item": "Kansas governor",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Certified Dec 1, model number still a miss",
+    "what_happened": "Kansas certified on Dec 1 (retrieved, Kansas Reflector via HPPR). The official total is Holscher 562,367 and Masterson 551,225 (retrieved, Kansas Secretary of State). CNN's feed still shows the older 562,012 and 550,643 (retrieved), so the board's feed trails the certified count.",
+    "why_it_moved": "It did not move today. The model margin has the wrong sign against the count (inferred). Whether the count falls inside the model's interval is for the grade script to say, not this brief.",
+    "should_it_move_us": "No, the certified count settles the item. The grade should use the Secretary of State's total, not the feed.",
+    "trigger": "A contest that changes the certified total. None was searched for today.",
+    "sources": [
+      "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+      "https://www.hppr.org/hppr-news/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals",
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json"
+    ],
+    "label": "inferred"
   }
 ]
