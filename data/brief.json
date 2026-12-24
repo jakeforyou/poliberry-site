@@ -8606,5 +8606,138 @@
       "https://politics.api.cnn.io/results/national-races/2026-GG.json"
     ],
     "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-23",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today. changes.json reads \"Nothing changed since 2026-12-22\": no poll, ballot count, cash figure, market price, rating or forecast moved (retrieved). None of the four daily movers moved, so no one of them leads. A search for news after the Dec 21 Alaska ruling found nothing newer (retrieved), and absence of an article is not absence of an event. The next dated event on the board is the seating of the new House on Jan 3. The 09:30 job did not fire, so the snapshot was run by hand, and the Texas early-vote list returned a 401 (retrieved).",
+    "written_at": "2026-12-23T11:01:57-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-23",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "Fifth flat day. The calendar's last open line is January 3.",
+    "vibe": "Polls, ballots, money and markets held still again, the House stays at 88 and the Senate at 56, and the only date left on the board is the new House being seated.",
+    "sources": [
+      "https://polymarket.com/event/which-party-will-win-the-house-in-2026",
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json",
+      "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections"
+    ],
+    "written_at": "2026-12-23T11:01:57-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-23",
+    "kind": "item",
+    "item_id": "house_seating_dispute_jan3",
+    "item": "House seating dispute on Jan 3",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Eleven days out, no contest found in a search",
+    "what_happened": "Nothing new today (retrieved). A web search for pending House contests, recounts or certification fights returned no 2026 case still open (retrieved). The one result on point was a Bloomberg Government report dated Dec 4 that a Minnesota recount confirmed a Democratic pickup. That comes from the search summary. The page was not opened. The House Clerk's list of filed contests was not checked. Both prediction markets returned no price for this item today (retrieved).",
+    "why_it_moved": "It did not move. No flag, no price, no rating change (retrieved). Base rate first: most new Houses seat every certified member on day one, and a contest under the Federal Contested Elections Act usually runs after a provisional seating, not instead of it (inferred from the CRS overview in the search results).",
+    "should_it_move_us": "No, the run's number stays until a run changes it, and nothing retrieved today points either way.",
+    "trigger": "A notice of contest filed with the House Clerk, or a leadership statement that a certified member will not be sworn in on Jan 3.",
+    "sources": [
+      "https://news.bgov.com/bloomberg-government-news/democrats-clinch-260-seat-house-majority-after-minnesota-recount",
+      "https://www.everycrsreport.com/files/2026-10-30_IF11734_a43de3dcfc110d5926b775d76105d10ddc24e41a.html"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-23",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Nothing after the Dec 21 dismissal",
+    "what_happened": "No new coverage of the Alaska case turned up in today's search. The newest results were from late November (retrieved). Yesterday's brief recorded the Ninth Circuit dismissing the appeal as moot on Dec 21 and the state's Nov 23 certification (retrieved then, not re-fetched today). The court docket was not checked.",
+    "why_it_moved": "It did not move. No number changed (retrieved).",
+    "should_it_move_us": "No, the certified count settles the item, and the model number goes to the grade as it stands.",
+    "trigger": "A further filing by the Justice Department in the Alaska case.",
+    "sources": [
+      "https://www.democracydocket.com/cases/alaska-u-s-senate-election-certification-challenge-doj/",
+      "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-24",
+    "kind": "lead",
+    "item_id": null,
+    "text": "No flag today. changes.json reads \"Nothing changed since 2026-12-23\": no poll, ballot count, cash figure, market price, rating or forecast moved (retrieved). None of the four daily movers moved, so no one of them leads. Two searches found no House contest and nothing on Alaska newer than the certification coverage (retrieved), and absence of an article is not absence of an event. The next dated event on the board is the seating of the new House on Jan 3. The 09:30 job did not fire for a second day and the Mac slept through most of the morning, so the snapshot was run by hand and landed at 13:30. The extra early-vote states pull hung on the network and was stopped, so those cards keep the last pull (retrieved).",
+    "written_at": "2026-12-24T14:27:09-05:00",
+    "n_flags": 0,
+    "n_explained": 0,
+    "stale": null,
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-24",
+    "kind": "headline",
+    "item_id": null,
+    "headline": "Sixth flat day. House 88, Senate 56, and nothing to argue about.",
+    "vibe": "Polls, ballots, money and markets all sat still on Christmas Eve, a search turned up no new contest or court filing, and the one date left on the board is the new House being seated on January 3.",
+    "sources": [
+      "https://polymarket.com/event/which-party-will-win-the-house-in-2026",
+      "https://politics.api.cnn.io/results/national-races/2026-GG.json",
+      "https://www.democracydocket.com/cases/alaska-u-s-senate-election-certification-challenge-doj/"
+    ],
+    "written_at": "2026-12-24T14:27:09-05:00",
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-24",
+    "kind": "item",
+    "item_id": "house_seating_dispute_jan3",
+    "item": "House seating dispute on Jan 3",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "Ten days out, still no contest found in a search",
+    "what_happened": "Nothing new today (retrieved). A web search for a notice of contest or a seating fight ahead of Jan 3 returned procedure and old cases only, and no 2026 contest (retrieved). The House Clerk's list of filed contests was not checked. Both prediction markets returned no price for this item today (retrieved).",
+    "why_it_moved": "It did not move. No flag, no price, no rating change (retrieved). Base rate first: most new Houses seat every certified member on day one, and seating a member-elect does not prejudice a contest pending under the Federal Contested Elections Act (retrieved from the CRS overview). A notice of contest is due within thirty days of state certification (retrieved), so the window is closed or closing in most states (inferred).",
+    "should_it_move_us": "No, the run's number stays until a run changes it, and nothing retrieved today points either way.",
+    "trigger": "A notice of contest filed with the House Clerk, or a leadership statement that a certified member will not be sworn in on Jan 3.",
+    "sources": [
+      "https://www.everycrsreport.com/files/2026-10-30_IF11734_a43de3dcfc110d5926b775d76105d10ddc24e41a.html"
+    ],
+    "label": "inferred"
+  },
+  {
+    "as_of": "2026-12-24",
+    "kind": "item",
+    "item_id": "senate_ak",
+    "item": "Alaska Senate",
+    "flag_kind": "brief",
+    "triggers": [],
+    "facts": null,
+    "why": null,
+    "explained": true,
+    "headline": "No December coverage found, certification stands",
+    "what_happened": "Today's search found no reporting dated December (retrieved). The newest results cover the Justice Department telling the Ninth Circuit the case was moot and the state certifying the count (retrieved from search summaries, pages not opened). One summary says a state investigation of the campaign continues. That was not verified against the page. The court docket was not checked.",
+    "why_it_moved": "It did not move. No number changed (retrieved).",
+    "should_it_move_us": "No, the certified count settles the item, and the model number goes to the grade as it stands.",
+    "trigger": "A further filing by the Justice Department in the Alaska case, or a charge out of the state investigation that names the certified result.",
+    "sources": [
+      "https://www.democracydocket.com/cases/alaska-u-s-senate-election-certification-challenge-doj/",
+      "https://www.democracydocket.com/news-alerts/alaska-certifies-democratic-senate-win-starting-clock-for-next-wave-of-challenges/"
+    ],
+    "label": "inferred"
   }
 ]
